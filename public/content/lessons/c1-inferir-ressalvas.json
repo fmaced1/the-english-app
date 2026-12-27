@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "c1-inferir-ressalvas",
+  "title": "Inferir ressalvas em uma proposta",
+  "level": "C1",
+  "objective": "Identificar uma objeção implícita e formular uma recomendação condicional.",
+  "explanation": "No e-mail da biblioteca, procure primeiro o motivo pelo qual a autora considera a ideia útil. Em seguida, marque That said, que introduz a dificuldade atual. I would be reluctant expressa hesitação e indica uma posição menos definitiva que I oppose the proposal.\n\nSepare o que pode acontecer já do que depende de outra ação. Compare as things stand, que descreve a situação presente, com provided that, que delimita as condições de um eventual apoio. Anote o que mudaria a avaliação da autora e qual seria o efeito de publicar uma data cedo demais.\n\nAo escrever para o conselho, dê uma condição que ele possa verificar. Comece pela posição e depois formule a consequência com once, if ou until. Confira se o anúncio promete só o que já foi decidido.",
+  "infographic": {
+    "title": "Do apoio inicial à decisão",
+    "description": "Siga a mudança de posição em uma proposta de horário.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Reconheça o benefício",
+        "labelLanguage": "pt-BR",
+        "rule": "Localize o que a autora considera válido.",
+        "examples": [
+          {
+            "en": "A later session would help people who work until six.",
+            "pt": "Uma sessão mais tarde ajudaria quem trabalha até as seis."
+          }
+        ]
+      },
+      {
+        "label": "Isole a ressalva",
+        "labelLanguage": "pt-BR",
+        "rule": "Procure a mudança de direção com that said ou as things stand.",
+        "examples": [
+          {
+            "en": "That said, the building has no evening caretaker.",
+            "pt": "Mesmo assim, o prédio não tem zelador no período da noite."
+          }
+        ]
+      },
+      {
+        "label": "Declare a condição",
+        "labelLanguage": "pt-BR",
+        "rule": "Use provided that para dizer em que condições o apoio se aplica.",
+        "examples": [
+          {
+            "en": "We could consider the trial, provided that cover is arranged.",
+            "pt": "Podemos considerar o teste, desde que haja alguém para cobrir o turno."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que expressão introduz a condição que precisa ser atendida para haver apoio?",
+      "answer": "Provided that, como em We could approve the trial, provided that cover is arranged."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "griffith-hedging",
+      "title": "Hedging and boosting",
+      "source": "Griffith University",
+      "language": "Em inglês",
+      "url": "https://www.griffith.edu.au/international/academic-language/hedging-and-boosting",
+      "focus": "Compare uma afirmação categórica com outra mais cautelosa. Identifique como essa diferença afeta a leitura de I would be reluctant no e-mail."
+    }
+  ],
+  "materials": [
+    {
+      "id": "email-biblioteca",
+      "title": "E-mail sobre a abertura aos domingos",
+      "kind": "reading",
+      "paragraphs": [
+        "I can see why the Sunday opening has attracted interest. Saturday attendance is steady, but several carers have told us that it is the one day they cannot get away. Extending access would put the library within reach of people our current timetable routinely excludes.",
+        "That said, the roster assumes that the same two staff members will cover every Sunday. We have already asked them to absorb two late shifts each week. I would be reluctant to describe that arrangement as sustainable, particularly through the school holidays, when cover is hardest to find.",
+        "If the council can fund a relief worker for six weeks, I would be comfortable putting a pilot to the board. In the meantime, perhaps the announcement could say that we are exploring Sunday opening. Once a date appears on a poster, any change will look like a promise broken."
+      ],
+      "glossary": [
+        {
+          "en": "roster",
+          "pt": "escala de trabalho"
+        },
+        {
+          "en": "relief worker",
+          "pt": "profissional de cobertura"
+        },
+        {
+          "en": "put a pilot to the board",
+          "pt": "submeter um piloto ao conselho"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "As things stand, I would be reluctant to confirm the date.",
+      "pt": "Nas condições atuais, eu hesitaria em confirmar a data.",
+      "context": "A objeção depende da situação atual e pode ser resolvida."
+    },
+    {
+      "en": "I could support a trial, provided that cover is arranged.",
+      "pt": "Eu poderia apoiar um teste, desde que haja alguém para cobrir o turno.",
+      "context": "A condição delimita o apoio."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "as things stand",
+      "pt": "nas condições atuais",
+      "category": "expression"
+    },
+    {
+      "en": "be reluctant to",
+      "pt": "hesitar em",
+      "category": "expression"
+    },
+    {
+      "en": "provided that",
+      "pt": "desde que",
+      "category": "conjunction"
+    }
+  ],
+  "activities": [
+    {
+      "id": "inferir-posicao",
+      "type": "choice",
+      "prompt": "Qual posição a autora deixa implícita?",
+      "options": [
+        "O piloto faz sentido se houver pessoal para sustentá-lo.",
+        "A procura aos sábados demonstra que domingo é desnecessário.",
+        "O conselho já autorizou os turnos nos domingos.",
+        "Uma data anunciada pode ser adiada sem consequências."
+      ],
+      "correctAnswer": "O piloto faz sentido se houver pessoal para sustentá-lo.",
+      "feedback": "O primeiro parágrafo apoia a ampliação do acesso. Os seguintes condicionam o piloto à contratação temporária e recomendam cautela com a data.",
+      "materialIds": [
+        "email-biblioteca"
+      ],
+      "skillId": "condicao-de-apoio",
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escolher-anuncio",
+      "type": "choice",
+      "prompt": "Qual anúncio preserva o que já se sabe, sem assumir um compromisso?",
+      "options": [
+        "The Sunday opening will go ahead as planned.",
+        "We are exploring Sunday opening and will confirm any trial once staffing is in place.",
+        "We were unable to justify opening on Sundays."
+      ],
+      "correctAnswer": "We are exploring Sunday opening and will confirm any trial once staffing is in place.",
+      "feedback": "Exploring descreve o trabalho em curso. Once staffing is in place indica quando haverá confirmação.",
+      "materialIds": [
+        "email-biblioteca"
+      ]
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Escreva ao conselho, em 90 a 120 palavras. Resuma a posição da autora, explique a preocupação operacional e proponha uma condição verificável para anunciar a data.",
+      "modelAnswer": "Sunday opening could address a gap in access for carers who cannot visit on Saturdays. The current proposal, however, relies on two staff members who are already covering late shifts. It would be reasonable to approve a six-week trial in principle and make the launch contingent on funding and securing a relief worker. Until the rota is confirmed, the public notice should say that Sunday opening is being explored. This would acknowledge the interest in the idea while leaving the board room to revise the start date if staffing cannot be secured.",
+      "criteria": [
+        "Mostra que a proposta tem apoio condicionado.",
+        "Vincula o anúncio a uma etapa concreta de contratação.",
+        "Usa registro apropriado ao conselho."
+      ],
+      "materialIds": [
+        "email-biblioteca"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "condicao-de-apoio",
+      "title": "Condição para apoiar uma proposta",
+      "hint": "Procure a expressão que liga a aprovação à condição.",
+      "feedback": "Provided that introduz uma condição explícita para que o apoio valha.",
+      "example": {
+        "en": "We can approve the pilot, provided that staffing is confirmed.",
+        "pt": "Podemos aprovar o piloto, desde que a equipe seja confirmada."
+      },
+      "variants": [
+        {
+          "id": "aprovar-orcamento",
+          "sentence": "We can endorse the plan, ___ that the funding is secured.",
+          "prompt": "Complete com uma única palavra para indicar «desde que».",
+          "acceptedAnswers": [
+            "provided",
+            "providing"
+          ]
+        },
+        {
+          "id": "prosseguir-cobertura",
+          "sentence": "I would be happy to proceed, ___ that someone can cover the afternoon shift.",
+          "prompt": "Complete com uma única palavra para indicar «desde que».",
+          "acceptedAnswers": [
+            "provided",
+            "providing"
+          ]
+        }
+      ]
+    }
+  ]
+}

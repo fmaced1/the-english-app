@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "id": "demonstrativos-perto-longe",
+  "title": "Demonstrativos",
+  "level": "A1",
+  "objective": "Escolha this, that, these ou those para identificar objetos perto e longe.",
+  "explanation": "Faça duas perguntas: está perto de mim ou mais longe? É um item ou mais de um? Perto, use this no singular e these no plural. Mais longe, use that no singular e those no plural.\n\nAntes do substantivo, escreva this book ou those files. Ao apontar e dizer o que algo é, combine this ou that com is e these ou those com are.",
+  "infographic": {
+    "title": "Distância × quantidade",
+    "description": "Compare as colunas de distância e as linhas de quantidade. A distância é em relação a quem fala.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "This",
+        "rule": "Perto · um item",
+        "examples": [
+          {
+            "en": "this book",
+            "pt": "este livro aqui"
+          }
+        ]
+      },
+      {
+        "label": "That",
+        "rule": "Longe · um item",
+        "examples": [
+          {
+            "en": "that book",
+            "pt": "aquele livro ali"
+          }
+        ]
+      },
+      {
+        "label": "These",
+        "rule": "Perto · mais de um item",
+        "examples": [
+          {
+            "en": "these books",
+            "pt": "estes livros aqui"
+          }
+        ]
+      },
+      {
+        "label": "Those",
+        "rule": "Longe · mais de um item",
+        "examples": [
+          {
+            "en": "those books",
+            "pt": "aqueles livros ali"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Escreva de memória «estes arquivos aqui» e «aqueles arquivos ali».",
+      "answer": "These files e those files. Como files está no plural, a distância decide entre these e those."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "book",
+      "pt": "livro",
+      "category": "noun",
+      "example": "This book is for you."
+    },
+    {
+      "en": "file",
+      "pt": "arquivo",
+      "category": "noun",
+      "example": "That file is ready."
+    },
+    {
+      "en": "key",
+      "pt": "chave",
+      "category": "noun",
+      "example": "These keys are mine."
+    },
+    {
+      "en": "chair",
+      "pt": "cadeira",
+      "category": "noun",
+      "example": "Those chairs are free."
+    },
+    {
+      "en": "here",
+      "pt": "aqui",
+      "category": "adverb",
+      "example": "Sit here with me."
+    },
+    {
+      "en": "ready",
+      "pt": "pronto",
+      "category": "adjective",
+      "example": "The report is ready."
+    },
+    {
+      "en": "see",
+      "pt": "ver",
+      "category": "verb",
+      "example": "I can see those files."
+    }
+  ],
+  "examples": [
+    {
+      "en": "This book is for you.",
+      "pt": "Este livro é para você.",
+      "context": "Você está segurando o livro que vai entregar.",
+      "audio": "media/demonstrativos-perto-longe-exemplo-1.wav"
+    },
+    {
+      "en": "That file is ready.",
+      "pt": "Aquele arquivo está pronto.",
+      "context": "Você aponta para um arquivo na tela de outra pessoa.",
+      "audio": "media/demonstrativos-perto-longe-exemplo-2.wav"
+    },
+    {
+      "en": "These are my keys.",
+      "pt": "Estas são minhas chaves.",
+      "context": "Você mostra as chaves que estão na sua mão.",
+      "audio": "media/demonstrativos-perto-longe-exemplo-3.wav"
+    },
+    {
+      "en": "Those chairs are free.",
+      "pt": "Aquelas cadeiras estão livres.",
+      "context": "Você indica vários assentos do outro lado da sala.",
+      "audio": "media/demonstrativos-perto-longe-exemplo-4.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "demonstrativos-dialogo",
+      "title": "This, that, these, those em conversa",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/these-those",
+      "focus": "Observe como a distância e a quantidade mudam a palavra usada. Há transcrição na página."
+    },
+    {
+      "id": "demonstrativos-pratica",
+      "title": "Prática de this, that, these e those",
+      "source": "Shaw English",
+      "language": "Em inglês",
+      "url": "https://shawenglish.com/courses/beginner-1-learn-basic-english-grammar/lessons/14-this-that-these-those-practice/",
+      "focus": "Pause no quiz e escreva sua escolha antes da resposta."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "demonstrativo-singular",
+      "title": "Demonstrativo no singular",
+      "hint": "É um item perto de quem fala ou mais longe?",
+      "feedback": "Para um item, use this se estiver perto e that se estiver mais longe.",
+      "example": {
+        "en": "This key is mine.",
+        "pt": "Esta chave aqui é minha."
+      },
+      "variants": [
+        {
+          "id": "caneca-aqui",
+          "prompt": "Você segura a caneca. Digite o demonstrativo para apontar para ela.",
+          "sentence": "___ mug is mine.",
+          "acceptedAnswers": [
+            "this"
+          ]
+        },
+        {
+          "id": "porta-ali",
+          "prompt": "Você aponta para uma porta no outro lado da sala. Digite o demonstrativo.",
+          "sentence": "___ door is open.",
+          "acceptedAnswers": [
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "demonstrativo-plural",
+      "title": "Demonstrativo no plural",
+      "hint": "Conte os itens e repare na distância em relação a quem fala.",
+      "feedback": "These aponta para itens próximos no plural. Those aponta para itens distantes no plural.",
+      "example": {
+        "en": "Those chairs are free.",
+        "pt": "Aquelas cadeiras ali estão livres."
+      },
+      "variants": [
+        {
+          "id": "canetas-aqui",
+          "prompt": "Você segura as canetas. Digite o demonstrativo para apontar para elas.",
+          "sentence": "___ pens are blue.",
+          "acceptedAnswers": [
+            "these"
+          ]
+        },
+        {
+          "id": "caixas-ali",
+          "prompt": "As caixas estão longe. Digite só o demonstrativo para apontar para elas.",
+          "sentence": "___ boxes are full.",
+          "acceptedAnswers": [
+            "those"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "um-perto",
+      "type": "choice",
+      "prompt": "Você segura um livro. Qual palavra aponta para ele?",
+      "sentence": "___ book is for you.",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "Those"
+      ],
+      "correctAnswer": "This",
+      "feedback": "This indica um item perto de quem fala, como em This key is mine.",
+      "study": {
+        "title": "Perto e no singular",
+        "explanation": "Para um item que está com você ou bem perto, use this antes do substantivo singular.",
+        "example": {
+          "parts": [
+            {
+              "label": "Demonstrativo",
+              "en": "This"
+            },
+            {
+              "label": "Um item",
+              "en": "pen"
+            },
+            {
+              "label": "Descrição",
+              "en": "is blue."
+            }
+          ],
+          "pt": "Esta caneta é azul."
+        },
+        "videoIds": [
+          "demonstrativos-dialogo",
+          "demonstrativos-pratica"
+        ]
+      },
+      "skillId": "demonstrativo-singular"
+    },
+    {
+      "id": "varios-longe",
+      "type": "choice",
+      "prompt": "Há várias cadeiras do outro lado da sala. Qual palavra aponta para elas?",
+      "sentence": "___ chairs are free.",
+      "options": [
+        "This",
+        "That",
+        "These",
+        "Those"
+      ],
+      "correctAnswer": "Those",
+      "feedback": "Those indica vários itens mais longe, como em Those bags are heavy.",
+      "study": {
+        "title": "Longe e no plural",
+        "explanation": "Para mais de um item que está longe de quem fala, use those e um substantivo no plural.",
+        "example": {
+          "parts": [
+            {
+              "label": "Demonstrativo",
+              "en": "Those"
+            },
+            {
+              "label": "Vários itens",
+              "en": "boxes"
+            },
+            {
+              "label": "Descrição",
+              "en": "are big."
+            }
+          ],
+          "pt": "Aquelas caixas são grandes."
+        },
+        "videoIds": [
+          "demonstrativos-dialogo",
+          "demonstrativos-pratica"
+        ]
+      },
+      "skillId": "demonstrativo-plural"
+    },
+    {
+      "id": "um-longe",
+      "type": "text",
+      "prompt": "Aponte para uma mochila do outro lado da sala. Digite só o demonstrativo.",
+      "sentence": "___ bag is red.",
+      "acceptedAnswers": [
+        "that"
+      ],
+      "feedback": "That aponta para um item singular longe, como em That chair is free.",
+      "study": {
+        "title": "Um item do outro lado",
+        "explanation": "Compare this e that com um item. Ao apontar para algo mais distante, mude para that.",
+        "example": {
+          "parts": [
+            {
+              "label": "Mais longe",
+              "en": "That"
+            },
+            {
+              "label": "Um item",
+              "en": "door"
+            },
+            {
+              "label": "Descrição",
+              "en": "is open."
+            }
+          ],
+          "pt": "Aquela porta está aberta."
+        },
+        "videoIds": [
+          "demonstrativos-dialogo",
+          "demonstrativos-pratica"
+        ]
+      },
+      "skillId": "demonstrativo-singular"
+    },
+    {
+      "id": "varios-perto",
+      "type": "text",
+      "prompt": "Você tem duas chaves na mão. Digite só o demonstrativo.",
+      "sentence": "___ keys are mine.",
+      "acceptedAnswers": [
+        "these"
+      ],
+      "feedback": "These aponta para itens próximos no plural, como em These books are new.",
+      "study": {
+        "title": "Mais de um item aqui",
+        "explanation": "Quando o objeto está no plural, mude this para these se os itens estiverem próximos.",
+        "example": {
+          "parts": [
+            {
+              "label": "Perto",
+              "en": "These"
+            },
+            {
+              "label": "Vários itens",
+              "en": "pens"
+            },
+            {
+              "label": "Descrição",
+              "en": "are new."
+            }
+          ],
+          "pt": "Estas canetas são novas."
+        },
+        "videoIds": [
+          "demonstrativos-dialogo",
+          "demonstrativos-pratica"
+        ]
+      },
+      "skillId": "demonstrativo-plural"
+    },
+    {
+      "id": "transformar-para-plural",
+      "type": "text",
+      "prompt": "Passe «This is my book.» para o plural, mantendo os livros perto de você.",
+      "acceptedAnswers": [
+        "These are my books.",
+        "These are my books"
+      ],
+      "feedback": "No plural, this vira these, is vira are e book vira books.",
+      "study": {
+        "title": "Transforme três partes",
+        "explanation": "Ao passar um objeto próximo para o plural, ajuste o demonstrativo, o verbo e o nome do objeto.",
+        "example": {
+          "parts": [
+            {
+              "label": "Perto no plural",
+              "en": "These"
+            },
+            {
+              "label": "Verbo no plural",
+              "en": "are"
+            },
+            {
+              "label": "Itens",
+              "en": "my bags."
+            }
+          ],
+          "pt": "Estas são minhas bolsas."
+        },
+        "videoIds": [
+          "demonstrativos-dialogo",
+          "demonstrativos-pratica"
+        ]
+      },
+      "skillId": "demonstrativo-plural"
+    },
+    {
+      "id": "escrever-mensagem-arquivos",
+      "type": "text",
+      "prompt": "Escreva ao colega «Aqueles arquivos estão prontos». Os arquivos estão longe. Use files e ready.",
+      "acceptedAnswers": [
+        "Those files are ready.",
+        "Those files are ready"
+      ],
+      "feedback": "Those combina com files quando são vários arquivos distantes. Complete com are ready.",
+      "study": {
+        "title": "Identifique o grupo antes de descrever",
+        "explanation": "Comece pelo demonstrativo e pelo que você aponta. Use are para descrever mais de um item.",
+        "example": {
+          "parts": [
+            {
+              "label": "Grupo mais longe",
+              "en": "Those chairs"
+            },
+            {
+              "label": "Descrição",
+              "en": "are free."
+            }
+          ],
+          "pt": "Aquelas cadeiras estão livres."
+        },
+        "videoIds": [
+          "demonstrativos-dialogo",
+          "demonstrativos-pratica"
+        ]
+      },
+      "skillId": "demonstrativo-plural"
+    },
+    {
+      "id": "dizer-livro-perto",
+      "type": "speaking",
+      "prompt": "Mostre um livro que você tem na mão e diga «Este é meu livro».",
+      "modelAnswer": "This is my book.",
+      "study": {
+        "title": "Apresente um objeto próximo",
+        "explanation": "Ao apresentar o que está perto de você, comece com This is e diga qual é o item.",
+        "example": {
+          "parts": [
+            {
+              "label": "Um item perto",
+              "en": "This is"
+            },
+            {
+              "label": "Item",
+              "en": "my bag."
+            }
+          ],
+          "pt": "Esta é minha bolsa."
+        },
+        "videoIds": [
+          "demonstrativos-dialogo",
+          "demonstrativos-pratica"
+        ]
+      },
+      "audio": "media/demonstrativos-perto-longe-dizer-livro-perto.wav",
+      "skillId": "demonstrativo-singular"
+    },
+    {
+      "id": "dizer-arquivos-longe",
+      "type": "speaking",
+      "prompt": "Aponte para arquivos na outra tela. Diga «Aqueles são os meus arquivos».",
+      "modelAnswer": "Those are my files.",
+      "study": {
+        "title": "Apresente objetos distantes",
+        "explanation": "Quando você aponta para vários itens longe, comece com Those are.",
+        "example": {
+          "parts": [
+            {
+              "label": "Vários itens longe",
+              "en": "Those are"
+            },
+            {
+              "label": "Itens",
+              "en": "my keys."
+            }
+          ],
+          "pt": "Aquelas são as minhas chaves."
+        },
+        "videoIds": [
+          "demonstrativos-dialogo",
+          "demonstrativos-pratica"
+        ]
+      },
+      "audio": "media/demonstrativos-perto-longe-dizer-arquivos-longe.wav",
+      "skillId": "demonstrativo-plural"
+    }
+  ]
+}

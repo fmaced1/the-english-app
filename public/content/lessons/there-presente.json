@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "id": "there-presente",
+  "title": "O que existe agora",
+  "level": "A1",
+  "objective": "Diga o que há em um lugar e faça perguntas com there is e there are.",
+  "explanation": "Use there is para dizer que há um item ou uma quantidade de algo incontável, como água. Use there are para vários itens contáveis. Em conversa, there is pode virar there’s.\n\nPara negar, use there isn’t ou there aren’t. Para perguntar, coloque is ou are antes de there. Em uma descrição, acrescente o lugar depois do item, como on the desk ou in this folder.",
+  "infographic": {
+    "title": "Há o quê? Observe a quantidade",
+    "description": "Comece com there e escolha is ou are de acordo com o que vem depois.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "There is",
+        "rule": "Um item contável ou algo incontável.",
+        "examples": [
+          {
+            "en": "There is a book.",
+            "pt": "Há um livro."
+          },
+          {
+            "en": "There is some water.",
+            "pt": "Há um pouco de água."
+          }
+        ]
+      },
+      {
+        "label": "There are",
+        "rule": "Mais de um item contável.",
+        "examples": [
+          {
+            "en": "There are two files.",
+            "pt": "Há dois arquivos."
+          }
+        ]
+      },
+      {
+        "label": "There isn't / aren't",
+        "rule": "Use not, ou a forma curta, para indicar ausência.",
+        "examples": [
+          {
+            "en": "There isn't any water.",
+            "pt": "Não há água."
+          }
+        ]
+      },
+      {
+        "label": "Is there? / Are there?",
+        "rule": "Para perguntar, coloque is ou are antes de there.",
+        "examples": [
+          {
+            "en": "Are there two chairs?",
+            "pt": "Há duas cadeiras?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Escreva «Há três livros» e transforme em pergunta.",
+      "answer": "There are three books. → Are there three books? Use are para o plural."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "book",
+      "pt": "livro",
+      "category": "noun",
+      "example": "There is a book on the desk."
+    },
+    {
+      "en": "file",
+      "pt": "arquivo",
+      "category": "noun",
+      "example": "There are three files here."
+    },
+    {
+      "en": "folder",
+      "pt": "pasta",
+      "category": "noun",
+      "example": "Open this folder."
+    },
+    {
+      "en": "desk",
+      "pt": "mesa de trabalho",
+      "category": "noun",
+      "example": "The book is on the desk."
+    },
+    {
+      "en": "bottle",
+      "pt": "garrafa",
+      "category": "noun",
+      "example": "The bottle is empty."
+    },
+    {
+      "en": "near",
+      "pt": "perto de",
+      "category": "preposition",
+      "example": "Sit near the door."
+    }
+  ],
+  "examples": [
+    {
+      "en": "There is a book on the desk.",
+      "pt": "Há um livro na mesa de trabalho.",
+      "context": "Você diz a um colega onde o livro está.",
+      "audio": "media/there-presente-exemplo-1.wav"
+    },
+    {
+      "en": "There are two files in this folder.",
+      "pt": "Há dois arquivos nesta pasta.",
+      "context": "Você informa o que está disponível em uma pasta compartilhada.",
+      "audio": "media/there-presente-exemplo-2.wav"
+    },
+    {
+      "en": "There isn't any water in the bottle.",
+      "pt": "Não há água na garrafa.",
+      "context": "Você explica por que precisa encher a garrafa.",
+      "audio": "media/there-presente-exemplo-3.wav"
+    },
+    {
+      "en": "Is there a chair near the door?",
+      "pt": "Há uma cadeira perto da porta?",
+      "context": "Você procura um lugar para sentar.",
+      "audio": "media/there-presente-exemplo-4.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "there-presente-dialogo",
+      "title": "There is e there are em conversa",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/there/there-are-it",
+      "focus": "Ouça como as formas mudam conforme o número de itens. A página traz a transcrição."
+    },
+    {
+      "id": "there-presente-lugares",
+      "title": "Descreva o que há em um lugar",
+      "source": "ELLLO",
+      "language": "Em inglês",
+      "url": "https://www.elllo.org/english/course/L2-10-SarahJohn-Towns-There-is-are.htm",
+      "focus": "Acompanhe as descrições de lugares e procure a forma de singular e a de plural."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "there-afirmativa-presente",
+      "title": "Existência no presente",
+      "hint": "Depois da lacuna há um item, vários itens ou algo incontável?",
+      "feedback": "There is acompanha o singular ou um incontável. There are acompanha itens no plural.",
+      "example": {
+        "en": "There are two files here.",
+        "pt": "Há dois arquivos aqui."
+      },
+      "variants": [
+        {
+          "id": "leite-para-cafe",
+          "prompt": "Complete «Há um pouco de leite». Digite a expressão de existência.",
+          "sentence": "___ some milk.",
+          "acceptedAnswers": [
+            "There is",
+            "There's",
+            "There’s"
+          ]
+        },
+        {
+          "id": "copos-na-mesa",
+          "prompt": "Complete «Há quatro copos na mesa». Digite a expressão de existência.",
+          "sentence": "___ four cups on the table.",
+          "acceptedAnswers": [
+            "There are"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "there-negativa-presente",
+      "title": "Ausência no presente",
+      "hint": "Pense na forma de be que combina com a quantidade. Acrescente not ou indique zero com no.",
+      "feedback": "Use there isn’t any no singular ou com incontáveis. Para itens no plural, use there aren’t any. There is no e there are no também indicam ausência.",
+      "example": {
+        "en": "There isn't any paper here.",
+        "pt": "Não há papel aqui."
+      },
+      "variants": [
+        {
+          "id": "leite-na-geladeira",
+          "prompt": "Escreva «Não há leite na geladeira». Use there, milk e fridge.",
+          "acceptedAnswers": [
+            "There isn't any milk in the fridge.",
+            "There isn’t any milk in the fridge.",
+            "There isn't any milk in the fridge",
+            "There isn’t any milk in the fridge",
+            "There is not any milk in the fridge.",
+            "There is not any milk in the fridge",
+            "There is no milk in the fridge.",
+            "There is no milk in the fridge"
+          ]
+        },
+        {
+          "id": "copos-na-sala",
+          "prompt": "Escreva «Não há copos na sala». Use there, cups e room.",
+          "acceptedAnswers": [
+            "There aren't any cups in the room.",
+            "There aren’t any cups in the room.",
+            "There aren't any cups in the room",
+            "There aren’t any cups in the room",
+            "There are not any cups in the room.",
+            "There are not any cups in the room",
+            "There are no cups in the room.",
+            "There are no cups in the room"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "there-pergunta-presente",
+      "title": "Perguntas sobre o que há",
+      "hint": "Para perguntar, coloque a forma de be antes de there.",
+      "feedback": "Pergunte com Is there no singular e Are there quando há vários itens.",
+      "example": {
+        "en": "Is there a book on the desk?",
+        "pt": "Há um livro na mesa de trabalho?"
+      },
+      "variants": [
+        {
+          "id": "perguntar-chave-ao-lado",
+          "prompt": "Pergunte «Há uma chave perto da porta?». Use key e near the door.",
+          "acceptedAnswers": [
+            "Is there a key near the door?",
+            "Is there a key near the door"
+          ]
+        },
+        {
+          "id": "perguntar-duas-pastas",
+          "prompt": "Pergunte «Há duas pastas na mesa de trabalho?». Use folders e desk.",
+          "acceptedAnswers": [
+            "Are there two folders on the desk?",
+            "Are there two folders on the desk",
+            "Are there 2 folders on the desk?",
+            "Are there 2 folders on the desk"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "singular-agora",
+      "type": "choice",
+      "prompt": "Indique que há uma cadeira na sala.",
+      "sentence": "___ a chair in the room.",
+      "options": [
+        "There is",
+        "There are",
+        "Is there"
+      ],
+      "correctAnswer": "There is",
+      "feedback": "Use There is antes de a chair, que indica um item.",
+      "study": {
+        "title": "Um item em um lugar",
+        "explanation": "Quando você menciona uma coisa só, use there is e depois diga onde ela está.",
+        "example": {
+          "parts": [
+            {
+              "label": "Existência",
+              "en": "There is"
+            },
+            {
+              "label": "Um item",
+              "en": "a bag"
+            },
+            {
+              "label": "Lugar",
+              "en": "in the room."
+            }
+          ],
+          "pt": "Há uma mochila na sala."
+        },
+        "videoIds": [
+          "there-presente-dialogo",
+          "there-presente-lugares"
+        ]
+      },
+      "skillId": "there-afirmativa-presente"
+    },
+    {
+      "id": "plural-agora",
+      "type": "choice",
+      "prompt": "Indique que há três chaves na mesa.",
+      "sentence": "___ three keys on the desk.",
+      "options": [
+        "There is",
+        "Are there",
+        "There are"
+      ],
+      "correctAnswer": "There are",
+      "feedback": "Three keys indica mais de um item. A afirmação começa com There are.",
+      "study": {
+        "title": "Vários itens",
+        "explanation": "Quando o grupo tem dois ou mais itens contáveis, use there are.",
+        "example": {
+          "parts": [
+            {
+              "label": "Existência",
+              "en": "There are"
+            },
+            {
+              "label": "Vários itens",
+              "en": "two books"
+            },
+            {
+              "label": "Lugar",
+              "en": "on the desk."
+            }
+          ],
+          "pt": "Há dois livros na mesa."
+        },
+        "videoIds": [
+          "there-presente-dialogo",
+          "there-presente-lugares"
+        ]
+      },
+      "skillId": "there-afirmativa-presente"
+    },
+    {
+      "id": "agua-agora",
+      "type": "text",
+      "prompt": "Indique que há um pouco de água. Digite a expressão de existência.",
+      "sentence": "___ some water in the bottle.",
+      "acceptedAnswers": [
+        "There is",
+        "There's",
+        "There’s"
+      ],
+      "feedback": "Water é incontável nesse contexto. Use There is ou There’s.",
+      "study": {
+        "title": "Quantidade sem unidade",
+        "explanation": "Palavras incontáveis como water ou milk combinam com there is, mesmo quando vêm depois de some.",
+        "example": {
+          "parts": [
+            {
+              "label": "Existência",
+              "en": "There is"
+            },
+            {
+              "label": "Quantidade",
+              "en": "some milk"
+            },
+            {
+              "label": "Lugar",
+              "en": "in the fridge."
+            }
+          ],
+          "pt": "Há um pouco de leite na geladeira."
+        },
+        "videoIds": [
+          "there-presente-dialogo",
+          "there-presente-lugares"
+        ]
+      },
+      "skillId": "there-afirmativa-presente"
+    },
+    {
+      "id": "negar-agua-agora",
+      "type": "text",
+      "prompt": "Escreva «Não há água na garrafa». Use there e bottle.",
+      "acceptedAnswers": [
+        "There isn't any water in the bottle.",
+        "There isn’t any water in the bottle.",
+        "There isn't any water in the bottle",
+        "There isn’t any water in the bottle",
+        "There is not any water in the bottle.",
+        "There is not any water in the bottle",
+        "There is no water in the bottle.",
+        "There is no water in the bottle"
+      ],
+      "feedback": "Use isn’t any para negar com um incontável. There is no water também expressa ausência.",
+      "study": {
+        "title": "Indique ausência",
+        "explanation": "Para negar no singular ou com incontáveis, use there isn’t. Any indica quantidade indefinida na negativa.",
+        "example": {
+          "parts": [
+            {
+              "label": "Ausência",
+              "en": "There isn't"
+            },
+            {
+              "label": "Quantidade",
+              "en": "any milk"
+            },
+            {
+              "label": "Lugar",
+              "en": "in the fridge."
+            }
+          ],
+          "pt": "Não há leite na geladeira."
+        },
+        "videoIds": [
+          "there-presente-dialogo",
+          "there-presente-lugares"
+        ]
+      },
+      "skillId": "there-negativa-presente"
+    },
+    {
+      "id": "perguntar-dois-livros",
+      "type": "text",
+      "prompt": "Pergunte «Há dois livros na mesa de trabalho?». Use desk.",
+      "acceptedAnswers": [
+        "Are there two books on the desk?",
+        "Are there two books on the desk"
+      ],
+      "feedback": "A pergunta começa com Are there porque two books está no plural.",
+      "study": {
+        "title": "Passe o verbo para a frente",
+        "explanation": "Troque there are por are there para fazer uma pergunta sobre vários itens.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Are there"
+            },
+            {
+              "label": "Itens",
+              "en": "two folders"
+            },
+            {
+              "label": "Lugar",
+              "en": "on the desk?"
+            }
+          ],
+          "pt": "Há duas pastas na mesa de trabalho?"
+        },
+        "videoIds": [
+          "there-presente-dialogo",
+          "there-presente-lugares"
+        ]
+      },
+      "skillId": "there-pergunta-presente"
+    },
+    {
+      "id": "mensagem-arquivo-na-pasta",
+      "type": "text",
+      "prompt": "Avise «Há um arquivo nesta pasta». Use file e this folder.",
+      "acceptedAnswers": [
+        "There is a file in this folder.",
+        "There is a file in this folder",
+        "There's a file in this folder.",
+        "There’s a file in this folder.",
+        "There's a file in this folder",
+        "There’s a file in this folder"
+      ],
+      "feedback": "A file é singular. Use there is antes do item, seguido do lugar in this folder.",
+      "study": {
+        "title": "Relate o que o colega pode encontrar",
+        "explanation": "Em uma mensagem, diga que o item existe e termine indicando o lugar.",
+        "example": {
+          "parts": [
+            {
+              "label": "Existência",
+              "en": "There is"
+            },
+            {
+              "label": "Item",
+              "en": "a report"
+            },
+            {
+              "label": "Lugar",
+              "en": "in this folder."
+            }
+          ],
+          "pt": "Há um relatório nesta pasta."
+        },
+        "videoIds": [
+          "there-presente-dialogo",
+          "there-presente-lugares"
+        ]
+      },
+      "skillId": "there-afirmativa-presente"
+    },
+    {
+      "id": "dizer-dois-arquivos-agora",
+      "type": "speaking",
+      "prompt": "Diga «Há dois arquivos na pasta».",
+      "modelAnswer": "There are two files in the folder.",
+      "study": {
+        "title": "Descreva uma quantidade",
+        "explanation": "Diga there are, a quantidade por extenso e o lugar. Treine com três livros antes de falar dos arquivos.",
+        "example": {
+          "parts": [
+            {
+              "label": "Existência",
+              "en": "There are"
+            },
+            {
+              "label": "Quantidade",
+              "en": "three books"
+            },
+            {
+              "label": "Lugar",
+              "en": "in the bag."
+            }
+          ],
+          "pt": "Há três livros na bolsa."
+        },
+        "videoIds": [
+          "there-presente-dialogo",
+          "there-presente-lugares"
+        ]
+      },
+      "audio": "media/there-presente-dizer-dois-arquivos-agora.wav",
+      "skillId": "there-afirmativa-presente"
+    },
+    {
+      "id": "perguntar-cadeira",
+      "type": "speaking",
+      "prompt": "Pergunte «Há uma cadeira perto da porta?».",
+      "modelAnswer": "Is there a chair near the door?",
+      "study": {
+        "title": "Faça uma pergunta de singular",
+        "explanation": "Use Is there para saber se um item existe. Termine com o lugar que você tem em mente.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Is there"
+            },
+            {
+              "label": "Item",
+              "en": "a book"
+            },
+            {
+              "label": "Lugar",
+              "en": "near the door?"
+            }
+          ],
+          "pt": "Há um livro perto da porta?"
+        },
+        "videoIds": [
+          "there-presente-dialogo",
+          "there-presente-lugares"
+        ]
+      },
+      "audio": "media/there-presente-perguntar-cadeira.wav",
+      "skillId": "there-pergunta-presente"
+    }
+  ]
+}

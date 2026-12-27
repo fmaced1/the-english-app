@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "c1-sintetizar-fontes",
+  "title": "Reunir informações de fontes diferentes",
+  "level": "C1",
+  "objective": "Sintetizar informações complementares, deixando claro o que cada fonte estabelece.",
+  "explanation": "Leia o levantamento do museu e as entrevistas com uma pergunta em mente. Que informação ajudaria a decidir se o horário deve continuar? Marque no levantamento o resultado medido e o período de comparação. Nas entrevistas, separe as barreiras que os visitantes descrevem do que a equipe ainda precisa verificar.\n\nAgrupe suas anotações por tema. Você pode usar alcance, tempo de permanência e dúvidas em aberto. Introduza observações com interviews suggest ou respondents reported. Preserve os fatores que limitam uma atribuição, como a abertura da galeria e o festival.\n\nEscreva uma conclusão que dependa das duas fontes. Em seguida, proponha uma forma concreta de examinar um dos pontos ainda abertos. Confira se a recomendação responde à mesma pergunta que guiou a leitura.",
+  "infographic": {
+    "title": "Da fonte à síntese",
+    "description": "Combine duas contribuições sobre um teste de horário sem extrapolar a evidência.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Delimite o resultado",
+        "labelLanguage": "pt-BR",
+        "rule": "Mantenha a medida, o grupo e o período observado.",
+        "examples": [
+          {
+            "en": "Visits rose during the trial evenings.",
+            "pt": "As visitas aumentaram nas noites do teste."
+          }
+        ]
+      },
+      {
+        "label": "Acrescente o mecanismo",
+        "labelLanguage": "pt-BR",
+        "rule": "Use o relato para explicar uma experiência específica.",
+        "examples": [
+          {
+            "en": "Interviewees described leaving early to catch the last bus.",
+            "pt": "As pessoas entrevistadas relataram sair mais cedo para pegar o último ônibus."
+          }
+        ]
+      },
+      {
+        "label": "Indique a lacuna",
+        "labelLanguage": "pt-BR",
+        "rule": "Diga que evidência ajudaria a avaliar a próxima decisão.",
+        "examples": [
+          {
+            "en": "Ask whether transport also deterred people who never attended.",
+            "pt": "Investigue se o transporte também afastou pessoas que nem chegaram a visitar o local."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Qual é a diferença entre Visits rose during the trial e Free entry caused visits to rise?",
+      "answer": "A primeira frase informa o que foi observado. A segunda atribui o aumento a uma causa que precisaria ser isolada."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "usu-research-synthesis",
+      "title": "Research Synthesis",
+      "source": "Utah State University Libraries",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=ObK6J7vGnw8",
+      "focus": "Use a matriz mostrada no vídeo para organizar o levantamento e as entrevistas por pergunta, alcance e lacuna."
+    }
+  ],
+  "materials": [
+    {
+      "id": "relatorio-museu",
+      "title": "Levantamento sobre os horários do museu",
+      "kind": "reading",
+      "paragraphs": [
+        "The museum offered free evening admission on four Wednesdays. Total visits during those evenings were 28 percent higher than on an average weekday evening in the previous month. Just under half of the visitors who completed a comment card reported that it was their first visit.",
+        "The comparison should be treated as provisional. The previous month fell outside the local festival period, and this trial coincided with a gallery opening that received newspaper coverage. The available figures show how many visits took place, but do not isolate the effect of free admission."
+      ],
+      "glossary": [
+        {
+          "en": "admission",
+          "pt": "entrada"
+        },
+        {
+          "en": "comment card",
+          "pt": "ficha de avaliação"
+        },
+        {
+          "en": "isolate the effect",
+          "pt": "isolar o efeito"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "entrevistas-transporte",
+      "title": "Notas de entrevistas na saída",
+      "kind": "reading",
+      "paragraphs": [
+        "Several people leaving between seven and eight said they would have stayed longer if the bus had run later. Two visitors left before the guided tour began because the next bus after it would have meant a forty-minute wait. Three people who arrived by car described the later slot as the most convenient time of the week.",
+        "The conversations were brief and took place by the main exit. We cannot tell from these interviews how many people chose to stay away because of transport. They do point to a practical issue to investigate before extending the offer."
+      ],
+      "glossary": [
+        {
+          "en": "point to",
+          "pt": "indicar"
+        },
+        {
+          "en": "extend the offer",
+          "pt": "estender a oferta"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The trial drew more visitors, although its timing may have contributed to the increase.",
+      "pt": "O teste atraiu mais visitantes, embora o período em que ocorreu possa ter contribuído para o aumento.",
+      "context": "Uma ressalva impede atribuição causal precipitada."
+    },
+    {
+      "en": "Interviews indicate that transport may have limited how long some visitors could stay.",
+      "pt": "As entrevistas indicam que o transporte pode ter limitado o tempo de permanência de alguns visitantes.",
+      "context": "A conclusão se restringe ao que as entrevistas permitem inferir."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "coincide with",
+      "pt": "coincidir com",
+      "category": "verb"
+    },
+    {
+      "en": "provisional",
+      "pt": "provisório",
+      "category": "adjective"
+    },
+    {
+      "en": "attribute to",
+      "pt": "atribuir a",
+      "category": "verb"
+    }
+  ],
+  "activities": [
+    {
+      "id": "cruzar-fontes",
+      "type": "choice",
+      "prompt": "Qual conclusão usa as duas fontes e respeita os limites da comparação?",
+      "options": [
+        "A gratuidade causou o aumento de visitas, e o ônibus não interferiu.",
+        "A falta de ônibus explica a diferença de 28% nas visitas.",
+        "O período do teste teve mais visitas, e as entrevistas apontam o transporte como possível limite de permanência."
+      ],
+      "correctAnswer": "O período do teste teve mais visitas, e as entrevistas apontam o transporte como possível limite de permanência.",
+      "feedback": "O levantamento informa a diferença de visitas e ressalva outros fatores. As entrevistas sugerem um efeito do transporte na duração da visita de algumas pessoas.",
+      "materialIds": [
+        "relatorio-museu",
+        "entrevistas-transporte"
+      ],
+      "skillId": "delimitar-evidencia",
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "pergunta-seguinte",
+      "type": "choice",
+      "prompt": "Qual dado ajudaria mais a investigar a lacuna deixada pelas entrevistas?",
+      "options": [
+        "Quantos visitantes compraram lembranças em dias de chuva.",
+        "Depoimentos de potenciais visitantes que desistiram de ir, com o motivo da desistência.",
+        "Uma estimativa de quantos leitores assinaram o jornal que divulgou a exposição."
+      ],
+      "correctAnswer": "Depoimentos de potenciais visitantes que desistiram de ir, com o motivo da desistência.",
+      "feedback": "Os entrevistados compareceram. Consultar quem decidiu ficar em casa ajuda a verificar se o transporte também afeta a decisão de ir ao museu.",
+      "materialIds": [
+        "entrevistas-transporte"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Escreva uma síntese de 100 a 130 palavras a quem decidirá se a gratuidade deve continuar. Integre as duas fontes e recomende uma ação para o próximo teste.",
+      "modelAnswer": "The free evenings recorded 28 percent more visits than the comparison evenings, and many respondents were new to the museum. The festival and the gallery opening complicate attribution, so the increase cannot yet be assigned to free admission alone. Exit interviews add a separate concern: some visitors left early to catch a bus, and people who decided not to come were outside the interview sample. A second trial should run during a comparable period and track when visitors leave as well as how many arrive. A short survey distributed through local groups could also identify people deterred by transport before the programme is extended.",
+      "criteria": [
+        "Integra dados de visitação e observações sobre transporte.",
+        "Explica por que a comparação inicial é limitada.",
+        "Propõe uma ação que responda a uma incerteza real."
+      ],
+      "materialIds": [
+        "relatorio-museu",
+        "entrevistas-transporte"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "delimitar-evidencia",
+      "title": "Limite da atribuição causal",
+      "hint": "Use a preposição que liga o efeito à possível causa depois de attribute.",
+      "feedback": "Attribute A to B liga um resultado A a uma causa B. A formulação pode indicar dúvida sobre essa ligação.",
+      "example": {
+        "en": "We cannot attribute the increase to the later hours alone.",
+        "pt": "Não podemos atribuir o aumento apenas ao horário estendido."
+      },
+      "variants": [
+        {
+          "id": "crescimento-cobertura",
+          "sentence": "The team could not attribute the growth ___ the new schedule alone.",
+          "prompt": "Complete com uma preposição.",
+          "acceptedAnswers": [
+            "to"
+          ]
+        },
+        {
+          "id": "queda-evento",
+          "sentence": "Some observers attributed the decline ___ a competing event.",
+          "prompt": "Complete com uma preposição.",
+          "acceptedAnswers": [
+            "to"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-propor-concessao",
+  "title": "Fazer uma concessão com condição",
+  "level": "B2",
+  "objective": "Propor uma concessão que preserve um requisito importante para o acordo.",
+  "explanation": "Leia o pedido sobre a sala e coloque os marcos do evento em ordem. Separe o horário em que a atividade termina do horário em que o espaço precisa estar livre. Verifique até quando o grupo deve confirmar a mudança.\n\nOfereça apenas a extensão viável e ligue-a a uma condição com provided that ou as long as. Dê horários e ação observável. Em seguida, explique o que a condição protege para a próxima reserva.",
+  "vocabulary": [
+    {
+      "en": "concession",
+      "pt": "concessão",
+      "category": "noun"
+    },
+    {
+      "en": "provided that",
+      "pt": "desde que",
+      "category": "expression"
+    },
+    {
+      "en": "notice period",
+      "pt": "prazo de aviso prévio",
+      "category": "noun"
+    },
+    {
+      "en": "availability",
+      "pt": "disponibilidade",
+      "category": "noun"
+    }
+  ],
+  "examples": [
+    {
+      "en": "We can hold the room, provided that you confirm by Friday.",
+      "pt": "Podemos reservar a sala, desde que você confirme até sexta-feira."
+    },
+    {
+      "en": "An earlier setup is possible as long as the caretaker can open the building.",
+      "pt": "É possível montar mais cedo desde que a pessoa responsável possa abrir o prédio."
+    }
+  ],
+  "materials": [
+    {
+      "id": "pedido-sala",
+      "title": "A request to extend a room booking",
+      "kind": "reading",
+      "paragraphs": [
+        "A community group has booked the hall from 3 to 6 on Friday. They ask to stay until 7 to allow time for questions after their event. Their volunteers can leave the hall clean at the end.",
+        "The venue’s next group arrives at 7:15 and needs five minutes to set up. The caretaker is available until 7 but would need to leave immediately afterwards. The events manager can extend the booking to 6:45 if the first group clears the room by 7 and confirms its plan by Wednesday."
+      ],
+      "glossary": [
+        {
+          "en": "clear the room",
+          "pt": "desocupar a sala"
+        },
+        {
+          "en": "caretaker",
+          "pt": "pessoa responsável pelo local"
+        },
+        {
+          "en": "set up",
+          "pt": "preparar o espaço"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "escolher-condicao",
+      "type": "choice",
+      "prompt": "Qual condição preserva a preparação do próximo grupo e atende parte do pedido?",
+      "options": [
+        "Estender o evento até as 19h, deixando a limpeza para depois.",
+        "Estender até as 18h45 se a sala estiver livre às 19h e houver confirmação até quarta.",
+        "Estender até as 19h15 se o grupo seguinte montar a sala em cinco minutos."
+      ],
+      "correctAnswer": "Estender até as 18h45 se a sala estiver livre às 19h e houver confirmação até quarta.",
+      "feedback": "O encerramento às 18h45 abre tempo para desocupar a sala às 19h e depende de confirmação até quarta.",
+      "materialIds": [
+        "pedido-sala"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Use a expressão equivalente a “desde que” iniciada por provided.",
+      "sentence": "We can extend the booking, ___ the room is cleared by seven.",
+      "acceptedAnswers": [
+        "provided that"
+      ],
+      "feedback": "Provided that introduz a condição para aceitar a proposta. Use um prazo ou uma ação que as duas pessoas possam verificar.",
+      "skillId": "usar-provided-that"
+    },
+    {
+      "id": "oferecer-concessao",
+      "type": "writing",
+      "prompt": "Redija em inglês uma resposta ao grupo. Ofereça a extensão viável, deixe claros os dois compromissos do grupo e explique a razão do horário-limite.",
+      "modelAnswer": "We can extend the booking to 6:45, provided that your volunteers clear the hall by 7 and you confirm the plan by Wednesday. That gives you extra time for questions and makes sure we can hand over the room to the next group on schedule. Please let me know if those timings work for you.",
+      "criteria": [
+        "Distingui fim do evento e sala desocupada.",
+        "Incluí o prazo de confirmação.",
+        "Expliquei a necessidade do grupo seguinte."
+      ],
+      "materialIds": [
+        "pedido-sala"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "usar-provided-that",
+      "title": "Apresentar uma condição com provided that",
+      "hint": "Use a expressão de duas palavras iniciada por provided.",
+      "feedback": "Provided that introduz a condição para aceitar a proposta. Use um prazo ou uma ação que as duas pessoas possam verificar.",
+      "example": {
+        "en": "We can hold the room, provided that you confirm by Friday.",
+        "pt": "Podemos reservar a sala, desde que você confirme até sexta-feira."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete com a expressão de duas palavras que começa com provided.",
+          "sentence": "We can cover the extra shift, ___ you confirm by noon.",
+          "acceptedAnswers": [
+            "provided that"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Introduza a condição com provided mais uma palavra.",
+          "sentence": "We can waive the fee, ___ the details remain unchanged.",
+          "acceptedAnswers": [
+            "provided that"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Concessão com condição verificável",
+    "description": "Transforme um pedido amplo em um acordo que as duas partes possam acompanhar.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Concessão",
+        "rule": "Indique quanto do pedido você consegue atender.",
+        "examples": [
+          {
+            "en": "We can give your team an extra thirty minutes.",
+            "pt": "Podemos dar mais trinta minutos à sua equipe."
+          }
+        ]
+      },
+      {
+        "label": "Condição",
+        "rule": "Use provided that e defina o que deve acontecer.",
+        "examples": [
+          {
+            "en": "We can extend the booking, provided that everyone leaves by six.",
+            "pt": "Podemos estender a reserva, desde que todos saiam até as seis."
+          }
+        ]
+      },
+      {
+        "label": "Motivo",
+        "rule": "Explique qual compromisso depende desse limite.",
+        "examples": [
+          {
+            "en": "That gives us time to prepare for the next group.",
+            "pt": "Isso nos dá tempo de preparar o espaço para o grupo seguinte."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "O que torna verificável uma concessão?",
+      "answer": "Um compromisso observável, como desocupar a sala até um horário definido."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "negotiating-in-english",
+      "title": "How to Negotiate in English",
+      "source": "Oxford Online English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=-3mFnAk9sbw",
+      "focus": "Por volta de 13:55, observe como os participantes delimitam a última concessão e o que ainda precisam confirmar."
+    }
+  ]
+}

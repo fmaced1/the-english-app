@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "comparar-opcoes",
+  "title": "Comparar duas opções",
+  "level": "A2",
+  "objective": "Compare duas opções de transporte e explique qual atende ao que você precisa.",
+  "explanation": "1. Leia os dados das duas opções e compare a mesma informação, como fare com fare para o preço, ou travel time com travel time para a duração. Decida qual dado tem mais peso para sua escolha.\n\n2. Para adjetivos curtos como fast e cheap, use faster e cheaper. Para um adjetivo mais longo como comfortable, use more comfortable. Coloque than antes da segunda opção: a ordem da frase mostra qual opção tem a característica comparada.\n\n3. Faça uma recomendação curta com Let's take … e acrescente um motivo com because. Use um dado da tabela para justificar a escolha, como a duração ou o preço dentro do orçamento.",
+  "infographic": {
+    "title": "Da comparação à escolha",
+    "description": "Compare o que importa na viagem e use o dado para justificar a decisão.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Duração",
+        "labelLanguage": "pt-BR",
+        "rule": "Use faster than para dizer qual opção leva menos tempo.",
+        "examples": [
+          {
+            "en": "The metro is faster than the tram.",
+            "pt": "O metrô é mais rápido do que o bonde."
+          }
+        ]
+      },
+      {
+        "label": "Preço",
+        "labelLanguage": "pt-BR",
+        "rule": "Use cheaper than para dizer qual custa menos.",
+        "examples": [
+          {
+            "en": "The tram is cheaper than the metro.",
+            "pt": "O bonde é mais barato do que o metrô."
+          }
+        ]
+      },
+      {
+        "label": "Preferência",
+        "labelLanguage": "pt-BR",
+        "rule": "Use because para ligar uma escolha ao que importa para você.",
+        "examples": [
+          {
+            "en": "Let's take the metro because we're late.",
+            "pt": "Vamos de metrô porque estamos atrasados."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como dizer que um assento é mais confortável do que outro?",
+      "answer": "This seat is more comfortable than that one."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "comparatives-british-council-teens",
+      "title": "Comparar opções em uma conversa",
+      "source": "British Council LearnEnglish Teens",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/comparative-superlative-adjectives",
+      "focus": "Observe como os personagens comparam restaurantes e repare em nearer than e em outros comparativos destacados."
+    }
+  ],
+  "vocabulary": [
+    { "en": "fare", "pt": "tarifa", "category": "noun" },
+    { "en": "trip", "pt": "viagem, trajeto", "category": "noun" },
+    { "en": "faster than", "pt": "mais rápido do que", "category": "expression" },
+    { "en": "cheaper than", "pt": "mais barato do que", "category": "expression" }
+  ],
+  "examples": [
+    { "en": "The bus is cheaper than the train.", "pt": "O ônibus é mais barato do que o trem.", "context": "Você compara o preço das passagens." },
+    { "en": "The train is faster than the bus.", "pt": "O trem é mais rápido do que o ônibus.", "context": "Você compara a duração do trajeto." },
+    { "en": "Let's take the bus because we have plenty of time.", "pt": "Vamos de ônibus porque temos bastante tempo.", "context": "Você faz uma escolha e explica o motivo." }
+  ],
+  "materials": [
+    {
+      "id": "opcoes-de-viagem",
+      "title": "Bus or train to Lake Park?",
+      "kind": "reading",
+      "paragraphs": ["Bus to Lake Park\nTravel time: 45 minutes\nFare: $4", "Train to Lake Park\nTravel time: 25 minutes\nFare: $7"],
+      "translation": ["Ônibus para Lake Park\nDuração do trajeto: 45 minutos\nTarifa: $4", "Trem para Lake Park\nDuração do trajeto: 25 minutos\nTarifa: $7"]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "comparar-com-than",
+      "title": "Ligar as duas opções de uma comparação",
+      "hint": "Qual palavra completa faster ___ the bus?",
+      "feedback": "Use than antes da opção que serve de referência na comparação.",
+      "example": { "en": "This café is quieter than the one next door.", "pt": "Este café é mais silencioso do que o café ao lado." },
+      "variants": [
+        { "id": "rua-mais-longa", "prompt": "Complete a comparação de comprimento com uma palavra.", "sentence": "This street is longer ___ that one.", "acceptedAnswers": ["than"] },
+        { "id": "assento-mais-confortavel", "prompt": "Complete a comparação de conforto com uma palavra.", "sentence": "This seat is more comfortable ___ mine.", "acceptedAnswers": ["than"] }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "escolher-a-frase-que-compara",
+      "type": "choice",
+      "prompt": "Leia as duas opções. Qual frase descreve os preços corretamente?",
+      "materialIds": ["opcoes-de-viagem"],
+      "options": ["The bus is cheaper than the train.", "The train is cheaper than the bus.", "The tickets are the same price."],
+      "correctAnswer": "The bus is cheaper than the train.",
+      "feedback": "O ônibus custa quatro dólares e o trem custa sete. Cheaper than significa mais barato do que."
+    },
+    {
+      "id": "completar-comparacao-de-tempo",
+      "type": "text",
+      "prompt": "Complete «O trem é mais rápido que o ônibus». Digite a palavra que falta.",
+      "sentence": "The train is faster ___ the bus.",
+      "acceptedAnswers": ["than"],
+      "skillId": "comparar-com-than",
+      "feedback": "Than vem depois de faster e apresenta a segunda opção da comparação."
+    },
+    {
+      "id": "recomendar-um-transporte",
+      "type": "speaking",
+      "prompt": "Você e uma amiga têm tempo, mas querem gastar até cinco dólares cada. Em inglês, compare ônibus e trem e diga qual vocês devem pegar e por quê.",
+      "materialIds": ["opcoes-de-viagem"],
+      "modelAnswer": "The train is faster than the bus, but it costs seven dollars. Let's take the bus because it's only four dollars.",
+      "criteria": ["Comparei as duas opções.", "Escolhi a opção de até cinco dólares.", "Expliquei a escolha com um dado do quadro."]
+    }
+  ]
+}

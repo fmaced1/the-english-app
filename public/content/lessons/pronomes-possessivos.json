@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "id": "pronomes-possessivos",
+  "title": "Possessivos",
+  "level": "A1",
+  "objective": "Diga de quem é uma tarefa ou um arquivo usando my, your, our e formas como mine ou yours.",
+  "explanation": "Antes de um nome, use my, your, his, her, its, our ou their. Em my task, my indica de quem é a tarefa, e task nomeia o item. Escolha a palavra pela pessoa ou coisa a que o item pertence, não pelo gênero da palavra em português.\n\nQuando o item já está claro, use mine, yours, his, hers, ours ou theirs sem repetir o nome. My report vira mine. Her report vira hers. His tem a mesma forma nas duas posições.",
+  "infographic": {
+    "title": "Antes do nome ou no lugar do nome?",
+    "description": "Decida se você vai dizer o nome do item ou se o contexto já diz qual é.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "My, your, our",
+        "rule": "Vêm antes do item ou da tarefa.",
+        "examples": [
+          {
+            "en": "my task",
+            "pt": "minha tarefa"
+          },
+          {
+            "en": "our report",
+            "pt": "nosso relatório"
+          }
+        ]
+      },
+      {
+        "label": "Mine, yours, ours",
+        "rule": "Substituem o grupo inteiro quando o item já está claro.",
+        "examples": [
+          {
+            "en": "The task is mine.",
+            "pt": "A tarefa é minha."
+          },
+          {
+            "en": "The report is ours.",
+            "pt": "O relatório é nosso."
+          }
+        ]
+      },
+      {
+        "label": "His, her, their",
+        "rule": "Antes do nome, indicam a quem o item pertence.",
+        "examples": [
+          {
+            "en": "her file",
+            "pt": "o arquivo dela"
+          },
+          {
+            "en": "their tickets",
+            "pt": "os chamados deles"
+          }
+        ]
+      },
+      {
+        "label": "His, hers, theirs",
+        "rule": "Funcionam sem repetir o nome do item.",
+        "examples": [
+          {
+            "en": "That file is hers.",
+            "pt": "Aquele arquivo é dela."
+          },
+          {
+            "en": "The tickets are theirs.",
+            "pt": "Os chamados são deles."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Escreva «nosso arquivo» e «O arquivo é nosso».",
+      "answer": "Our file. → The file is ours. Use our com file e ours sozinho."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "task",
+      "pt": "tarefa",
+      "category": "noun",
+      "example": "My task is to write the tests."
+    },
+    {
+      "en": "report",
+      "pt": "relatório",
+      "category": "noun",
+      "example": "Our report is ready."
+    },
+    {
+      "en": "file",
+      "pt": "arquivo",
+      "category": "noun",
+      "example": "This file is hers."
+    },
+    {
+      "en": "ticket",
+      "pt": "chamado",
+      "category": "noun",
+      "example": "Is that ticket yours?"
+    },
+    {
+      "en": "team",
+      "pt": "equipe",
+      "category": "noun",
+      "example": "Their team will help us."
+    },
+    {
+      "en": "update",
+      "pt": "atualização",
+      "category": "noun",
+      "example": "Her update is in the chat."
+    }
+  ],
+  "examples": [
+    {
+      "en": "My task is to check the report.",
+      "pt": "Minha tarefa é conferir o relatório.",
+      "context": "Use na daily para explicar por qual tarefa você é responsável.",
+      "audio": "media/pronomes-possessivos-exemplo-1.wav"
+    },
+    {
+      "en": "Our report is ready.",
+      "pt": "Nosso relatório está pronto.",
+      "context": "Avise que o relatório pertence à equipe.",
+      "audio": "media/pronomes-possessivos-exemplo-2.wav"
+    },
+    {
+      "en": "This ticket is hers.",
+      "pt": "Este chamado é dela.",
+      "context": "Identifique quem é responsável por um chamado que já está na conversa.",
+      "audio": "media/pronomes-possessivos-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "possessivos-dialogo",
+      "title": "Possessivos em uma conversa",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/personal-pronouns-possessives",
+      "focus": "Observe a diferença entre um possessivo antes do substantivo e uma forma usada sozinha. A página tem transcrição."
+    },
+    {
+      "id": "possessivos-comparacao",
+      "title": "Compare my e mine",
+      "source": "Learn English with Alex · engVid",
+      "language": "Em inglês",
+      "url": "https://www.engvid.com/possession-my-mine/",
+      "focus": "Compare os pares my/mine e your/yours e pause para escrever um exemplo seu."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "possessivo-com-nome",
+      "title": "Possessivos antes de um nome",
+      "hint": "A palavra seguinte nomeia o item? Escolha pela pessoa a quem ele pertence.",
+      "feedback": "Coloque my, your, his, her, its, our ou their antes de um substantivo.",
+      "example": {
+        "en": "Their report is ready.",
+        "pt": "O relatório deles está pronto."
+      },
+      "variants": [
+        {
+          "id": "nosso-time-no-prazo",
+          "prompt": "Complete «Nossa equipe vai entregar hoje». Digite só o possessivo.",
+          "sentence": "___ team will deliver today.",
+          "acceptedAnswers": [
+            "our"
+          ]
+        },
+        {
+          "id": "atualizacao-dela",
+          "prompt": "Complete «A atualização dela está no chat». Digite só o possessivo.",
+          "sentence": "___ update is in the chat.",
+          "acceptedAnswers": [
+            "her"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronome-possessivo",
+      "title": "Possessivos usados sozinhos",
+      "hint": "O item já foi citado. Use a forma que substitui o grupo inteiro.",
+      "feedback": "Use mine, yours, his, hers, ours ou theirs sem repetir o item.",
+      "example": {
+        "en": "The report is theirs.",
+        "pt": "O relatório é deles."
+      },
+      "variants": [
+        {
+          "id": "chamados-sao-de-voces",
+          "prompt": "Complete «Esses chamados são de vocês». Digite só o possessivo.",
+          "sentence": "Those tickets are ___.",
+          "acceptedAnswers": [
+            "yours"
+          ]
+        },
+        {
+          "id": "arquivo-e-dela",
+          "prompt": "Complete «O arquivo é dela». Digite só o possessivo.",
+          "sentence": "The file is ___.",
+          "acceptedAnswers": [
+            "hers"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "my-com-task",
+      "skillId": "possessivo-com-nome",
+      "type": "choice",
+      "prompt": "Complete «Minha tarefa é escrever os testes».",
+      "sentence": "___ task is to write the tests.",
+      "options": [
+        "Mine",
+        "My",
+        "Me"
+      ],
+      "correctAnswer": "My",
+      "feedback": "My vem antes de task. Mine pode ficar no lugar de my task.",
+      "study": {
+        "title": "Olhe para a palavra seguinte",
+        "explanation": "Se o item aparece logo depois, use a forma que acompanha o nome.",
+        "example": {
+          "parts": [
+            {
+              "label": "Possessivo",
+              "en": "My"
+            },
+            {
+              "label": "Item",
+              "en": "file"
+            },
+            {
+              "label": "Estado",
+              "en": "is ready."
+            }
+          ],
+          "pt": "Meu arquivo está pronto."
+        },
+        "videoIds": [
+          "possessivos-dialogo",
+          "possessivos-comparacao"
+        ]
+      }
+    },
+    {
+      "id": "hers-sem-repetir",
+      "skillId": "pronome-possessivo",
+      "type": "choice",
+      "prompt": "Complete «O arquivo é dela». Já sabemos de qual arquivo se trata.",
+      "sentence": "The file is ___.",
+      "options": [
+        "her",
+        "she",
+        "hers"
+      ],
+      "correctAnswer": "hers",
+      "feedback": "Hers funciona sem um substantivo depois. Her file é a forma com o nome.",
+      "study": {
+        "title": "O item já foi mencionado",
+        "explanation": "Use um pronome possessivo para mostrar de quem é o item sem repetir o nome.",
+        "example": {
+          "parts": [
+            {
+              "label": "Item já conhecido",
+              "en": "The report"
+            },
+            {
+              "label": "De quem é",
+              "en": "is ours."
+            }
+          ],
+          "pt": "O relatório é nosso."
+        },
+        "videoIds": [
+          "possessivos-dialogo",
+          "possessivos-comparacao"
+        ]
+      }
+    },
+    {
+      "id": "our-com-report",
+      "skillId": "possessivo-com-nome",
+      "type": "text",
+      "prompt": "Complete «Nosso relatório precisa de uma revisão». Digite só o possessivo.",
+      "sentence": "___ report needs a review.",
+      "acceptedAnswers": [
+        "our"
+      ],
+      "feedback": "Use our antes de report. Para usar o possessivo sozinho, escolha ours.",
+      "study": {
+        "title": "Indique algo da equipe",
+        "explanation": "Quando o item é de quem fala e de outras pessoas, use our antes do nome.",
+        "example": {
+          "parts": [
+            {
+              "label": "Possessivo e grupo",
+              "en": "Our team"
+            },
+            {
+              "label": "Ação",
+              "en": "will help."
+            }
+          ],
+          "pt": "Nossa equipe vai ajudar."
+        },
+        "videoIds": [
+          "possessivos-dialogo",
+          "possessivos-comparacao"
+        ]
+      }
+    },
+    {
+      "id": "their-com-files",
+      "skillId": "possessivo-com-nome",
+      "type": "text",
+      "prompt": "Complete «Os arquivos deles estão na pasta». Digite só o possessivo.",
+      "sentence": "___ files are in the folder.",
+      "acceptedAnswers": [
+        "their"
+      ],
+      "feedback": "Their vem antes do nome files. Theirs substitui their files.",
+      "study": {
+        "title": "O nome ainda vai aparecer",
+        "explanation": "Para um item que pertence a eles ou a elas, use their antes do nome.",
+        "example": {
+          "parts": [
+            {
+              "label": "Possessivo e item",
+              "en": "Their tickets"
+            },
+            {
+              "label": "Estado",
+              "en": "are open."
+            }
+          ],
+          "pt": "Os chamados deles estão abertos."
+        },
+        "videoIds": [
+          "possessivos-dialogo",
+          "possessivos-comparacao"
+        ]
+      }
+    },
+    {
+      "id": "rescrever-com-yours",
+      "skillId": "pronome-possessivo",
+      "type": "text",
+      "prompt": "Complete para dizer «Este chamado é seu». Digite só o possessivo que substitui your ticket.",
+      "sentence": "This ticket is ___.",
+      "acceptedAnswers": [
+        "yours"
+      ],
+      "feedback": "Your acompanha ticket. Yours funciona sozinho depois de is.",
+      "study": {
+        "title": "Evite repetir o nome",
+        "explanation": "Quando você já disse o item, escolha a forma independente que corresponde à pessoa.",
+        "example": {
+          "parts": [
+            {
+              "label": "Item",
+              "en": "This task"
+            },
+            {
+              "label": "De quem é",
+              "en": "is mine."
+            }
+          ],
+          "pt": "Esta tarefa é minha."
+        },
+        "videoIds": [
+          "possessivos-dialogo",
+          "possessivos-comparacao"
+        ]
+      }
+    },
+    {
+      "id": "atualizar-responsavel",
+      "skillId": "pronome-possessivo",
+      "type": "text",
+      "prompt": "Escreva «O relatório é nosso». Use report e o possessivo sozinho.",
+      "acceptedAnswers": [
+        "The report is ours.",
+        "The report is ours"
+      ],
+      "feedback": "Ours indica que o relatório é nosso sem repetir our report.",
+      "study": {
+        "title": "Informe de quem é a responsabilidade",
+        "explanation": "Em uma mensagem curta, nomeie a tarefa, use is e depois o possessivo independente.",
+        "example": {
+          "parts": [
+            {
+              "label": "Item",
+              "en": "The ticket"
+            },
+            {
+              "label": "De quem é",
+              "en": "is hers."
+            }
+          ],
+          "pt": "O chamado é dela."
+        },
+        "videoIds": [
+          "possessivos-dialogo",
+          "possessivos-comparacao"
+        ]
+      }
+    },
+    {
+      "id": "dizer-minha-tarefa",
+      "skillId": "possessivo-com-nome",
+      "type": "speaking",
+      "prompt": "Diga «Minha tarefa é conferir o relatório».",
+      "modelAnswer": "My task is to check the report.",
+      "study": {
+        "title": "Comece pelo que você faz na equipe",
+        "explanation": "My vem antes de task e is to introduz a atividade pela qual você responde.",
+        "example": {
+          "parts": [
+            {
+              "label": "Responsabilidade",
+              "en": "My task is"
+            },
+            {
+              "label": "Ação",
+              "en": "to open the ticket."
+            }
+          ],
+          "pt": "Minha tarefa é abrir o chamado."
+        },
+        "videoIds": [
+          "possessivos-dialogo",
+          "possessivos-comparacao"
+        ]
+      },
+      "audio": "media/pronomes-possessivos-dizer-minha-tarefa.wav"
+    },
+    {
+      "id": "perguntar-se-arquivo-e-seu",
+      "skillId": "pronome-possessivo",
+      "type": "speaking",
+      "prompt": "Pergunte «Esse arquivo é seu?» com that file e o possessivo sozinho.",
+      "modelAnswer": "Is that file yours?",
+      "study": {
+        "title": "Confirme de quem é o item",
+        "explanation": "Comece a pergunta com Is, diga o item e termine com a forma possessiva sem nome.",
+        "example": {
+          "parts": [
+            {
+              "label": "Item na pergunta",
+              "en": "Is that ticket"
+            },
+            {
+              "label": "Posse",
+              "en": "yours?"
+            }
+          ],
+          "pt": "Esse chamado é seu?"
+        },
+        "videoIds": [
+          "possessivos-dialogo",
+          "possessivos-comparacao"
+        ]
+      },
+      "audio": "media/pronomes-possessivos-perguntar-se-arquivo-e-seu.wav"
+    }
+  ]
+}

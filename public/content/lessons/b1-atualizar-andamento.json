@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-atualizar-andamento",
+  "title": "Dar uma atualização de andamento",
+  "level": "B1",
+  "objective": "Dizer o que já foi feito, o que falta e qual é o próximo passo.",
+  "explanation": "Na atualização da equipe, escute em três blocos. Identifique o que já terminou, aquilo que ainda aguarda outra pessoa e a ação planejada. Volte ao áudio para conferir os dias e a condição que pode mudar o prazo.\n\nUse already entre have ou has e o particípio para destacar uma ação já realizada. Use yet no fim de uma frase negativa para marcar algo esperado que continua pendente. Feche com a ação seguinte e, quando couber, um prazo.",
+  "vocabulary": [
+    {
+      "en": "draft",
+      "pt": "rascunho",
+      "category": "noun"
+    },
+    {
+      "en": "on track",
+      "pt": "dentro do planejado",
+      "category": "expression"
+    },
+    {
+      "en": "waiting for",
+      "pt": "aguardando",
+      "category": "expression"
+    },
+    {
+      "en": "by Friday",
+      "pt": "até sexta-feira",
+      "category": "expression"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I’ve already sent the draft, but I haven’t heard back yet.",
+      "pt": "Já enviei o rascunho, mas ainda não recebi resposta."
+    },
+    {
+      "en": "We’re on track to send the updated version by Friday.",
+      "pt": "Estamos dentro do planejado para enviar a versão atualizada até sexta-feira."
+    }
+  ],
+  "materials": [
+    {
+      "id": "atualizacao-equipe",
+      "title": "A quick team update",
+      "kind": "listening",
+      "transcript": [
+        "I’ve already uploaded the first draft and sent the link to Nina. I haven’t added the sales figures yet because I’m still waiting for Finance.",
+        "Nina will check the layout this afternoon. I’ll add the figures tomorrow morning if I get them today. We’re still on track for Friday, but please tell me if Finance needs more time."
+      ],
+      "glossary": [
+        {
+          "en": "uploaded",
+          "pt": "carreguei no sistema"
+        },
+        {
+          "en": "sales figures",
+          "pt": "números de vendas"
+        },
+        {
+          "en": "layout",
+          "pt": "diagramação"
+        }
+      ],
+      "audio": "media/b1-atualizar-andamento-atualizacao-equipe.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-bloqueio",
+      "type": "choice",
+      "prompt": "O que impede a pessoa de completar o rascunho agora?",
+      "options": [
+        "A revisão de layout já foi cancelada.",
+        "Faltam os números que a equipe Finance deve enviar.",
+        "O rascunho ainda não foi carregado."
+      ],
+      "correctAnswer": "Faltam os números que a equipe Finance deve enviar.",
+      "feedback": "O arquivo já foi enviado. O que falta são os números de vendas solicitados a Finance.",
+      "materialIds": [
+        "atualizacao-equipe"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete a negativa com o equivalente a “ainda”.",
+      "sentence": "We haven’t received the quarterly numbers ___.",
+      "acceptedAnswers": [
+        "yet"
+      ],
+      "feedback": "Yet no fim de uma negativa com present perfect indica que a ação esperada ainda não aconteceu.",
+      "skillId": "marcar-pendencia-com-yet"
+    },
+    {
+      "id": "fazer-atualizacao",
+      "type": "speaking",
+      "prompt": "Dê uma atualização de 20 a 30 segundos. Você concluiu a pesquisa, aguarda a confirmação de um preço e pretende enviar o orçamento amanhã se a confirmação chegar.",
+      "modelAnswer": "I’ve already finished the research. I haven’t received confirmation of the price yet, so I’m waiting to finish the budget. I’ll send it tomorrow if I get confirmation today.",
+      "criteria": [
+        "Disse o que concluí.",
+        "Expliquei o que está pendente.",
+        "Dei um próximo passo com prazo ou condição."
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "marcar-pendencia-com-yet",
+      "title": "Mostrar que algo ainda não aconteceu",
+      "hint": "Coloque o advérbio de estado no fim da frase negativa.",
+      "feedback": "Yet no fim de uma negativa com present perfect indica que a ação esperada ainda não aconteceu.",
+      "example": {
+        "en": "I’ve already sent the draft, but I haven’t heard back yet.",
+        "pt": "Já enviei o rascunho, mas ainda não recebi resposta."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Mostre que o rascunho ainda não foi aprovado.",
+          "sentence": "They haven’t approved the draft ___.",
+          "acceptedAnswers": [
+            "yet"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete para dizer que ainda não testou a versão nova.",
+          "sentence": "I haven’t tested the new version ___.",
+          "acceptedAnswers": [
+            "yet"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Feito, pendente e próximo passo",
+    "description": "Use três frases curtas para orientar a equipe sobre o andamento.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Feito",
+        "rule": "Use present perfect com already para uma etapa concluída.",
+        "examples": [
+          {
+            "en": "We’ve already checked the totals.",
+            "pt": "Já conferimos os totais."
+          }
+        ]
+      },
+      {
+        "label": "Pendente",
+        "rule": "Coloque yet no fim da negativa e diga o que falta.",
+        "examples": [
+          {
+            "en": "We haven’t received approval yet.",
+            "pt": "Ainda não recebemos a aprovação."
+          }
+        ]
+      },
+      {
+        "label": "Próximo passo",
+        "rule": "Dê uma ação e a condição necessária para executá-la.",
+        "examples": [
+          {
+            "en": "I’ll send the budget tomorrow if we get approval today.",
+            "pt": "Vou enviar o orçamento amanhã se recebermos a aprovação hoje."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Em uma atualização negativa com yet, onde você coloca yet?",
+      "answer": "No fim da frase, como em We haven’t received approval yet."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "already-and-yet",
+      "title": "Use just, already and yet correctly!",
+      "source": "BBC Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=OHgz_Y3R_5I",
+      "focus": "Distinga o sentido de already e yet e pratique uma frase curta de andamento com cada palavra."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+.study-layout.phrasebook { max-width: 54rem; }
+.phrasebook .study-heading { padding: 0; }
+.phrasebook .study-heading h1 { margin: 0; }
+.phrasebook :is(.it-practice-section, .phrase-index, .phrase-group) h2 { font-size: clamp(1.16rem, 3vw, 1.4rem); line-height: 1.35; }
+.it-practice-list {
+  display: grid;
+  gap: 1px;
+  margin-top: var(--space-3);
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--line);
+  list-style: none;
+}
+.it-practice-link {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  height: 100%;
+  gap: 4px;
+  padding: var(--space-3) var(--space-4);
+  background: var(--field);
+  overflow-wrap: anywhere;
+}
+.it-practice-link:hover, .it-practice-link:focus-visible { background: var(--surface-raised); }
+.it-practice-list .it-practice-link:focus-visible { outline-offset: -3px; }
+.it-practice-list h3 { font-size: 1.05rem; line-height: 1.35; }
+.it-practice-list p { color: var(--muted); font-size: .95rem; line-height: 1.6; }
+.it-level { color: var(--accent); }
+.it-practice-action { display: inline-flex; align-items: center; align-self: end; gap: var(--space-2); margin-top: 4px; color: var(--accent); font-size: .88rem; font-weight: var(--weight-strong); }
+
+.phrase-index h2, .phrase-group h2 { scroll-margin-block-start: var(--space-4); }
+.phrase-index ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 0 var(--space-4);
+  margin-top: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+.phrase-index .text-link, .phrase-index-return { min-height: 44px; }
+.phrase-index .text-link { display: flex; justify-content: space-between; max-width: 100%; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.phrase-index-return { margin-top: var(--space-2); }
+
+.phrase-list { margin-top: var(--space-2); padding: 0; list-style: none; }
+.phrase-list li { padding: var(--space-4) 0; overflow-wrap: anywhere; }
+.phrase-list li + li { border-top: 1px solid var(--line); }
+.phrase-en { max-width: var(--reading-measure); font-size: var(--reading-size); font-weight: var(--weight-medium); line-height: 1.5; }
+.phrase-pt, .phrase-context { max-width: var(--reading-measure); margin-top: 5px; color: var(--muted); line-height: 1.6; }
+.phrase-context { font-size: .94rem; }
+
+.it-practice .study-heading h1 { margin: 0 0 var(--space-2); }
+.it-practice .exercise { min-width: 0; }
+.it-practice .exercise > h2 { margin: 6px 0 var(--space-4); font-size: clamp(1.15rem, 3vw, 1.5rem); }
+
+@media (min-width: 56rem) {
+  .it-practice-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

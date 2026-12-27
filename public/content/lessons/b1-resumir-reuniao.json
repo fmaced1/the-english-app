@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-resumir-reuniao",
+  "title": "Resumir uma reunião curta",
+  "level": "B1",
+  "objective": "Distinguir decisões de pendências e registrar quem vai fazer o quê e quando.",
+  "explanation": "Leia as notas da oficina e separe o que já foi decidido do que exige outra conversa. Para cada ação, anote responsável e prazo. Procure after para perceber se uma tarefa precisa esperar pela conclusão de outra.\n\nAbra o resumo com We agreed to e a decisão principal. Em seguida, escreva uma frase por ação, com quem faz e quando. Para um assunto que ainda depende de informação, feche com is still open e diga o que será verificado.",
+  "vocabulary": [
+    {
+      "en": "agree",
+      "pt": "concordar",
+      "category": "verb"
+    },
+    {
+      "en": "take notes",
+      "pt": "fazer anotações",
+      "category": "expression"
+    },
+    {
+      "en": "follow-up",
+      "pt": "acompanhamento",
+      "category": "noun"
+    },
+    {
+      "en": "still open",
+      "pt": "ainda em aberto",
+      "category": "expression"
+    }
+  ],
+  "examples": [
+    {
+      "en": "We agreed to keep the date, and Mia will book the room by Tuesday.",
+      "pt": "Combinamos de manter a data, e Mia vai reservar a sala até terça-feira."
+    },
+    {
+      "en": "The choice of speaker is still open.",
+      "pt": "A escolha de quem vai palestrar ainda está em aberto."
+    }
+  ],
+  "materials": [
+    {
+      "id": "notas-oficina",
+      "title": "Notes from the workshop meeting",
+      "kind": "reading",
+      "paragraphs": [
+        "The group agreed to keep the workshop on 18 June. Mia will book a room by Tuesday, and Leo will send the invitation on Wednesday after the room is confirmed.",
+        "They discussed inviting an outside speaker, but made no decision. Mia will ask the committee about the budget and report back at next week’s meeting."
+      ],
+      "glossary": [
+        {
+          "en": "made no decision",
+          "pt": "não tomou nenhuma decisão"
+        },
+        {
+          "en": "report back",
+          "pt": "retornar com informações"
+        },
+        {
+          "en": "confirmed",
+          "pt": "confirmada"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "separar-decisao-pendencia",
+      "type": "choice",
+      "prompt": "Qual assunto ficou em aberto?",
+      "options": [
+        "A participação de uma pessoa convidada para falar.",
+        "A data de 18 de junho.",
+        "A pessoa responsável por reservar a sala."
+      ],
+      "correctAnswer": "A participação de uma pessoa convidada para falar.",
+      "feedback": "A data e a responsabilidade pela sala estão definidas. Um convite externo depende da consulta sobre a verba.",
+      "materialIds": [
+        "notas-oficina"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete a construção que registra uma decisão.",
+      "sentence": "We agreed ___ meet on Thursday.",
+      "acceptedAnswers": [
+        "to"
+      ],
+      "feedback": "Use agreed to antes do verbo no infinitivo para registrar uma ação combinada.",
+      "skillId": "resumir-acordo-com-to"
+    },
+    {
+      "id": "redigir-resumo",
+      "type": "writing",
+      "prompt": "Escreva em inglês um resumo para quem faltou. Registre a data, o que Mia e Leo vão fazer, a ordem das ações e o ponto que ainda depende de decisão.",
+      "modelAnswer": "We agreed to keep the workshop on 18 June. Mia will book a room by Tuesday. Once it’s confirmed, Leo will send the invitation on Wednesday. The outside speaker is still open. Mia will find out what we can spend and report back next week.",
+      "criteria": [
+        "Separei decisão e pendência.",
+        "Indiquei responsáveis e prazos.",
+        "Mostrei que o convite depende da confirmação da sala."
+      ],
+      "materialIds": [
+        "notas-oficina"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "resumir-acordo-com-to",
+      "title": "Relatar uma decisão com agreed to",
+      "hint": "Depois de agreed, mantenha o marcador do infinitivo.",
+      "feedback": "Use agreed to antes do verbo no infinitivo para registrar uma ação combinada.",
+      "example": {
+        "en": "We agreed to keep the date, and Mia will book the room by Tuesday.",
+        "pt": "Combinamos de manter a data, e Mia vai reservar a sala até terça-feira."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete o resumo da decisão tomada.",
+          "sentence": "They agreed ___ publish the schedule tomorrow.",
+          "acceptedAnswers": [
+            "to"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete a construção com agreed e o verbo.",
+          "sentence": "The group agreed ___ keep the original date.",
+          "acceptedAnswers": [
+            "to"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Decisão, ação e pendência",
+    "description": "Classifique cada item das notas antes de escrever o resumo.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Decisão",
+        "rule": "Use agreed to e o verbo para indicar a ação combinada.",
+        "examples": [
+          {
+            "en": "We agreed to keep the original venue.",
+            "pt": "Combinamos de manter o local original."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      },
+      {
+        "label": "Ação",
+        "rule": "Identifique responsável, tarefa e prazo.",
+        "examples": [
+          {
+            "en": "Lena will confirm the number of guests by Tuesday.",
+            "pt": "Lena vai confirmar o número de convidados até terça-feira."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      },
+      {
+        "label": "Pendência",
+        "rule": "Nomeie o que está em aberto e a próxima verificação.",
+        "examples": [
+          {
+            "en": "The menu is still open. Lena will ask about prices.",
+            "pt": "O cardápio ainda está em aberto. Lena vai consultar os preços."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      }
+    ],
+    "recall": {
+      "question": "Quais três detalhes deixam uma ação fácil de acompanhar?",
+      "answer": "Quem vai fazê-la, qual é a ação e até quando ela deve ser concluída."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "meeting-actions",
+      "title": "English Business Meetings and Discussions",
+      "source": "Simple English Videos",
+      "language": "Em inglês",
+      "url": "https://www.simpleenglishvideos.com/english-meeting/",
+      "focus": "Na parte sobre decisões, observe como os participantes transformam uma decisão em tarefas com responsáveis."
+    }
+  ]
+}

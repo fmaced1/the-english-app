@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "id": "numeros-centenas-a-milhao",
+  "title": "Centenas a 1 milhão",
+  "level": "A1",
+  "objective": "Escreva números por extenso em preços, quantidades e relatórios até um milhão.",
+  "explanation": "Separe o número em grupos de três algarismos a partir da direita. Leia primeiro o grupo dos milhões, depois o dos milhares e por fim o restante. Assim, 12.405 vira twelve thousand four hundred (and) five. O inglês costuma usar vírgula no algarismo escrito: 12,405.\n\nDepois de um número exato, hundred, thousand e million ficam no singular. Em muitas variedades do inglês, and aparece antes da parte final de uma centena ou de um resto inferior a 100, como em two hundred and six ou three thousand and six.",
+  "infographic": {
+    "title": "Separe o número em blocos",
+    "description": "Leia os grupos da esquerda para a direita. Pule os grupos vazios e escreva as dezenas compostas com hífen.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Milhão",
+        "rule": "Use million depois do número de milhões.",
+        "examples": [
+          {
+            "en": "one million",
+            "pt": "1.000.000"
+          }
+        ]
+      },
+      {
+        "label": "Milhares",
+        "rule": "Leia o grupo e acrescente thousand.",
+        "examples": [
+          {
+            "en": "twenty-four thousand",
+            "pt": "24.000"
+          }
+        ]
+      },
+      {
+        "label": "Centenas e resto",
+        "rule": "Leia a centena e depois a dezena ou a unidade.",
+        "examples": [
+          {
+            "en": "six hundred and eight",
+            "pt": "608"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como você escreveria 3.260 por extenso?",
+      "answer": "Three thousand two hundred sixty ou three thousand two hundred and sixty."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "price",
+      "pt": "preço",
+      "category": "noun",
+      "example": "The price is five hundred dollars."
+    },
+    {
+      "en": "file",
+      "pt": "arquivo",
+      "category": "noun",
+      "example": "There are two thousand files."
+    },
+    {
+      "en": "hundred",
+      "pt": "cem",
+      "category": "noun",
+      "example": "We need one hundred boxes."
+    },
+    {
+      "en": "thousand",
+      "pt": "mil",
+      "category": "noun",
+      "example": "A thousand people visited the site."
+    },
+    {
+      "en": "million",
+      "pt": "milhão",
+      "category": "noun",
+      "example": "The site had one million visits."
+    },
+    {
+      "en": "report",
+      "pt": "relatório",
+      "category": "noun",
+      "example": "Read the report before the meeting."
+    }
+  ],
+  "examples": [
+    {
+      "en": "The price is five hundred dollars.",
+      "pt": "O preço é quinhentos dólares.",
+      "context": "Você confirma o orçamento de um equipamento.",
+      "audio": "media/numeros-centenas-a-milhao-exemplo-1.wav"
+    },
+    {
+      "en": "We need two thousand and fifty files.",
+      "pt": "Precisamos de dois mil e cinquenta arquivos.",
+      "context": "Você escreve uma quantidade em uma tarefa de migração.",
+      "audio": "media/numeros-centenas-a-milhao-exemplo-2.wav"
+    },
+    {
+      "en": "The report shows one million visits.",
+      "pt": "O relatório mostra um milhão de visitas.",
+      "context": "Você resume um indicador de uso do site.",
+      "audio": "media/numeros-centenas-a-milhao-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "numeros-grandes-exemplos",
+      "title": "Números grandes por grupos",
+      "source": "English Danny",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=PAr1fJnzZq8",
+      "focus": "Repare onde cada grupo recebe o nome hundred, thousand ou million."
+    },
+    {
+      "id": "numeros-grandes-precos",
+      "title": "Como ler números e preços",
+      "source": "engVid",
+      "language": "Em inglês",
+      "url": "https://www.engvid.com/speaking-english-saying-numbers/",
+      "focus": "Compare como os números aparecem em quantidades maiores e outros contextos."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "centenas-em-ingles",
+      "title": "Centenas e resto",
+      "hint": "Separe a centena da parte final. Você pode ligar as duas com and.",
+      "feedback": "Leia o número de centenas seguido de hundred. Depois, leia o que sobrou.",
+      "example": {
+        "en": "Four hundred and six.",
+        "pt": "Quatrocentos e seis."
+      },
+      "variants": [
+        {
+          "id": "preco-de-702",
+          "prompt": "Escreva 702 por extenso em inglês.",
+          "acceptedAnswers": [
+            "seven hundred two",
+            "seven hundred and two"
+          ]
+        },
+        {
+          "id": "preco-de-216",
+          "prompt": "Escreva 216 por extenso em inglês.",
+          "acceptedAnswers": [
+            "two hundred sixteen",
+            "two hundred and sixteen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milhares-e-milhao",
+      "title": "Milhares e milhões",
+      "hint": "Separe os algarismos em grupos de três e leia da esquerda para a direita.",
+      "feedback": "Depois do grupo dos milhares, use thousand. Depois do grupo dos milhões, use million.",
+      "example": {
+        "en": "Nine thousand visits.",
+        "pt": "Nove mil visitas."
+      },
+      "variants": [
+        {
+          "id": "contar-5030",
+          "prompt": "Escreva 5.030 por extenso em inglês.",
+          "acceptedAnswers": [
+            "five thousand thirty",
+            "five thousand and thirty"
+          ]
+        },
+        {
+          "id": "contar-87000",
+          "prompt": "Escreva 87.000 por extenso em inglês.",
+          "acceptedAnswers": [
+            "eighty-seven thousand",
+            "eighty seven thousand"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "escolher-milhar",
+      "type": "choice",
+      "prompt": "Qual opção corresponde a 2.000?",
+      "options": [
+        "two hundred",
+        "two thousand",
+        "two million"
+      ],
+      "correctAnswer": "two thousand",
+      "feedback": "Thousand indica mil. Two thousand é 2.000 e thousand continua no singular.",
+      "study": {
+        "title": "O grupo dos milhares",
+        "explanation": "Quando os três últimos algarismos são zero, leia só o grupo à esquerda e acrescente thousand.",
+        "example": {
+          "parts": [
+            {
+              "label": "Grupo à esquerda",
+              "en": "three"
+            },
+            {
+              "label": "Escala",
+              "en": "thousand"
+            }
+          ],
+          "pt": "Três mil."
+        },
+        "videoIds": [
+          "numeros-grandes-exemplos",
+          "numeros-grandes-precos"
+        ]
+      },
+      "skillId": "milhares-e-milhao"
+    },
+    {
+      "id": "escolher-milhao",
+      "type": "choice",
+      "prompt": "Qual opção corresponde a 1.000.000?",
+      "options": [
+        "one thousand",
+        "one hundred thousand",
+        "one million"
+      ],
+      "correctAnswer": "one million",
+      "feedback": "One million é 1.000.000. One hundred thousand é 100.000.",
+      "study": {
+        "title": "Três grupos",
+        "explanation": "Divida 1,000,000 em 1 | 000 | 000. O primeiro grupo é o dos milhões.",
+        "example": {
+          "parts": [
+            {
+              "label": "Grupo",
+              "en": "one million"
+            },
+            {
+              "label": "Item",
+              "en": "people"
+            }
+          ],
+          "pt": "Um milhão de pessoas."
+        },
+        "videoIds": [
+          "numeros-grandes-exemplos",
+          "numeros-grandes-precos"
+        ]
+      },
+      "skillId": "milhares-e-milhao"
+    },
+    {
+      "id": "escrever-305",
+      "type": "text",
+      "prompt": "Escreva 305 por extenso em inglês. Você pode usar a forma com ou sem and.",
+      "acceptedAnswers": [
+        "three hundred five",
+        "three hundred and five"
+      ],
+      "feedback": "Three hundred é 300. Acrescente five para chegar a 305.",
+      "study": {
+        "title": "Pule a dezena vazia",
+        "explanation": "Leia o grupo da centena e depois a unidade. Não é preciso dizer zero na dezena.",
+        "example": {
+          "parts": [
+            {
+              "label": "Centena",
+              "en": "four hundred"
+            },
+            {
+              "label": "Resto",
+              "en": "and eight"
+            }
+          ],
+          "pt": "Quatrocentos e oito."
+        },
+        "videoIds": [
+          "numeros-grandes-exemplos",
+          "numeros-grandes-precos"
+        ]
+      },
+      "skillId": "centenas-em-ingles"
+    },
+    {
+      "id": "escrever-4020",
+      "type": "text",
+      "prompt": "Digite 4.020 por extenso em inglês.",
+      "acceptedAnswers": [
+        "four thousand twenty",
+        "four thousand and twenty"
+      ],
+      "feedback": "Four thousand é 4.000. Acrescente twenty para o resto 20.",
+      "study": {
+        "title": "Leia o resto menor que cem",
+        "explanation": "Depois de thousand, leia os algarismos restantes como um número pequeno. And pode ligar as duas partes.",
+        "example": {
+          "parts": [
+            {
+              "label": "Milhares",
+              "en": "five thousand"
+            },
+            {
+              "label": "Resto",
+              "en": "and thirty"
+            }
+          ],
+          "pt": "Cinco mil e trinta."
+        },
+        "videoIds": [
+          "numeros-grandes-exemplos",
+          "numeros-grandes-precos"
+        ]
+      },
+      "skillId": "milhares-e-milhao"
+    },
+    {
+      "id": "escrever-120000",
+      "type": "text",
+      "prompt": "O relatório mostra 120.000 visitas. Digite só o número por extenso em inglês.",
+      "sentence": "The report shows ___ visits.",
+      "acceptedAnswers": [
+        "one hundred twenty thousand",
+        "one hundred and twenty thousand",
+        "a hundred twenty thousand",
+        "a hundred and twenty thousand"
+      ],
+      "feedback": "Leia 120 por inteiro e depois acrescente thousand. O último grupo é zero.",
+      "study": {
+        "title": "O grupo pode ter três algarismos",
+        "explanation": "Leia o grupo inteiro antes de dizer thousand. Em 110,000, o grupo dos milhares é 110.",
+        "example": {
+          "parts": [
+            {
+              "label": "Grupo 110",
+              "en": "one hundred and ten"
+            },
+            {
+              "label": "Escala e item",
+              "en": "thousand visits"
+            }
+          ],
+          "pt": "Cento e dez mil visitas."
+        },
+        "videoIds": [
+          "numeros-grandes-exemplos",
+          "numeros-grandes-precos"
+        ]
+      },
+      "skillId": "milhares-e-milhao"
+    },
+    {
+      "id": "mensagem-3200-arquivos",
+      "type": "text",
+      "prompt": "Escreva «Precisamos de três mil e duzentos arquivos». Use need e files, com o número por extenso.",
+      "acceptedAnswers": [
+        "We need three thousand two hundred files.",
+        "We need three thousand two hundred files"
+      ],
+      "feedback": "Three thousand two hundred é 3.200. Escreva a quantidade antes de files.",
+      "study": {
+        "title": "Informe uma quantidade ao time",
+        "explanation": "Leia os milhares e a centena que sobrou. Feche com o item que está contando.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pedido",
+              "en": "We need"
+            },
+            {
+              "label": "Milhares",
+              "en": "six thousand"
+            },
+            {
+              "label": "Centenas e item",
+              "en": "three hundred files."
+            }
+          ],
+          "pt": "Precisamos de seis mil e trezentos arquivos."
+        },
+        "videoIds": [
+          "numeros-grandes-exemplos",
+          "numeros-grandes-precos"
+        ]
+      },
+      "skillId": "centenas-em-ingles"
+    },
+    {
+      "id": "dizer-preco-900",
+      "type": "speaking",
+      "prompt": "Diga «O preço é novecentos dólares».",
+      "modelAnswer": "The price is nine hundred dollars.",
+      "study": {
+        "title": "Diga o valor sem pluralizar hundred",
+        "explanation": "Depois de um número exato, use hundred e termine pelo item ou moeda.",
+        "example": {
+          "parts": [
+            {
+              "label": "Preço",
+              "en": "The price is"
+            },
+            {
+              "label": "Valor",
+              "en": "seven hundred dollars."
+            }
+          ],
+          "pt": "O preço é setecentos dólares."
+        },
+        "videoIds": [
+          "numeros-grandes-exemplos",
+          "numeros-grandes-precos"
+        ]
+      },
+      "audio": "media/numeros-centenas-a-milhao-dizer-preco-900.wav",
+      "skillId": "centenas-em-ingles"
+    },
+    {
+      "id": "dizer-milhao-visitas",
+      "type": "speaking",
+      "prompt": "Diga «O site teve um milhão de visitas».",
+      "modelAnswer": "The site had one million visits.",
+      "study": {
+        "title": "Leia um número de relatório",
+        "explanation": "Combine o assunto, um verbo como had, o número e o que foi contado.",
+        "example": {
+          "parts": [
+            {
+              "label": "Assunto e verbo",
+              "en": "The site had"
+            },
+            {
+              "label": "Quantidade e item",
+              "en": "eight thousand visits."
+            }
+          ],
+          "pt": "O site teve oito mil visitas."
+        },
+        "videoIds": [
+          "numeros-grandes-exemplos",
+          "numeros-grandes-precos"
+        ]
+      },
+      "audio": "media/numeros-centenas-a-milhao-dizer-milhao-visitas.wav",
+      "skillId": "milhares-e-milhao"
+    }
+  ]
+}

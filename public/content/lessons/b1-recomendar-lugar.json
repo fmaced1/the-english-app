@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-recomendar-lugar",
+  "title": "Recomendar um lugar para alguém",
+  "level": "B1",
+  "objective": "Usar avaliações e preferências para recomendar uma opção com uma ressalva.",
+  "explanation": "Antes de recomendar um lugar, identifique as prioridades da pessoa. Nas avaliações do mercado e do museu, escolha detalhes que atendam a essas prioridades, como preço, duração, tema e abrigo da chuva.\n\nUse I’d recommend e explique a recomendação com uma informação específica. Inclua uma ressalva prática quando ela puder mudar os planos, como a falta de café no local ou a necessidade de chegar cedo.",
+  "vocabulary": [
+    {
+      "en": "crowded",
+      "pt": "lotado",
+      "category": "adjective"
+    },
+    {
+      "en": "worth visiting",
+      "pt": "vale a visita",
+      "category": "expression"
+    },
+    {
+      "en": "indoors",
+      "pt": "em ambiente fechado",
+      "category": "adverb"
+    },
+    {
+      "en": "unless",
+      "pt": "a menos que",
+      "category": "conjunction"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I’d recommend the market if you like trying local food.",
+      "pt": "Eu recomendaria o mercado se você gosta de experimentar comida local."
+    },
+    {
+      "en": "Get there early unless you enjoy waiting in line.",
+      "pt": "Chegue cedo, a menos que goste de esperar na fila."
+    }
+  ],
+  "materials": [
+    {
+      "id": "avaliacoes",
+      "title": "Two places for a Sunday visit",
+      "kind": "reading",
+      "paragraphs": [
+        "Sam on the Riverside Market: The food stalls were excellent, and we could pay by card everywhere. Most of the market is outdoors. When it rained, there were hardly any seats under cover.",
+        "Nora on the City Museum: The exhibition on old photographs took about an hour. The museum is small and costs nothing on Sundays. There’s no café inside, but there are several nearby."
+      ],
+      "glossary": [
+        {
+          "en": "food stalls",
+          "pt": "barracas de comida"
+        },
+        {
+          "en": "under cover",
+          "pt": "em área coberta"
+        },
+        {
+          "en": "nearby",
+          "pt": "nas proximidades"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "aplicar-preferencias",
+      "type": "choice",
+      "prompt": "Qual lugar faz mais sentido para uma pessoa que gosta de fotografia e quer ficar em um local coberto?",
+      "options": [
+        "O museu, pela exposição de fotos e pela visita em ambiente fechado.",
+        "O mercado, porque tem barracas de comida.",
+        "O mercado, porque todos os assentos ficam em área coberta."
+      ],
+      "correctAnswer": "O museu, pela exposição de fotos e pela visita em ambiente fechado.",
+      "feedback": "O museu atende às duas preferências. O mercado tem poucas opções de assento sob cobertura.",
+      "materialIds": [
+        "avaliacoes"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com o modal equivalente a “eu recomendaria”.",
+      "sentence": "I ___ recommend the museum on a rainy day.",
+      "acceptedAnswers": [
+        "would"
+      ],
+      "feedback": "I would recommend ou I’d recommend apresenta uma recomendação. Depois de would, use recommend na forma básica.",
+      "skillId": "recomendar-com-would"
+    },
+    {
+      "id": "recomendar-por-mensagem",
+      "type": "writing",
+      "prompt": "Um amigo tem duas horas livres, pouca verba e gosta de fotografia. Escreva duas ou três frases em inglês com a recomendação e uma ressalva prática.",
+      "modelAnswer": "I’d recommend the City Museum. The photography exhibition takes about an hour, and it’s free on Sundays. There’s no café inside, so you might want to stop for a drink nearby afterwards.",
+      "criteria": [
+        "Levei em conta o interesse e a verba.",
+        "Usei um detalhe verificável da avaliação.",
+        "Incluí uma ressalva relevante."
+      ],
+      "materialIds": [
+        "avaliacoes"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "recomendar-com-would",
+      "title": "Recomendar com I would",
+      "hint": "Use o modal que forma “eu recomendaria”.",
+      "feedback": "I would recommend ou I’d recommend apresenta uma recomendação. Depois de would, use recommend na forma básica.",
+      "example": {
+        "en": "I’d recommend the market if you like trying local food.",
+        "pt": "Eu recomendaria o mercado se você gosta de experimentar comida local."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete com o modal usado para sugerir “eu experimentaria”.",
+          "sentence": "I ___ try the market on a sunny day.",
+          "acceptedAnswers": [
+            "would"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete com um modal de recomendação.",
+          "sentence": "I ___ visit the museum first and look for a café afterwards.",
+          "acceptedAnswers": [
+            "would"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Preferência, recomendação e ressalva",
+    "description": "Monte uma recomendação que leve em conta a visita da outra pessoa.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Preferência",
+        "rule": "Comece pela condição relevante para quem vai visitar.",
+        "examples": [
+          {
+            "en": "If you enjoy street art, the old town is a good choice.",
+            "pt": "Se você gosta de arte de rua, o centro antigo é uma boa opção."
+          }
+        ]
+      },
+      {
+        "label": "Recomendação",
+        "rule": "Use I’d recommend e acrescente um motivo concreto.",
+        "examples": [
+          {
+            "en": "I’d recommend the guided walk because it’s free.",
+            "pt": "Eu recomendaria o passeio guiado porque é gratuito."
+          }
+        ]
+      },
+      {
+        "label": "Ressalva",
+        "rule": "Avise sobre um detalhe que muda o planejamento.",
+        "examples": [
+          {
+            "en": "Book in advance, though. The groups are small.",
+            "pt": "Só que é melhor reservar antes. Os grupos são pequenos."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "O que I’d significa em I’d recommend?",
+      "answer": "I would. Use recommend na forma básica depois de would."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "giving-advice",
+      "title": "Giving advice",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b2/giving-advice",
+      "focus": "Observe como If I were you, I’d leva em conta a situação de quem recebe a orientação."
+    }
+  ]
+}

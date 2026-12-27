@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "id": "frases-no-presente",
+  "title": "Frases no presente",
+  "level": "A1",
+  "objective": "Escreva a mesma rotina como afirmação, negativa e pergunta com do ou does.",
+  "explanation": "Use o presente simples para rotinas e fatos. Em uma afirmação, escreva I check ou We check. Com he, she ou it, use checks. Alguns verbos precisam de -es ou mudam a grafia, como go → goes e study → studies.\n\nEm negativas, escreva don’t ou doesn’t antes do verbo básico. Em perguntas, comece com Do ou Does. Depois de doesn’t ou does, escreva check, porque o auxiliar já indica a terceira pessoa.",
+  "infographic": {
+    "title": "A mesma rotina em três formas",
+    "description": "Observe o verbo check na frase sobre a mesma pessoa. Does e doesn’t assumem a marca de terceira pessoa.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Afirmação",
+        "rule": "Sujeito + verbo. Com she, use checks.",
+        "examples": [
+          {
+            "en": "She checks the report.",
+            "pt": "Ela confere o relatório."
+          }
+        ]
+      },
+      {
+        "label": "Negativa",
+        "rule": "Sujeito + does not + verbo básico.",
+        "examples": [
+          {
+            "en": "She doesn't check the report.",
+            "pt": "Ela não confere o relatório."
+          }
+        ]
+      },
+      {
+        "label": "Pergunta",
+        "rule": "Does + sujeito + verbo básico?",
+        "examples": [
+          {
+            "en": "Does she check the report?",
+            "pt": "Ela confere o relatório?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Transforme «He checks the file.» em negativa e pergunta.",
+      "answer": "He doesn't check the file. → Does he check the file? Use check depois de doesn't ou does."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "report",
+      "pt": "relatório",
+      "category": "noun",
+      "example": "She checks the report every day."
+    },
+    {
+      "en": "file",
+      "pt": "arquivo",
+      "category": "noun",
+      "example": "Do you open the file every morning?"
+    },
+    {
+      "en": "check",
+      "pt": "conferir, verificar",
+      "category": "verb",
+      "example": "I check the numbers."
+    },
+    {
+      "en": "ticket",
+      "pt": "chamado, ticket",
+      "category": "noun",
+      "example": "We open a ticket for each issue."
+    },
+    {
+      "en": "every day",
+      "pt": "todos os dias",
+      "category": "expression",
+      "example": "I read the report every day."
+    },
+    {
+      "en": "on Fridays",
+      "pt": "às sextas-feiras",
+      "category": "expression",
+      "example": "He doesn't work on Fridays."
+    }
+  ],
+  "examples": [
+    {
+      "en": "She checks the report every day.",
+      "pt": "Ela confere o relatório todos os dias.",
+      "context": "Você descreve uma responsabilidade recorrente.",
+      "audio": "media/frases-no-presente-exemplo-1.wav"
+    },
+    {
+      "en": "We don't open tickets on Sundays.",
+      "pt": "Não abrimos chamados aos domingos.",
+      "context": "Você explica o horário da equipe.",
+      "audio": "media/frases-no-presente-exemplo-2.wav"
+    },
+    {
+      "en": "Does he work with you?",
+      "pt": "Ele trabalha com você?",
+      "context": "Você confirma como o time está organizado.",
+      "audio": "media/frases-no-presente-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "presente-simples-cambridge",
+      "title": "Presente simples para rotinas e fatos",
+      "source": "Learn English with Cambridge",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=-h0owEpgVeI&t=59s",
+      "focus": "Veja como o verbo muda com he, she e it e como fica depois de does."
+    },
+    {
+      "id": "presente-simples-ellii",
+      "title": "Afirmativas, negativas e perguntas no presente",
+      "source": "Ellii",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=nvVdIJ0las0",
+      "focus": "Repare nas formas na afirmativa e faça o exercício rápido ao final."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "presente-afirmativa",
+      "title": "Afirmações no presente",
+      "hint": "Identifique o sujeito. He, she e it pedem atenção à terminação do verbo.",
+      "feedback": "No presente simples afirmativo, acrescente s aos verbos regulares com he, she e it.",
+      "example": {
+        "en": "She opens the file every day.",
+        "pt": "Ela abre o arquivo todos os dias."
+      },
+      "variants": [
+        {
+          "id": "ele-fecha-o-chamado",
+          "prompt": "Complete «Ele fecha o chamado todas as manhãs». Digite a forma de close.",
+          "sentence": "He ___ the ticket every morning.",
+          "acceptedAnswers": [
+            "closes"
+          ]
+        },
+        {
+          "id": "ela-le-toda-manha",
+          "prompt": "Complete «Ela lê o arquivo todas as manhãs». Digite a forma de read.",
+          "sentence": "She ___ the file every morning.",
+          "acceptedAnswers": [
+            "reads"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presente-negativa",
+      "title": "Negativas no presente",
+      "hint": "Escolha a forma de do para o sujeito. O verbo principal perde o s.",
+      "feedback": "Use don’t com I, you, we e they. Use doesn’t com he, she e it. O verbo depois fica na forma básica.",
+      "example": {
+        "en": "He doesn't call us on Fridays.",
+        "pt": "Ele não nos liga às sextas-feiras."
+      },
+      "variants": [
+        {
+          "id": "negativa-arquivo-domingo",
+          "prompt": "Passe «She reads the file on Sundays.» para a forma negativa.",
+          "acceptedAnswers": [
+            "She doesn't read the file on Sundays.",
+            "She doesn’t read the file on Sundays.",
+            "She doesn't read the file on Sundays",
+            "She doesn’t read the file on Sundays",
+            "She does not read the file on Sundays.",
+            "She does not read the file on Sundays"
+          ]
+        },
+        {
+          "id": "negativa-chamados-domingo",
+          "prompt": "Passe «We check the tickets on Sundays.» para a forma negativa.",
+          "acceptedAnswers": [
+            "We don't check the tickets on Sundays.",
+            "We don’t check the tickets on Sundays.",
+            "We don't check the tickets on Sundays",
+            "We don’t check the tickets on Sundays",
+            "We do not check the tickets on Sundays.",
+            "We do not check the tickets on Sundays"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presente-pergunta",
+      "title": "Perguntas no presente",
+      "hint": "Coloque o auxiliar antes do sujeito. Depois escreva o verbo na forma básica.",
+      "feedback": "Pergunte com Do antes de I, you, we ou they e com Does antes de he, she ou it.",
+      "example": {
+        "en": "Do they work here?",
+        "pt": "Eles trabalham aqui?"
+      },
+      "variants": [
+        {
+          "id": "pergunta-arquivo-rotina",
+          "prompt": "Transforme «He reads the file every day.» em uma pergunta de sim ou não.",
+          "acceptedAnswers": [
+            "Does he read the file every day?",
+            "Does he read the file every day"
+          ]
+        },
+        {
+          "id": "pergunta-ticket-rotina",
+          "prompt": "Transforme «They check the ticket every day.» em uma pergunta de sim ou não.",
+          "acceptedAnswers": [
+            "Do they check the ticket every day?",
+            "Do they check the ticket every day"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "reconhecer-she-checks",
+      "type": "choice",
+      "prompt": "Complete a afirmação sobre uma rotina.",
+      "sentence": "She ___ the report every day.",
+      "options": [
+        "checks",
+        "check",
+        "checking"
+      ],
+      "correctAnswer": "checks",
+      "feedback": "Na afirmativa, use checks com she. Com I ou we, use check.",
+      "study": {
+        "title": "Identifique quem faz a ação",
+        "explanation": "Em uma afirmação no presente, he, she ou it geralmente pedem -s no verbo.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "He"
+            },
+            {
+              "label": "Verbo com s",
+              "en": "reads"
+            },
+            {
+              "label": "Objeto",
+              "en": "the report."
+            }
+          ],
+          "pt": "Ele lê o relatório."
+        },
+        "videoIds": [
+          "presente-simples-cambridge",
+          "presente-simples-ellii"
+        ]
+      },
+      "skillId": "presente-afirmativa"
+    },
+    {
+      "id": "negativa-com-doesnt",
+      "type": "choice",
+      "prompt": "Escolha a forma correta para negar a rotina de uma pessoa.",
+      "sentence": "He ___ open the file on Fridays.",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "correctAnswer": "doesn't",
+      "feedback": "Com he, use doesn’t. O verbo depois fica na forma básica open.",
+      "study": {
+        "title": "Encontre o auxiliar da negativa",
+        "explanation": "Use doesn’t com he, she ou it. Use don’t com I, you, we e they.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "She"
+            },
+            {
+              "label": "Negativa",
+              "en": "doesn't"
+            },
+            {
+              "label": "Verbo e objeto",
+              "en": "close the ticket."
+            }
+          ],
+          "pt": "Ela não fecha o chamado."
+        },
+        "videoIds": [
+          "presente-simples-cambridge",
+          "presente-simples-ellii"
+        ]
+      },
+      "skillId": "presente-negativa"
+    },
+    {
+      "id": "verbo-com-s",
+      "type": "text",
+      "prompt": "Complete a afirmação. Digite só a forma correta de read.",
+      "sentence": "He ___ the report every morning.",
+      "acceptedAnswers": [
+        "reads"
+      ],
+      "feedback": "Use reads na afirmativa com he. Depois de does, a forma volta a ser read.",
+      "study": {
+        "title": "Afirmativa com he",
+        "explanation": "Acrescente -s ao verbo regular quando o sujeito é he ou she. Mantenha as outras partes da frase.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "She"
+            },
+            {
+              "label": "Verbo",
+              "en": "opens"
+            },
+            {
+              "label": "Objeto",
+              "en": "the file."
+            }
+          ],
+          "pt": "Ela abre o arquivo."
+        },
+        "videoIds": [
+          "presente-simples-cambridge",
+          "presente-simples-ellii"
+        ]
+      },
+      "skillId": "presente-afirmativa"
+    },
+    {
+      "id": "transformar-negativa",
+      "type": "text",
+      "prompt": "Passe «She checks the report on Fridays.» para a forma negativa.",
+      "acceptedAnswers": [
+        "She doesn't check the report on Fridays.",
+        "She doesn’t check the report on Fridays.",
+        "She doesn't check the report on Fridays",
+        "She doesn’t check the report on Fridays",
+        "She does not check the report on Fridays.",
+        "She does not check the report on Fridays"
+      ],
+      "feedback": "Coloque doesn’t antes de check. A marca de terceira pessoa fica no auxiliar.",
+      "study": {
+        "title": "Negue usando o verbo básico",
+        "explanation": "Depois de does not ou doesn’t, retire o -s do verbo da afirmativa.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e negativa",
+              "en": "He doesn't"
+            },
+            {
+              "label": "Verbo básico",
+              "en": "open"
+            },
+            {
+              "label": "Objeto e tempo",
+              "en": "the ticket on Fridays."
+            }
+          ],
+          "pt": "Ele não abre o chamado às sextas."
+        },
+        "videoIds": [
+          "presente-simples-cambridge",
+          "presente-simples-ellii"
+        ]
+      },
+      "skillId": "presente-negativa"
+    },
+    {
+      "id": "transformar-pergunta",
+      "type": "text",
+      "prompt": "Transforme «She checks the report every day.» em uma pergunta de sim ou não.",
+      "acceptedAnswers": [
+        "Does she check the report every day?",
+        "Does she check the report every day"
+      ],
+      "feedback": "Comece com Does, mantenha she e use check sem -s.",
+      "study": {
+        "title": "Faça uma pergunta específica",
+        "explanation": "Escolha Does quando o sujeito é he, she ou it. Depois use o verbo básico.",
+        "example": {
+          "parts": [
+            {
+              "label": "Auxiliar e sujeito",
+              "en": "Does he"
+            },
+            {
+              "label": "Verbo básico",
+              "en": "open"
+            },
+            {
+              "label": "Objeto e tempo",
+              "en": "the file every day?"
+            }
+          ],
+          "pt": "Ele abre o arquivo todos os dias?"
+        },
+        "videoIds": [
+          "presente-simples-cambridge",
+          "presente-simples-ellii"
+        ]
+      },
+      "skillId": "presente-pergunta"
+    },
+    {
+      "id": "escrever-rotina-time",
+      "type": "text",
+      "prompt": "Escreva «Nós conferimos o relatório todas as manhãs». Use check e every morning.",
+      "acceptedAnswers": [
+        "We check the report every morning.",
+        "We check the report every morning",
+        "Every morning, we check the report.",
+        "Every morning, we check the report",
+        "Every morning we check the report.",
+        "Every morning we check the report"
+      ],
+      "feedback": "Com we, a afirmação usa check. Every morning indica frequência.",
+      "study": {
+        "title": "Descreva uma rotina da equipe",
+        "explanation": "Em uma afirmação com we, escreva o verbo na forma básica e indique a frequência no fim ou no início.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e ação",
+              "en": "We open"
+            },
+            {
+              "label": "Objeto",
+              "en": "the file"
+            },
+            {
+              "label": "Frequência",
+              "en": "every day."
+            }
+          ],
+          "pt": "Nós abrimos o arquivo todos os dias."
+        },
+        "videoIds": [
+          "presente-simples-cambridge",
+          "presente-simples-ellii"
+        ]
+      },
+      "skillId": "presente-afirmativa"
+    },
+    {
+      "id": "dizer-rotina-no-presente",
+      "type": "speaking",
+      "prompt": "Diga «Ele lê o relatório todos os dias».",
+      "modelAnswer": "He reads the report every day.",
+      "study": {
+        "title": "Fale de uma rotina individual",
+        "explanation": "Use he e o verbo com -s. Termine com uma expressão de frequência.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e ação",
+              "en": "She reads"
+            },
+            {
+              "label": "Objeto",
+              "en": "the file"
+            },
+            {
+              "label": "Frequência",
+              "en": "every morning."
+            }
+          ],
+          "pt": "Ela lê o arquivo todas as manhãs."
+        },
+        "videoIds": [
+          "presente-simples-cambridge",
+          "presente-simples-ellii"
+        ]
+      },
+      "audio": "media/frases-no-presente-dizer-rotina-no-presente.wav",
+      "skillId": "presente-afirmativa"
+    },
+    {
+      "id": "perguntar-rotina-no-presente",
+      "type": "speaking",
+      "prompt": "Pergunte «Você trabalha com ela?».",
+      "modelAnswer": "Do you work with her?",
+      "study": {
+        "title": "Use Do com you",
+        "explanation": "Abra a pergunta com Do you. Depois de work with, use a forma de objeto, como me, him ou her.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Do you"
+            },
+            {
+              "label": "Verbo e preposição",
+              "en": "work with"
+            },
+            {
+              "label": "Companhia",
+              "en": "him?"
+            }
+          ],
+          "pt": "Você trabalha com ele?"
+        },
+        "videoIds": [
+          "presente-simples-cambridge",
+          "presente-simples-ellii"
+        ]
+      },
+      "audio": "media/frases-no-presente-perguntar-rotina-no-presente.wav",
+      "skillId": "presente-pergunta"
+    }
+  ]
+}

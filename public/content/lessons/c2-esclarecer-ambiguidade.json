@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "id": "c2-esclarecer-ambiguidade",
+  "title": "Esclarecer ambiguidades de escopo",
+  "level": "C2",
+  "objective": "Separar leituras plausíveis de uma cláusula e reescrevê-la para o leitor agir com segurança.",
+  "explanation": "No rascunho do edital, marque as duas expressões que podem se ligar a mais de um termo. Na regra de data, teste separadamente uma foto de fevereiro e um vídeo de março. Na regra do portfólio, teste o caso de uma pessoa que enviou só o material de inscrição e já recebeu o convite.\n\nEm cada teste, reescreva as duas leituras possíveis com a condição ao lado do grupo a que ela se aplica. Compare então as interpretações com a orientação confirmada pela coordenação. Use all ou both para indicar o conjunto e on or after para incluir a data de início.\n\nOrganize a nova instrução na ordem das ações. Indique requisitos do envio, critérios da seleção e orientação a quem já tiver sido convidado. Refaça os dois testes com seu texto para conferir se o público chega à mesma resposta em cada caso.",
+  "infographic": {
+    "title": "Duas leituras, uma regra publicada",
+    "description": "Desloque o modificador para explicitar o que ele abrange.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "A condição vale para ambos",
+        "labelLanguage": "pt-BR",
+        "rule": "Nomeie o conjunto antes de indicar a condição.",
+        "examples": [
+          {
+            "en": "Both sketches and photographs must have been created on or after 10 April.",
+            "pt": "Tanto os esboços quanto as fotos precisam ter sido feitos a partir de 10 de abril."
+          }
+        ]
+      },
+      {
+        "label": "A condição vale para um só",
+        "labelLanguage": "pt-BR",
+        "rule": "Dê uma frase própria ao item sujeito à restrição.",
+        "examples": [
+          {
+            "en": "You may submit sketches and photographs. Your photographs must date from 10 April or later.",
+            "pt": "Você pode enviar esboços e fotos. As fotos precisam ser de 10 de abril ou depois."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Qual expressão em inglês inclui explicitamente a data citada?",
+      "answer": "On or after, como em on or after 10 April."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "trevtutor-ambiguity",
+      "title": "Ambiguity and Sentence Relations",
+      "source": "TrevTutor",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=ALQPRWdPxdM",
+      "focus": "Veja a seção de ambiguidade estrutural e de escopo. Desenhe duas ligações possíveis para cada modificador do rascunho do edital."
+    }
+  ],
+  "materials": [
+    {
+      "id": "edital-ficcao",
+      "title": "Trecho de um edital fictício e dúvidas recebidas",
+      "kind": "reading",
+      "paragraphs": [
+        "Draft notice: 'Applicants may submit photographs and short videos taken after 1 March. We will invite entrants shortlisted by the panel with a portfolio to an interview.' The notice was circulated to a test group before applications opened. It came with an upload page that had one section for photographs, one for videos and no section labelled Portfolio.",
+        "One reader asked whether photographs from February could accompany a video made in March. A second reader, who had been shortlisted in a previous round, interpreted the last phrase as an instruction to bring a portfolio. A colleague took it to mean that a portfolio was part of the selection material. The communications team agreed that the wording was capable of supporting both readings."
+      ],
+      "glossary": [
+        {
+          "en": "shortlist",
+          "pt": "selecionar para a etapa seguinte"
+        },
+        {
+          "en": "entrant",
+          "pt": "participante inscrito"
+        },
+        {
+          "en": "circulate",
+          "pt": "distribuir"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "regras-confirmadas",
+      "title": "Orientação confirmada pela coordenação",
+      "kind": "reading",
+      "paragraphs": [
+        "Both photographs and videos must have been taken on or after 2 March. The panel will shortlist entrants using the application material. Anyone invited to interview should bring a portfolio. Applicants are not asked to submit one on the upload page."
+      ],
+      "glossary": [
+        {
+          "en": "on or after",
+          "pt": "em ou após"
+        },
+        {
+          "en": "application material",
+          "pt": "material da inscrição"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "Applicants may submit photographs and short videos taken after 1 March.",
+      "pt": "As pessoas podem enviar fotografias e vídeos curtos feitos após 1º de março.",
+      "context": "O modificador pode ser aplicado ao conjunto ou lido como restrição dos vídeos."
+    },
+    {
+      "en": "Both photographs and short videos must have been taken on or after 2 March.",
+      "pt": "Tanto as fotografias quanto os vídeos curtos precisam ter sido feitos a partir de 2 de março.",
+      "context": "Both, junto da data inclusiva, explicita o alcance."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "scope",
+      "pt": "alcance",
+      "category": "noun"
+    },
+    {
+      "en": "qualify",
+      "pt": "delimitar ou modificar",
+      "category": "verb"
+    },
+    {
+      "en": "attachment",
+      "pt": "ligação do modificador a um termo",
+      "category": "noun"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ler-modificador",
+      "type": "choice",
+      "prompt": "Qual leitura plausível da primeira frase existe no rascunho e foi descartada pela coordenação?",
+      "options": [
+        "A inscrição exige fotografias e vídeos de todas as pessoas.",
+        "O dia 1º de março é o prazo para enviar o portfólio.",
+        "A restrição de data se aplica somente aos vídeos."
+      ],
+      "correctAnswer": "A restrição de data se aplica somente aos vídeos.",
+      "feedback": "No rascunho, a expressão pode ser lida como ligada a short videos. A coordenação confirmou que a restrição vale para ambos os tipos de mídia.",
+      "materialIds": [
+        "edital-ficcao",
+        "regras-confirmadas"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "preservar-regra",
+      "type": "choice",
+      "prompt": "Qual instrução separa com clareza as etapas previstas?",
+      "options": [
+        "The panel will shortlist entrants on the basis of their application material. If you are invited to an interview, bring a portfolio.",
+        "Upload a portfolio with your photos so that the panel can shortlist you for the interview.",
+        "Bring a portfolio to the panel so that it can decide whether to invite you to interview."
+      ],
+      "correctAnswer": "The panel will shortlist entrants on the basis of their application material. If you are invited to an interview, bring a portfolio.",
+      "feedback": "A seleção usa o material enviado. O portfólio aparece como requisito apenas após o convite.",
+      "materialIds": [
+        "regras-confirmadas"
+      ],
+      "skillId": "indicar-data-inclusiva"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Reescreva o aviso em 70 a 100 palavras para quem vai se inscrever. Depois explique em uma frase que ambiguidade você resolveu em cada regra.",
+      "modelAnswer": "You may submit photographs, short videos or both. All material must have been taken on or after 2 March. Use the separate sections of the upload page for photographs and videos. The panel will use what you submit to select applicants for interview. Bring a portfolio if you are invited to interview. You do not need to upload it with your initial application.\n\nThe date now covers both types of material, and the portfolio requirement applies only to people who have already received an interview invitation.",
+      "criteria": [
+        "Indica sem ambiguidade a data inclusiva para os dois formatos.",
+        "Separa inscrição, seleção e entrevista.",
+        "Explica qual interpretação o novo texto exclui."
+      ],
+      "materialIds": [
+        "edital-ficcao",
+        "regras-confirmadas"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "indicar-data-inclusiva",
+      "title": "Indicar o primeiro dia incluído",
+      "hint": "Use on or after para incluir a data explicitamente.",
+      "feedback": "On or after inclui a data nomeada e os dias posteriores. After, sozinho, exclui a data nomeada.",
+      "example": {
+        "en": "Files created on or after 2 March are eligible.",
+        "pt": "Arquivos criados em 2 de março ou depois são elegíveis."
+      },
+      "variants": [
+        {
+          "id": "primeiro-dia-inclusivo",
+          "sentence": "Records created ___ 9 May are covered, including records from 9 May.",
+          "prompt": "Complete com a expressão fixa que inclua a data especificada.",
+          "acceptedAnswers": [
+            "on or after",
+            "on and after"
+          ]
+        },
+        {
+          "id": "dia-abertura-inclusivo",
+          "sentence": "The offer applies to bookings made ___ 12 June, including bookings made that day.",
+          "prompt": "Complete com a expressão fixa que inclua a data especificada.",
+          "acceptedAnswers": [
+            "on or after",
+            "on and after"
+          ]
+        }
+      ]
+    }
+  ]
+}

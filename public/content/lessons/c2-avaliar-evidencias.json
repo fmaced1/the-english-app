@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "c2-avaliar-evidencias",
+  "title": "Pesar evidências em conflito",
+  "level": "C2",
+  "objective": "Avaliar alegações concorrentes distinguindo unidade, momento e limites da medição.",
+  "explanation": "Leia o comunicado da empresa e o diário de viagens em paralelo. Para cada fonte, registre o ponto de início, o ponto final, o horário, quem entrou na amostra e que casos ficaram de fora. Se a unidade de comparação variar, descreva a diferença antes de comparar o que foi observado.\n\nSepare a afirmação feita no comunicado da observação que ela permite sustentar. No diário, procure uma pergunta nova sobre acesso e considere quais conclusões exigiriam uma amostra de comparação. Use estimates, documents ou suggests conforme a força da informação.\n\nPara escrever o parecer, proponha uma verificação que cubra os dois intervalos. Indique as condições de viagem, as exceções a registrar e como publicar os resultados. Confira se a proposta ajudaria alguém que nunca teve acesso às fontes a distinguir melhoria parcial de melhoria em toda a linha.",
+  "infographic": {
+    "title": "O que os dois números medem?",
+    "description": "Confira unidade, cobertura e limite antes de comparar conclusões.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Unidade",
+        "labelLanguage": "pt-BR",
+        "rule": "Descreva eventos inicial e final da medição.",
+        "examples": [
+          {
+            "en": "The observers timed the interval from the first passenger boarding to the doorway clearing.",
+            "pt": "As pessoas responsáveis pela observação mediram o tempo entre o embarque do primeiro passageiro e a liberação da porta."
+          }
+        ]
+      },
+      {
+        "label": "Cobertura",
+        "labelLanguage": "pt-BR",
+        "rule": "Diga quem ou o que ficou fora da medição.",
+        "examples": [
+          {
+            "en": "The figures cover midday journeys and exclude stops involving a ramp.",
+            "pt": "Os dados cobrem viagens no meio do dia e excluem paradas com rampa."
+          }
+        ]
+      },
+      {
+        "label": "Alcance",
+        "labelLanguage": "pt-BR",
+        "rule": "Declare o que a fonte sustenta e o que merece nova medição.",
+        "examples": [
+          {
+            "en": "The finding applies to those observations. It leaves the wider boarding experience open.",
+            "pt": "O resultado se aplica a essas observações. A experiência mais ampla de embarque segue em aberto."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Antes de comparar duas medidas de espera, quais elementos você precisa verificar?",
+      "answer": "Os eventos que definem o intervalo, as pessoas e os casos incluídos, os horários e o método de comparação."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "ted-ed-misleading-graph",
+      "title": "How to spot a misleading graph",
+      "source": "TED-Ed · Lea Gaslowitz",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=E91bGT9BjYk",
+      "focus": "Observe como a seleção da escala e da apresentação afeta a leitura de um dado. Transponha a checagem para os intervalos e as exclusões do comunicado sobre o ônibus."
+    },
+    {
+      "id": "griffith-hedging",
+      "title": "Hedging and boosting",
+      "source": "Griffith University",
+      "language": "Em inglês",
+      "url": "https://www.griffith.edu.au/international/academic-language/hedging-and-boosting",
+      "focus": "Compare os mecanismos que moderam uma afirmação em inglês. Escolha quais combinam com evidência qualitativa e quais combinam com comparação medida."
+    }
+  ],
+  "materials": [
+    {
+      "id": "comunicado-transporte",
+      "title": "Comunicado sobre o embarque em uma linha de ônibus",
+      "kind": "reading",
+      "paragraphs": [
+        "Riverside Transit recorded a 22 percent reduction in median boarding time after it introduced all-door boarding on Route 8. Observers timed the interval between the first passenger stepping aboard and the final passenger clearing the doorway. Measurements were taken on ten weekday journeys between eleven and one. The company describes the figures as evidence that passengers now board more efficiently across the route.",
+        "Drivers have instructions to hold the bus while an access ramp is in use. The observers classified a ramp deployment as a service interruption and omitted those stops from the boarding calculation. The company says the omitted stops were a small proportion of the observations."
+      ],
+      "glossary": [
+        {
+          "en": "median",
+          "pt": "mediana"
+        },
+        {
+          "en": "clear the doorway",
+          "pt": "liberar a passagem da porta"
+        },
+        {
+          "en": "omit",
+          "pt": "excluir da contagem"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "diario-acesso",
+      "title": "Diário de viagens de um coletivo de usuários",
+      "kind": "reading",
+      "paragraphs": [
+        "Seventeen members kept a journey diary during the first two weeks of the change. In ten entries, the passenger recorded a longer wait from the bus arriving to the moment they were securely in place. Eight of those entries described a ramp deployment. Several were on journeys before nine, when people standing by the doors were less able to move aside.",
+        "The diaries are not a comparison sample: members volunteered, some logged more than one journey and none timed an earlier trip using the same method. We are asking the company to measure the full boarding experience, including the extra time needed to reach a secure position."
+      ],
+      "glossary": [
+        {
+          "en": "securely in place",
+          "pt": "em posição segura"
+        },
+        {
+          "en": "volunteer",
+          "pt": "se oferecer voluntariamente"
+        },
+        {
+          "en": "move aside",
+          "pt": "dar passagem"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The two sources measure different intervals for partly different groups.",
+      "pt": "As duas fontes medem intervalos diferentes para grupos parcialmente diferentes."
+    },
+    {
+      "en": "The result warrants a narrower claim than the company makes.",
+      "pt": "O resultado sustenta uma afirmação de alcance menor do que a da empresa."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "median boarding time",
+      "pt": "tempo mediano de embarque",
+      "category": "noun"
+    },
+    {
+      "en": "comparison sample",
+      "pt": "amostra de comparação",
+      "category": "noun"
+    },
+    {
+      "en": "warrant",
+      "pt": "justificar",
+      "category": "verb"
+    }
+  ],
+  "activities": [
+    {
+      "id": "delimitar-efeito",
+      "type": "choice",
+      "prompt": "Qual afirmação está diretamente apoiada pela medição da empresa?",
+      "options": [
+        "Embarcar, desde a chegada do ônibus até estar em segurança, ficou mais rápido para todo mundo.",
+        "O tempo mediano entre o primeiro embarque e a desobstrução da porta caiu nos trajetos observados, excluídas as paradas com rampa.",
+        "O diário comprova que a melhoria de 22% resultou da exclusão das rampas."
+      ],
+      "correctAnswer": "O tempo mediano entre o primeiro embarque e a desobstrução da porta caiu nos trajetos observados, excluídas as paradas com rampa.",
+      "feedback": "A afirmação mantém o intervalo, a amostra e a exceção da medição. As demais extrapolam os dados ou atribuem uma causa sem comparação suficiente.",
+      "materialIds": [
+        "comunicado-transporte",
+        "diario-acesso"
+      ],
+      "skillId": "delimitar-amostra",
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "testar-hipotese",
+      "type": "choice",
+      "prompt": "Qual desenho de avaliação melhor esclarece a diferença entre os relatos?",
+      "options": [
+        "Medir apenas viagens do meio-dia e consultar participantes que já aprovam a mudança.",
+        "Somar os dez relatos de espera maior aos dez trajetos da empresa e calcular uma porcentagem única.",
+        "Medir o mesmo intervalo em viagens comparáveis, de manhã e no meio do dia, incluindo embarques com rampa e o tempo até a posição segura."
+      ],
+      "correctAnswer": "Medir o mesmo intervalo em viagens comparáveis, de manhã e no meio do dia, incluindo embarques com rampa e o tempo até a posição segura.",
+      "feedback": "A comparação precisa alinhar o intervalo e cobrir diferenças de horário e de acessibilidade que ficaram fora de parte da medição.",
+      "materialIds": [
+        "comunicado-transporte",
+        "diario-acesso"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Redija uma avaliação de 130 a 170 palavras para um conselho de usuários. Diferencie as alegações, explique o que seria necessário medir e torne a recomendação acionável.",
+      "modelAnswer": "The company's figures support a limited finding: on the observed midday trips, the median interval from the first person boarding to the doorway clearing was shorter, and stops involving a ramp were excluded. The diaries illuminate what that definition misses. Some participants recorded the time from arrival to reaching a secure position, including journeys at busier times and stops requiring the ramp. Those accounts identify plausible difficulties, but their self-selected sample cannot establish whether boarding became slower overall. Ask the company to commission a matched comparison covering peak and midday services. It should time arrival to secure positioning and publish results separately for journeys with and without ramp deployment. Until then, describe the reported improvement as an observed change for the narrower interval and group, and keep the accessibility experience open as a question for measurement.",
+      "criteria": [
+        "Separa o que foi observado do alcance que a empresa atribuiu ao resultado.",
+        "Trata os diários como evidência qualitativa com limites.",
+        "Indica intervalos, grupos e horários para uma comparação útil."
+      ],
+      "materialIds": [
+        "comunicado-transporte",
+        "diario-acesso"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "delimitar-amostra",
+      "title": "Explicitar exclusões da amostra",
+      "hint": "Use uma expressão que deixe claro o que foi omitido da análise.",
+      "feedback": "Leave out indica omitir da contagem. Exclude from explicita a que conjunto o caso não pertence.",
+      "example": {
+        "en": "Stops involving a ramp were excluded from the calculation.",
+        "pt": "Paradas com uso de rampa foram excluídas do cálculo."
+      },
+      "variants": [
+        {
+          "id": "exclusao-demanda",
+          "sentence": "Requests submitted by phone were excluded ___ the analysis.",
+          "prompt": "Complete com a preposição de exclude.",
+          "acceptedAnswers": [
+            "from"
+          ]
+        },
+        {
+          "id": "exclusao-inscricao",
+          "sentence": "Incomplete applications were excluded ___ the final count.",
+          "prompt": "Complete com a preposição de exclude.",
+          "acceptedAnswers": [
+            "from"
+          ]
+        }
+      ]
+    }
+  ]
+}

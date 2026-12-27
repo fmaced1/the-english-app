@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "pedir-ajuda-e-explicar-um-problema",
+  "title": "Pedir ajuda e explicar um problema",
+  "level": "A2",
+  "objective": "Explique um problema no balcão de atendimento e faça um pedido específico.",
+  "explanation": "1. Comece com Excuse me e dê uma referência que ajude a pessoa a localizar o problema. No hotel, a referência é o número do quarto. Escute a conversa da recepção para perceber quando esse dado aparece.\n\n2. Diga o que está acontecendo em uma frase. Use isn't working para um item que está com defeito e won't open para uma porta que não abre.\n\n3. Peça uma ação específica com Could you seguido do verbo na forma básica. Feche com please. Se oferecerem uma solução, confirme o que você entendeu ou agradeça com Thank you.",
+  "infographic": {
+    "title": "Do problema ao pedido de ajuda",
+    "description": "Informe o local, descreva o sintoma e peça uma ação possível.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Chame a atenção",
+        "labelLanguage": "pt-BR",
+        "rule": "Use Excuse me e diga onde está hospedado.",
+        "examples": [
+          {
+            "en": "Excuse me. I'm in room eight.",
+            "pt": "Com licença. Estou no quarto oito."
+          }
+        ]
+      },
+      {
+        "label": "Descreva o problema",
+        "labelLanguage": "pt-BR",
+        "rule": "Diga o que não funciona em uma frase curta.",
+        "examples": [
+          {
+            "en": "The lights aren't working.",
+            "pt": "As luzes não estão funcionando."
+          }
+        ]
+      },
+      {
+        "label": "Peça uma ação",
+        "labelLanguage": "pt-BR",
+        "rule": "Depois de Could you, use o verbo principal na forma básica.",
+        "examples": [
+          {
+            "en": "Could you send someone upstairs, please?",
+            "pt": "Você poderia mandar alguém subir, por favor?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como pedir que verifiquem as luzes?",
+      "answer": "Could you check the lights, please?"
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "make-polite-requests-bbc",
+      "title": "Fazer pedidos educados com Could you",
+      "source": "BBC Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=QWBwCoecvkM",
+      "focus": "Observe como o pedido muda quando a pessoa usa Could you e qual ação vem depois."
+    }
+  ],
+  "vocabulary": [
+    { "en": "front desk", "pt": "recepção", "category": "noun" },
+    { "en": "key card", "pt": "cartão-chave", "category": "noun" },
+    { "en": "won't open", "pt": "não abre", "category": "expression" },
+    { "en": "check", "pt": "verificar, conferir", "category": "verb" }
+  ],
+  "examples": [
+    { "en": "Excuse me, could you help me, please?", "pt": "Com licença, você poderia me ajudar, por favor?", "context": "Você inicia a conversa no balcão." },
+    { "en": "My key card isn't working.", "pt": "Meu cartão-chave não está funcionando.", "context": "Você descreve o problema de forma direta." },
+    { "en": "Could you check my key card, please?", "pt": "Você poderia verificar meu cartão-chave, por favor?", "context": "Você pede o que gostaria que a pessoa fizesse." }
+  ],
+  "materials": [
+    {
+      "id": "na-recepcao-do-hotel",
+      "title": "A problem with a key card",
+      "kind": "listening",
+      "transcript": ["Excuse me. My key card isn't working. Could you check it, please?", "Of course. What's your room number?", "Room twelve. The door won't open.", "I'll make you a new card."],
+      "translation": ["Com licença. Meu cartão-chave não está funcionando. Você poderia verificar, por favor?", "Claro. Qual é o número do seu quarto?", "Quarto doze. A porta não abre.", "Vou fazer um novo cartão para você."],
+      "audio": "media/pedir-ajuda-e-explicar-um-problema-na-recepcao-do-hotel.wav"
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "pedido-educado-com-could",
+      "title": "Pedir ajuda com Could you",
+      "hint": "Comece com a palavra de Could you help me?",
+      "feedback": "Could you seguido de um verbo é uma forma educada de pedir uma ação.",
+      "example": { "en": "Could you check this for me, please?", "pt": "Você poderia verificar isto para mim, por favor?" },
+      "variants": [
+        { "id": "pedir-para-repetir", "prompt": "Complete «Você poderia repetir isso, por favor?». Use o equivalente de poderia.", "sentence": "___ you repeat that, please?", "acceptedAnswers": ["could"] },
+        { "id": "pedir-para-mostrar", "prompt": "Complete «Você poderia me mostrar onde esperar?». Use o equivalente de poderia.", "sentence": "___ you show me where to wait?", "acceptedAnswers": ["could"] }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "entender-o-problema-do-hospede",
+      "type": "choice",
+      "prompt": "Ouça a conversa. Qual é o problema da pessoa hospedada?",
+      "materialIds": ["na-recepcao-do-hotel"],
+      "options": ["The key card won't open the door", "The room isn't ready", "The guest forgot the room number"],
+      "correctAnswer": "The key card won't open the door",
+      "feedback": "A pessoa diz My key card isn't working e The door won't open. A recepção oferece um cartão novo."
+    },
+    {
+      "id": "completar-pedido-no-balcao",
+      "type": "text",
+      "prompt": "Complete «Você poderia verificar meu cartão-chave, por favor?». Use o equivalente de poderia.",
+      "sentence": "___ you check my key card, please?",
+      "acceptedAnswers": ["could"],
+      "skillId": "pedido-educado-com-could",
+      "feedback": "Could you check …? pede que a outra pessoa verifique algo."
+    },
+    {
+      "id": "falar-com-a-recepcao",
+      "type": "speaking",
+      "prompt": "Você está no quarto vinte e três e o chuveiro não funciona. Fale com a recepção em inglês. Diga o número do quarto, explique o problema e peça que alguém verifique.",
+      "modelAnswer": "Excuse me. I'm in room twenty-three. The shower isn't working. Could you send someone to check it, please?",
+      "criteria": ["Disse o número do quarto.", "Expliquei que o chuveiro não funciona.", "Pedi educadamente que alguém verificasse o problema."]
+    }
+  ]
+}

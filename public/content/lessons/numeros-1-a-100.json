@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "numeros-1-a-100",
+  "title": "Números de 1 a 100",
+  "level": "A1",
+  "objective": "Escreva preços e quantidades por extenso e diferencie thirteen de thirty.",
+  "explanation": "Os números de 1 a 12 têm nomes próprios. De 13 a 19, repare no final -teen, como em thirteen e sixteen. De 20 a 90, as dezenas terminam em -ty, como twenty, thirty e sixty. A grafia de 40 é forty.\n\nUna dezena e unidade com hífen ao escrever, como twenty-four. Para 100, use one hundred ou a hundred. Em preços em dólares, escreva o número antes de dollars.",
+  "infographic": {
+    "title": "Unidades, dezenas e combinações",
+    "description": "Identifique o grupo e junte as partes. Ouça thirteen e thirty para perceber a diferença entre 13 e 30.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "De 1 a 12",
+        "rule": "Use estas formas para contar e montar outros números.",
+        "examples": [
+          {
+            "en": "one · two · three · four",
+            "pt": "1 · 2 · 3 · 4"
+          },
+          {
+            "en": "five · six · seven · eight",
+            "pt": "5 · 6 · 7 · 8"
+          },
+          {
+            "en": "nine · ten · eleven · twelve",
+            "pt": "9 · 10 · 11 · 12"
+          }
+        ]
+      },
+      {
+        "label": "Entre treze e as dezenas",
+        "rule": "-teen indica 13 a 19. -ty aparece nas dezenas redondas.",
+        "examples": [
+          {
+            "en": "thirteen · fourteen · fifteen · sixteen",
+            "pt": "13 · 14 · 15 · 16"
+          },
+          {
+            "en": "seventeen · eighteen · nineteen",
+            "pt": "17 · 18 · 19"
+          },
+          {
+            "en": "twenty · thirty · forty · fifty",
+            "pt": "20 · 30 · 40 · 50"
+          },
+          {
+            "en": "sixty · seventy · eighty · ninety",
+            "pt": "60 · 70 · 80 · 90"
+          }
+        ]
+      },
+      {
+        "label": "Dezena + unidade",
+        "rule": "Escreva a dezena antes da unidade e una com hífen.",
+        "examples": [
+          {
+            "en": "forty-two",
+            "pt": "quarenta e dois"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Escreva 16, 60 e 64 por extenso.",
+      "answer": "Sixteen, sixty, sixty-four. A unidade four vem depois de sixty."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "book",
+      "pt": "livro",
+      "category": "noun",
+      "example": "The book costs twelve dollars."
+    },
+    {
+      "en": "chair",
+      "pt": "cadeira",
+      "category": "noun",
+      "example": "We have twenty chairs."
+    },
+    {
+      "en": "cost",
+      "pt": "custar",
+      "category": "verb",
+      "example": "How much does it cost?"
+    },
+    {
+      "en": "dollar",
+      "pt": "dólar",
+      "category": "noun",
+      "example": "The pen costs one dollar."
+    },
+    {
+      "en": "price",
+      "pt": "preço",
+      "category": "noun",
+      "example": "Check the price."
+    },
+    {
+      "en": "count",
+      "pt": "contar",
+      "category": "verb",
+      "example": "Count the files."
+    }
+  ],
+  "examples": [
+    {
+      "en": "The book costs sixteen dollars.",
+      "pt": "O livro custa dezesseis dólares.",
+      "context": "Você informa o preço de um livro.",
+      "audio": "media/numeros-1-a-100-exemplo-1.wav"
+    },
+    {
+      "en": "There are thirty chairs in the room.",
+      "pt": "Há trinta cadeiras na sala.",
+      "context": "Você informa quantas pessoas podem sentar.",
+      "audio": "media/numeros-1-a-100-exemplo-2.wav"
+    },
+    {
+      "en": "We need forty-two files.",
+      "pt": "Precisamos de quarenta e dois arquivos.",
+      "context": "Você registra a quantidade esperada em uma tarefa.",
+      "audio": "media/numeros-1-a-100-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "contagem-ate-100",
+      "title": "Números de 1 a 100 com prática",
+      "source": "Shaw English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=YuXFxvTbviI",
+      "focus": "Compare a pronúncia de -teen e -ty e pause para repetir."
+    },
+    {
+      "id": "dizer-numeros",
+      "title": "Como dizer números em inglês",
+      "source": "engVid",
+      "language": "Em inglês",
+      "url": "https://www.engvid.com/speaking-english-saying-numbers/",
+      "focus": "Ouça a leitura dos números e escreva dois antes de conferir."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "numeros-teen-ty",
+      "title": "Números com -teen e -ty",
+      "hint": "O número está entre 13 e 19 ou é uma dezena que termina em zero?",
+      "feedback": "A terminação -teen indica 13 a 19. A terminação -ty aparece nas dezenas redondas a partir de vinte.",
+      "example": {
+        "en": "Fifteen chairs. Fifty chairs.",
+        "pt": "Quinze cadeiras. Cinquenta cadeiras."
+      },
+      "variants": [
+        {
+          "id": "pacotes-dezessete",
+          "prompt": "Escreva 17 por extenso em inglês.",
+          "acceptedAnswers": [
+            "seventeen"
+          ]
+        },
+        {
+          "id": "pacotes-setenta",
+          "prompt": "Escreva 70 por extenso em inglês.",
+          "acceptedAnswers": [
+            "seventy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dezenas-compostas",
+      "title": "Dezenas compostas e cem",
+      "hint": "Escreva a dezena antes da unidade. Para 100, pense na palavra de centena.",
+      "feedback": "Entre 21 e 99, una dezena e unidade com hífen. Uma centena inteira pode ser one hundred ou a hundred.",
+      "example": {
+        "en": "Eighty-two dollars.",
+        "pt": "Oitenta e dois dólares."
+      },
+      "variants": [
+        {
+          "id": "preco-de-63",
+          "prompt": "O ingresso custa $63. Digite só o número por extenso.",
+          "sentence": "The ticket costs ___ dollars.",
+          "acceptedAnswers": [
+            "sixty-three",
+            "sixty three"
+          ]
+        },
+        {
+          "id": "preco-de-95",
+          "prompt": "O cabo custa $95. Digite só o número por extenso.",
+          "sentence": "The cable costs ___ dollars.",
+          "acceptedAnswers": [
+            "ninety-five",
+            "ninety five"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "escolher-13",
+      "type": "choice",
+      "prompt": "Qual opção corresponde a 13?",
+      "options": [
+        "thirty",
+        "thirteen",
+        "three"
+      ],
+      "correctAnswer": "thirteen",
+      "feedback": "Thirteen é 13 e termina em -teen. Thirty é 30.",
+      "study": {
+        "title": "Reconheça o final",
+        "explanation": "Os números como fourteen e fifteen terminam em -teen. Essa terminação ajuda a distinguir números entre 13 e 19 das dezenas.",
+        "example": {
+          "parts": [
+            {
+              "label": "14",
+              "en": "fourteen"
+            },
+            {
+              "label": "40",
+              "en": "forty"
+            }
+          ],
+          "pt": "Catorze e quarenta."
+        },
+        "videoIds": [
+          "contagem-ate-100",
+          "dizer-numeros"
+        ]
+      },
+      "skillId": "numeros-teen-ty"
+    },
+    {
+      "id": "escolher-100",
+      "type": "choice",
+      "prompt": "Qual opção corresponde a 100?",
+      "options": [
+        "ten",
+        "one hundred",
+        "one thousand"
+      ],
+      "correctAnswer": "one hundred",
+      "feedback": "One hundred é 100. One thousand é 1.000.",
+      "study": {
+        "title": "O passo depois de 99",
+        "explanation": "Depois das dezenas, hundred indica a centena. Para 100, você pode usar one hundred ou a hundred.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quantidade",
+              "en": "a hundred"
+            },
+            {
+              "label": "Itens",
+              "en": "files"
+            }
+          ],
+          "pt": "Cem arquivos."
+        },
+        "videoIds": [
+          "contagem-ate-100",
+          "dizer-numeros"
+        ]
+      },
+      "skillId": "dezenas-compostas"
+    },
+    {
+      "id": "escrever-47",
+      "type": "text",
+      "prompt": "Escreva 47 por extenso em inglês.",
+      "acceptedAnswers": [
+        "forty-seven",
+        "forty seven"
+      ],
+      "feedback": "Escreva primeiro forty e depois seven. A grafia padrão usa hífen.",
+      "study": {
+        "title": "Combine a dezena com a unidade",
+        "explanation": "Para 40, escreva forty. Para números entre 41 e 49, acrescente a unidade depois da dezena.",
+        "example": {
+          "parts": [
+            {
+              "label": "Dezena",
+              "en": "forty"
+            },
+            {
+              "label": "Número completo",
+              "en": "forty-three"
+            }
+          ],
+          "pt": "Quarenta e três."
+        },
+        "videoIds": [
+          "contagem-ate-100",
+          "dizer-numeros"
+        ]
+      },
+      "skillId": "dezenas-compostas"
+    },
+    {
+      "id": "preco-16",
+      "type": "text",
+      "prompt": "O livro custa $16. Digite o número por extenso.",
+      "sentence": "The book costs ___ dollars.",
+      "acceptedAnswers": [
+        "sixteen"
+      ],
+      "feedback": "Sixteen é 16. Sixty é 60 e teria outro preço.",
+      "study": {
+        "title": "Olhe para o algarismo final",
+        "explanation": "Os preços abaixo de vinte podem terminar em -teen. O número fica entre costs e dollars.",
+        "example": {
+          "parts": [
+            {
+              "label": "Objeto e verbo",
+              "en": "The pen costs"
+            },
+            {
+              "label": "Preço",
+              "en": "seventeen dollars."
+            }
+          ],
+          "pt": "A caneta custa dezessete dólares."
+        },
+        "videoIds": [
+          "contagem-ate-100",
+          "dizer-numeros"
+        ]
+      },
+      "skillId": "numeros-teen-ty"
+    },
+    {
+      "id": "escrever-58",
+      "type": "text",
+      "prompt": "Conte 58 cadeiras. Digite só o número por extenso.",
+      "sentence": "We have ___ chairs.",
+      "acceptedAnswers": [
+        "fifty-eight",
+        "fifty eight"
+      ],
+      "feedback": "Fifty é 50. Acrescente eight para escrever 58.",
+      "study": {
+        "title": "Dezena 50",
+        "explanation": "Five é 5, mas 50 se escreve fifty. Junte a dezena e a unidade quando o número não termina em zero.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quantidade",
+              "en": "fifty-one"
+            },
+            {
+              "label": "Item",
+              "en": "chairs"
+            }
+          ],
+          "pt": "Cinquenta e uma cadeiras."
+        },
+        "videoIds": [
+          "contagem-ate-100",
+          "dizer-numeros"
+        ]
+      },
+      "skillId": "dezenas-compostas"
+    },
+    {
+      "id": "mensagem-quantidade",
+      "type": "text",
+      "prompt": "Informe «Precisamos de trinta e quatro arquivos» em inglês. Use need e files, com o número por extenso.",
+      "acceptedAnswers": [
+        "We need thirty-four files.",
+        "We need thirty-four files",
+        "We need thirty four files.",
+        "We need thirty four files"
+      ],
+      "feedback": "Thirty é 30 e four é 4. Escreva We need thirty-four files.",
+      "study": {
+        "title": "Escreva a quantidade em contexto",
+        "explanation": "Use sujeito + need + quantidade + item no plural. Coloque o número imediatamente antes do nome do item.",
+        "example": {
+          "parts": [
+            {
+              "label": "O que precisamos",
+              "en": "We need"
+            },
+            {
+              "label": "Quantidade",
+              "en": "twenty-two"
+            },
+            {
+              "label": "Itens",
+              "en": "chairs."
+            }
+          ],
+          "pt": "Precisamos de vinte e duas cadeiras."
+        },
+        "videoIds": [
+          "contagem-ate-100",
+          "dizer-numeros"
+        ]
+      },
+      "skillId": "dezenas-compostas"
+    },
+    {
+      "id": "dizer-13-e-30",
+      "type": "speaking",
+      "prompt": "Diga em voz alta os números 13 e 30, nessa ordem.",
+      "modelAnswer": "Thirteen. Thirty.",
+      "study": {
+        "title": "Treine dois números parecidos",
+        "explanation": "Compare o final -teen com o final -ty. Faça uma pausa entre as duas palavras para ouvir a diferença.",
+        "example": {
+          "parts": [
+            {
+              "label": "15",
+              "en": "fifteen"
+            },
+            {
+              "label": "50",
+              "en": "fifty"
+            }
+          ],
+          "pt": "Quinze e cinquenta."
+        },
+        "videoIds": [
+          "contagem-ate-100",
+          "dizer-numeros"
+        ]
+      },
+      "audio": "media/numeros-1-a-100-dizer-13-e-30.wav",
+      "skillId": "numeros-teen-ty"
+    },
+    {
+      "id": "dizer-preco-89",
+      "type": "speaking",
+      "prompt": "Diga «O livro custa oitenta e nove dólares».",
+      "modelAnswer": "The book costs eighty-nine dollars.",
+      "study": {
+        "title": "Leia um preço inteiro",
+        "explanation": "Comece pelo objeto e pelo verbo costs. Leia a dezena e a unidade juntas e termine com dollars.",
+        "example": {
+          "parts": [
+            {
+              "label": "Objeto e verbo",
+              "en": "The book costs"
+            },
+            {
+              "label": "Preço",
+              "en": "eighty-two dollars."
+            }
+          ],
+          "pt": "O livro custa oitenta e dois dólares."
+        },
+        "videoIds": [
+          "contagem-ate-100",
+          "dizer-numeros"
+        ]
+      },
+      "audio": "media/numeros-1-a-100-dizer-preco-89.wav",
+      "skillId": "dezenas-compostas"
+    }
+  ]
+}

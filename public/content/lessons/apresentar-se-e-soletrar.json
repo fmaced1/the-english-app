@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "apresentar-se-e-soletrar",
+  "title": "Apresentar-se e soletrar o nome",
+  "level": "A1",
+  "objective": "Diga seu nome e de onde você é. Soletre seu nome quando alguém pedir.",
+  "explanation": "1. Comece com Hi ou Hello. Diga seu nome com I'm ou My name is. Em um cadastro, first name é o primeiro nome.\n\n2. Use I'm from seguido da cidade ou do país para dizer de onde você é. Pergunte Where are you from? para ouvir a mesma informação da outra pessoa.\n\n3. Quando alguém perguntar How do you spell that?, diga as letras do seu nome em inglês, uma por vez. O nome da letra A rima com day, e o da letra I soa como a palavra I. No recado da recepção, escute o nome uma vez e depois acompanhe as letras para conferir o que ouviu.",
+  "infographic": {
+    "title": "Nome, origem e soletração",
+    "description": "Use uma frase curta para cada informação que a pessoa pede.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Diga seu nome",
+        "rule": "Use I'm e diga seu primeiro nome.",
+        "examples": [
+          {
+            "en": "Hi, I'm Dana.",
+            "pt": "Oi, eu sou a Dana."
+          }
+        ]
+      },
+      {
+        "label": "Diga de onde você é",
+        "rule": "Ponha a cidade ou o país depois de I'm from.",
+        "examples": [
+          {
+            "en": "I'm from Manaus.",
+            "pt": "Sou de Manaus."
+          }
+        ]
+      },
+      {
+        "label": "Soletre se pedirem",
+        "rule": "Use os nomes das letras em inglês, na ordem em que aparecem.",
+        "examples": [
+          {
+            "en": "How do you spell that? D, A, N, A.",
+            "pt": "Como se soletra? D, A, N, A."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Apresente-se como Dana, de Manaus. Depois soletre Dana em voz alta.",
+      "answer": "Hi, I'm Dana. I'm from Manaus. D, A, N, A."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "welcome-voa",
+      "title": "Apresentar-se e soletrar seu nome",
+      "source": "VOA Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=WR9_nsLyaEY",
+      "focus": "Escute a diferença entre dizer Anna e soletrar A, N, N, A. Depois pratique com o seu nome."
+    },
+    {
+      "id": "where-youre-from-british-council",
+      "title": "Dizer de onde você é",
+      "source": "British Council LearnEnglish",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/talking-about-where-youre",
+      "focus": "Escute como os personagens perguntam a origem e respondem com I'm from."
+    }
+  ],
+  "vocabulary": [
+    { "en": "first name", "pt": "primeiro nome", "category": "noun" },
+    { "en": "I'm from", "pt": "sou de", "category": "expression" },
+    { "en": "spell", "pt": "soletrar", "category": "verb" },
+    { "en": "nice to meet you", "pt": "prazer em conhecer você", "category": "expression" }
+  ],
+  "examples": [
+    { "en": "Hi, I'm Lina.", "pt": "Oi, eu sou a Lina.", "context": "Você se apresenta no primeiro dia de aula." },
+    { "en": "I'm from Recife.", "pt": "Eu sou de Recife.", "context": "Você responde a uma pergunta sobre sua origem." },
+    { "en": "How do you spell that?", "pt": "Como se soletra?", "context": "Você precisa anotar um nome novo." }
+  ],
+  "materials": [
+    {
+      "id": "na-recepcao",
+      "title": "The first day of class",
+      "kind": "listening",
+      "transcript": ["Hi! What's your first name?", "I'm Lina.", "How do you spell that?", "L, I, N, A.", "Thanks, Lina. Nice to meet you!"],
+      "translation": ["Oi! Qual é o seu primeiro nome?", "Eu sou a Lina.", "Como se soletra?", "L, I, N, A.", "Obrigada, Lina. Prazer em conhecer você!"],
+      "audio": "media/apresentar-se-e-soletrar-na-recepcao.wav"
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "dizer-de-onde-e",
+      "title": "Dizer de onde você é",
+      "hint": "Qual palavra vem depois de I'm para indicar o lugar de origem?",
+      "feedback": "Use I'm from seguido da cidade ou do país.",
+      "example": { "en": "I'm from Salvador.", "pt": "Sou de Salvador." },
+      "variants": [
+        { "id": "origem-natal", "prompt": "Complete «Sou de Natal». Digite a palavra que falta.", "sentence": "I'm ___ Natal.", "acceptedAnswers": ["from"] },
+        { "id": "origem-brazil", "prompt": "Complete «Sou do Brasil». Digite a palavra que falta.", "sentence": "I'm ___ Brazil.", "acceptedAnswers": ["from"] }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-nome",
+      "type": "choice",
+      "prompt": "Ouça o cadastro. Qual nome a aluna soletra?",
+      "materialIds": ["na-recepcao"],
+      "options": ["Nina", "Lina", "Lena"],
+      "correctAnswer": "Lina",
+      "feedback": "A aluna diz Lina e soletra L, I, N, A. Compare os sons das primeiras letras L e N."
+    },
+    {
+      "id": "dizer-origem",
+      "type": "text",
+      "prompt": "Complete «Sou de São Paulo». Digite a palavra que falta.",
+      "sentence": "I'm ___ São Paulo.",
+      "acceptedAnswers": ["from"],
+      "skillId": "dizer-de-onde-e",
+      "feedback": "I'm from introduz o lugar de origem. Aqui, I'm from São Paulo."
+    },
+    {
+      "id": "apresentar-se-na-aula",
+      "type": "speaking",
+      "prompt": "Imagine que você chegou à primeira aula. Cumprimente a pessoa ao seu lado, diga seu primeiro nome e sua cidade e depois soletre o nome em voz alta. Você pode usar dados fictícios.",
+      "modelAnswer": "Hi, I'm Leo. I'm from Santos. L, E, O.",
+      "criteria": ["Usei uma saudação e disse meu primeiro nome.", "Disse de onde sou com I'm from.", "Falei uma letra por vez, na ordem certa."]
+    }
+  ]
+}

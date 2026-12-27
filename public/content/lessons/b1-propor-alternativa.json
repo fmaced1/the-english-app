@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-propor-alternativa",
+  "title": "Propor uma alternativa de viagem",
+  "level": "B1",
+  "objective": "Comparar alternativas em um plano de viagem e justificar uma sugestão.",
+  "explanation": "Comece pelo requisito do passeio. Calcule até que horas o grupo precisa estar no local da oficina. Depois, compare as duas opções pelo preço e pelo horário de chegada ao local, incluindo caminhada ou conexão.\n\nUse we could seguido de um verbo na forma básica para sugerir. Acrescente because para a razão ou if para uma condição. O leitor deve conseguir decidir com base na mensagem e nos dados que você escolheu.",
+  "vocabulary": [
+    {
+      "en": "option",
+      "pt": "opção",
+      "category": "noun"
+    },
+    {
+      "en": "fare",
+      "pt": "tarifa",
+      "category": "noun"
+    },
+    {
+      "en": "direct",
+      "pt": "direto",
+      "category": "adjective"
+    },
+    {
+      "en": "if we leave",
+      "pt": "se sairmos",
+      "category": "expression"
+    }
+  ],
+  "examples": [
+    {
+      "en": "We could take the earlier coach because it goes straight to the venue.",
+      "pt": "Poderíamos pegar o ônibus mais cedo porque ele vai direto ao local."
+    },
+    {
+      "en": "If we leave now, we can still make it.",
+      "pt": "Se sairmos agora, ainda chegamos a tempo."
+    }
+  ],
+  "materials": [
+    {
+      "id": "opcoes",
+      "title": "Two ways to get to the fair",
+      "kind": "reading",
+      "paragraphs": [
+        "The craft fair opens at 10:00. Our workshop starts at 10:30, and the organiser asks participants to arrive 15 minutes early.",
+        "The direct coach reaches the venue at 10:05 and costs £12. The local train costs £8 and arrives at 10:00, but it takes about 25 minutes to walk from the station to the venue. There are no taxis at the station on Sundays."
+      ],
+      "glossary": [
+        {
+          "en": "venue",
+          "pt": "local do evento"
+        },
+        {
+          "en": "participants",
+          "pt": "participantes"
+        },
+        {
+          "en": "coach",
+          "pt": "ônibus de viagem"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "cumprir-prazo",
+      "type": "choice",
+      "prompt": "Qual opção cumpre o pedido do organizador?",
+      "options": [
+        "Ambas, porque o trem chega às 10h.",
+        "O trem, porque custa menos.",
+        "O ônibus direto, porque chega ao local às 10h05."
+      ],
+      "correctAnswer": "O ônibus direto, porque chega ao local às 10h05.",
+      "feedback": "É preciso chegar ao local até as 10h15. Quem for de trem só chega ao local por volta das 10h25.",
+      "materialIds": [
+        "opcoes"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com o modal para sugerir uma opção, no sentido de “poderíamos”.",
+      "sentence": "We ___ take the morning coach.",
+      "acceptedAnswers": [
+        "could"
+      ],
+      "feedback": "We could apresenta uma possibilidade. Depois de could, use o verbo sem to.",
+      "skillId": "sugerir-com-could"
+    },
+    {
+      "id": "propor-plano",
+      "type": "writing",
+      "prompt": "Sua amiga quer comprar a opção mais barata. Escreva uma mensagem em inglês comparando preço e chegada ao local, sugerindo a melhor opção e explicando por quê.",
+      "modelAnswer": "The train costs £8, but we’d reach the venue at 10:25 after the walk. We could take the direct coach instead. It’s £4 more, but it reaches the venue at 10:05, so we can check in by 10:15.",
+      "criteria": [
+        "Comparei as duas opções com dados do texto.",
+        "Fiz uma sugestão em inglês.",
+        "Justifiquei a escolha pelo horário de chegada ao local."
+      ],
+      "materialIds": [
+        "opcoes"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "sugerir-com-could",
+      "title": "Sugerir uma opção com we could",
+      "hint": "Use um modal entre we e o verbo principal.",
+      "feedback": "We could apresenta uma possibilidade. Depois de could, use o verbo sem to.",
+      "example": {
+        "en": "We could take the earlier coach because it goes straight to the venue.",
+        "pt": "Poderíamos pegar o ônibus mais cedo porque ele vai direto ao local."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete a sugestão com o mesmo modal de possibilidade.",
+          "sentence": "We ___ meet outside the venue.",
+          "acceptedAnswers": [
+            "could"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete em inglês “Poderíamos ligar antes”.",
+          "sentence": "We ___ call first.",
+          "acceptedAnswers": [
+            "could"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Da comparação à sugestão",
+    "description": "Passe do horário-limite a uma proposta que a outra pessoa possa avaliar.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Requisito",
+        "rule": "Identifique o horário efetivo de chegada.",
+        "examples": [
+          {
+            "en": "We need to get to the theatre by seven.",
+            "pt": "Precisamos chegar ao teatro até as sete."
+          }
+        ]
+      },
+      {
+        "label": "Comparação",
+        "rule": "Compare o mesmo ponto nas duas opções.",
+        "examples": [
+          {
+            "en": "The train is cheaper, but the bus stops closer to the theatre.",
+            "pt": "O trem é mais barato, mas o ônibus para mais perto do teatro."
+          }
+        ]
+      },
+      {
+        "label": "Sugestão",
+        "rule": "Use we could com uma ação concreta e justifique.",
+        "examples": [
+          {
+            "en": "We could take the bus because it gets us there earlier.",
+            "pt": "Poderíamos pegar o ônibus porque ele nos faz chegar mais cedo."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que forma vem depois de we could?",
+      "answer": "O verbo na forma básica, como em We could take the bus."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "giving-advice",
+      "title": "Giving advice",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b2/giving-advice",
+      "focus": "Observe como Perhaps you could introduz uma alternativa e como a outra pessoa reage à sugestão."
+    }
+  ]
+}

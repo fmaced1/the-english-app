@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "id": "pronomes-reflexivos",
+  "title": "Pronomes reflexivos",
+  "level": "A2",
+  "objective": "Use myself, herself e formas relacionadas para indicar quando alguém age sobre si ou faz algo sem ajuda.",
+  "explanation": "Use um reflexivo quando o sujeito também recebe a ação. Em I introduced myself, I e myself se referem à mesma pessoa. As formas mais comuns são myself, yourself, himself, herself, itself, ourselves, yourselves e themselves. Com you, o reflexivo distingue uma pessoa (yourself) de várias (yourselves).\n\nVocê também pode enfatizar quem fez algo, como em I checked the file myself. Use by para dizer que fez algo sem ajuda. Por exemplo, I fixed it by myself.",
+  "infographic": {
+    "title": "Ações que voltam ao sujeito",
+    "description": "Identifique quem faz a ação. Depois decida se o reflexivo é o objeto ou se ele destaca quem fez o trabalho.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Myself",
+        "rule": "Com I, pode indicar que eu recebo a própria ação.",
+        "examples": [
+          {
+            "en": "I introduced myself.",
+            "pt": "Eu me apresentei."
+          }
+        ]
+      },
+      {
+        "label": "Herself",
+        "rule": "Com she, pode indicar que a mesma pessoa fez e recebeu a ação.",
+        "examples": [
+          {
+            "en": "She saw herself.",
+            "pt": "Ela se viu."
+          }
+        ]
+      },
+      {
+        "label": "Ourselves",
+        "rule": "Com we, pode destacar quem fez uma tarefa.",
+        "examples": [
+          {
+            "en": "We tested it ourselves.",
+            "pt": "Nós mesmos testamos."
+          }
+        ]
+      },
+      {
+        "label": "By themselves",
+        "rule": "Com by, indica que fizeram a tarefa sem ajuda.",
+        "examples": [
+          {
+            "en": "They fixed it by themselves.",
+            "pt": "Eles consertaram sozinhos."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Complete «She introduced ___» e «We checked the file by ___».",
+      "answer": "Herself acompanha she. Ourselves acompanha we."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "introduce",
+      "pt": "apresentar",
+      "category": "verb",
+      "example": "I introduced myself at the meeting."
+    },
+    {
+      "en": "check",
+      "pt": "conferir",
+      "category": "verb",
+      "example": "She checked the report herself."
+    },
+    {
+      "en": "report",
+      "pt": "relatório",
+      "category": "noun",
+      "example": "I wrote the report myself."
+    },
+    {
+      "en": "file",
+      "pt": "arquivo",
+      "category": "noun",
+      "example": "We checked the file ourselves."
+    },
+    {
+      "en": "by myself",
+      "pt": "sozinho, sem ajuda",
+      "category": "expression",
+      "example": "I ran the test by myself."
+    },
+    {
+      "en": "team",
+      "pt": "equipe",
+      "category": "noun",
+      "example": "I introduced myself to the team."
+    }
+  ],
+  "examples": [
+    {
+      "en": "I introduced myself to the team.",
+      "pt": "Eu me apresentei à equipe.",
+      "context": "Use ao entrar em uma nova equipe.",
+      "audio": "media/pronomes-reflexivos-exemplo-1.wav"
+    },
+    {
+      "en": "She checked the report herself.",
+      "pt": "Ela mesma conferiu o relatório.",
+      "context": "Destaque que a pessoa conferiu pessoalmente.",
+      "audio": "media/pronomes-reflexivos-exemplo-2.wav"
+    },
+    {
+      "en": "We fixed the issue by ourselves.",
+      "pt": "Resolvemos o problema sem ajuda.",
+      "context": "Explique que a equipe não precisou de apoio externo.",
+      "audio": "media/pronomes-reflexivos-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "reflexivos-explicacao",
+      "title": "Reflexivos e formas de ênfase",
+      "source": "British Council English Online",
+      "language": "Em inglês",
+      "url": "https://englishonline.britishcouncil.org/blog/mini-english-lessons/how-to-use-reflexive-and-emphatic-pronouns/",
+      "focus": "Compare quando a pessoa recebe a própria ação e quando a palavra só destaca quem agiu."
+    },
+    {
+      "id": "reflexivos-formas",
+      "title": "Myself, yourself e outras formas",
+      "source": "Learn English with Rebecca · engVid",
+      "language": "Em inglês",
+      "url": "https://www.engvid.com/intro-reflexive-pronouns/",
+      "focus": "Acompanhe os pares com I, you, he e she antes de escrever uma frase sua."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "reflexivo-objeto",
+      "title": "Reflexivo como objeto",
+      "hint": "Quem faz a ação é a mesma pessoa que a recebe? Escolha a forma que acompanha esse sujeito.",
+      "feedback": "Quando a ação volta ao sujeito, use a forma reflexiva correspondente.",
+      "example": {
+        "en": "She introduced herself.",
+        "pt": "Ela se apresentou."
+      },
+      "variants": [
+        {
+          "id": "ele-se-apresentou",
+          "prompt": "Complete «Ele se apresentou aos colegas». Digite só o reflexivo.",
+          "sentence": "He introduced ___ to his colleagues.",
+          "acceptedAnswers": [
+            "himself"
+          ]
+        },
+        {
+          "id": "nos-nos-apresentamos",
+          "prompt": "Complete «Nós nos apresentamos ao cliente». Digite só o reflexivo.",
+          "sentence": "We introduced ___ to the client.",
+          "acceptedAnswers": [
+            "ourselves"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reflexivo-enfase",
+      "title": "Reflexivos para ênfase e autonomia",
+      "hint": "A pessoa fez pessoalmente ou sem ajuda? Combine a forma com o sujeito.",
+      "feedback": "Use o reflexivo após a ação para dar ênfase. Use by + reflexivo para indicar que alguém fez algo sozinho.",
+      "example": {
+        "en": "They checked the files by themselves.",
+        "pt": "Eles conferiram os arquivos sem ajuda."
+      },
+      "variants": [
+        {
+          "id": "ela-fez-teste-sozinha",
+          "prompt": "Complete «Ela fez o teste sem ajuda». Digite só o reflexivo.",
+          "sentence": "She ran the test by ___.",
+          "acceptedAnswers": [
+            "herself"
+          ]
+        },
+        {
+          "id": "eles-mesmos-conferiram",
+          "prompt": "Complete «Eles mesmos conferiram o relatório». Digite só o reflexivo.",
+          "sentence": "They checked the report ___.",
+          "acceptedAnswers": [
+            "themselves"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "objeto-com-i",
+      "skillId": "reflexivo-objeto",
+      "type": "choice",
+      "prompt": "Complete «Eu me apresentei à equipe».",
+      "sentence": "I introduced ___ to the team.",
+      "options": [
+        "me",
+        "myself",
+        "herself"
+      ],
+      "correctAnswer": "myself",
+      "feedback": "Use myself quando I faz e recebe a ação de se apresentar.",
+      "study": {
+        "title": "Identifique quem recebe a ação",
+        "explanation": "Se a pessoa que age também é o objeto, use a forma reflexiva que combina com ela.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "She"
+            },
+            {
+              "label": "Ação e objeto",
+              "en": "introduced herself"
+            },
+            {
+              "label": "Público",
+              "en": "to the team."
+            }
+          ],
+          "pt": "Ela se apresentou ao time."
+        },
+        "videoIds": [
+          "reflexivos-explicacao",
+          "reflexivos-formas"
+        ]
+      }
+    },
+    {
+      "id": "sem-ajuda-com-we",
+      "skillId": "reflexivo-enfase",
+      "type": "choice",
+      "prompt": "Indique que nós escrevemos o relatório sem ajuda.",
+      "sentence": "We wrote the report by ___.",
+      "options": [
+        "myself",
+        "themselves",
+        "ourselves"
+      ],
+      "correctAnswer": "ourselves",
+      "feedback": "We combina com ourselves. By ourselves indica que fizemos algo sem ajuda.",
+      "study": {
+        "title": "By com um reflexivo",
+        "explanation": "Use by antes do reflexivo quando quiser indicar que alguém fez algo sozinho ou sem ajuda.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e ação",
+              "en": "He fixed the issue"
+            },
+            {
+              "label": "Sem ajuda",
+              "en": "by himself."
+            }
+          ],
+          "pt": "Ele corrigiu o problema sem ajuda."
+        },
+        "videoIds": [
+          "reflexivos-explicacao",
+          "reflexivos-formas"
+        ]
+      }
+    },
+    {
+      "id": "ela-se-apresentou",
+      "skillId": "reflexivo-objeto",
+      "type": "text",
+      "prompt": "Complete «Ela se apresentou na reunião». Digite só o reflexivo.",
+      "sentence": "She introduced ___ at the meeting.",
+      "acceptedAnswers": [
+        "herself"
+      ],
+      "feedback": "She é quem se apresenta. Use herself para essa mesma pessoa no objeto.",
+      "study": {
+        "title": "Combine a forma com she",
+        "explanation": "Herself pode ser o objeto quando a ação de she volta para ela mesma.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "She"
+            },
+            {
+              "label": "Ação e objeto",
+              "en": "saw herself"
+            },
+            {
+              "label": "Onde",
+              "en": "in the recording."
+            }
+          ],
+          "pt": "Ela se viu na gravação."
+        },
+        "videoIds": [
+          "reflexivos-explicacao",
+          "reflexivos-formas"
+        ]
+      }
+    },
+    {
+      "id": "enfase-relatorio",
+      "skillId": "reflexivo-enfase",
+      "type": "text",
+      "prompt": "Complete «Eu mesmo conferi o relatório». Digite só o reflexivo.",
+      "sentence": "I checked the report ___.",
+      "acceptedAnswers": [
+        "myself"
+      ],
+      "feedback": "Myself no fim destaca que fui eu quem conferiu o relatório.",
+      "study": {
+        "title": "Destaque quem fez a tarefa",
+        "explanation": "Quando já existe um objeto, o reflexivo no fim pode reforçar quem fez a ação.",
+        "example": {
+          "parts": [
+            {
+              "label": "Ação",
+              "en": "She wrote the update"
+            },
+            {
+              "label": "Ênfase",
+              "en": "herself."
+            }
+          ],
+          "pt": "Ela mesma escreveu a atualização."
+        },
+        "videoIds": [
+          "reflexivos-explicacao",
+          "reflexivos-formas"
+        ]
+      }
+    },
+    {
+      "id": "they-se-apresentam",
+      "skillId": "reflexivo-objeto",
+      "type": "text",
+      "prompt": "Escreva «Eles se apresentaram à equipe». Use introduced e the team.",
+      "acceptedAnswers": [
+        "They introduced themselves to the team.",
+        "They introduced themselves to the team"
+      ],
+      "feedback": "They combina com themselves quando os próprios colegas são apresentados.",
+      "study": {
+        "title": "Escolha a forma no plural",
+        "explanation": "Se várias pessoas fazem a ação sobre si mesmas, escolha o reflexivo do sujeito plural.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e verbo",
+              "en": "We introduced"
+            },
+            {
+              "label": "Reflexivo",
+              "en": "ourselves"
+            },
+            {
+              "label": "Público",
+              "en": "to the team."
+            }
+          ],
+          "pt": "Nós nos apresentamos à equipe."
+        },
+        "videoIds": [
+          "reflexivos-explicacao",
+          "reflexivos-formas"
+        ]
+      }
+    },
+    {
+      "id": "relato-sem-ajuda",
+      "skillId": "reflexivo-enfase",
+      "type": "text",
+      "prompt": "Escreva «Nós conferimos o arquivo sem ajuda». Use checked e by.",
+      "acceptedAnswers": [
+        "We checked the file by ourselves.",
+        "We checked the file by ourselves"
+      ],
+      "feedback": "By ourselves indica que nós conferimos o arquivo sem ajuda.",
+      "study": {
+        "title": "Relate o que a equipe fez sem ajuda",
+        "explanation": "Depois da ação completa, acrescente by e o reflexivo que acompanha o sujeito.",
+        "example": {
+          "parts": [
+            {
+              "label": "Ação",
+              "en": "We ran the test"
+            },
+            {
+              "label": "Sem ajuda",
+              "en": "by ourselves."
+            }
+          ],
+          "pt": "Nós executamos o teste sem ajuda."
+        },
+        "videoIds": [
+          "reflexivos-explicacao",
+          "reflexivos-formas"
+        ]
+      }
+    },
+    {
+      "id": "dizer-apresentacao-time",
+      "skillId": "reflexivo-objeto",
+      "type": "speaking",
+      "prompt": "Diga «Eu me apresentei à equipe».",
+      "modelAnswer": "I introduced myself to the team.",
+      "study": {
+        "title": "Apresente a si mesmo",
+        "explanation": "Em I introduced, use myself para dizer que era você quem estava sendo apresentado.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e ação",
+              "en": "I introduced"
+            },
+            {
+              "label": "Reflexivo",
+              "en": "myself"
+            },
+            {
+              "label": "Público",
+              "en": "to the client."
+            }
+          ],
+          "pt": "Eu me apresentei ao cliente."
+        },
+        "videoIds": [
+          "reflexivos-explicacao",
+          "reflexivos-formas"
+        ]
+      },
+      "audio": "media/pronomes-reflexivos-dizer-apresentacao-time.wav"
+    },
+    {
+      "id": "dizer-enfase-arquivo",
+      "skillId": "reflexivo-enfase",
+      "type": "speaking",
+      "prompt": "Diga «Ela mesma conferiu o arquivo».",
+      "modelAnswer": "She checked the file herself.",
+      "study": {
+        "title": "Dê ênfase no fim",
+        "explanation": "Depois de dizer qual tarefa foi feita, use herself para destacar que ela mesma a realizou.",
+        "example": {
+          "parts": [
+            {
+              "label": "Tarefa",
+              "en": "She opened the ticket"
+            },
+            {
+              "label": "Ênfase",
+              "en": "herself."
+            }
+          ],
+          "pt": "Ela mesma abriu o chamado."
+        },
+        "videoIds": [
+          "reflexivos-explicacao",
+          "reflexivos-formas"
+        ]
+      },
+      "audio": "media/pronomes-reflexivos-dizer-enfase-arquivo.wav"
+    }
+  ]
+}

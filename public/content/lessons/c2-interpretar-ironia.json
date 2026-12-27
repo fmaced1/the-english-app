@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "c2-interpretar-ironia",
+  "title": "Ler ironia e duplo sentido",
+  "level": "C2",
+  "objective": "Sustentar uma interpretação de ironia e preservar sua implicação ao mudar de registro.",
+  "explanation": "Leia a crônica do parque em dois passes. No primeiro, registre os acontecimentos em linguagem literal. No segundo, circule elogios como splendid e a model of listening. Confronte cada elogio com um detalhe verificável e localize o trecho em que a frase passa a funcionar como crítica.\n\nOuça o comentário editorial e anote quem ou o que é alvo da ironia. Diferencie a pessoa que fez o desenho da interpretação literal das respostas. Observe como a ordem de uma concessão e uma imagem concreta pode deixar a crítica mais forte que uma acusação direta.\n\nAo reescrever para o relatório, explicite a consequência e formule uma intervenção. Troque o humor por um detalhe observável e preserve a implicação da crônica. Evite atribuir um motivo aos responsáveis sem evidência no texto.",
+  "infographic": {
+    "title": "Do elogio literal à crítica",
+    "description": "Teste duas leituras usando o contraste entre a fala e a situação.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Leia o elogio",
+        "labelLanguage": "pt-BR",
+        "rule": "Registre o que a frase diria em uma situação normal.",
+        "examples": [
+          {
+            "en": "The new signs are a model of clarity.",
+            "pt": "As novas placas são um modelo de clareza."
+          }
+        ]
+      },
+      {
+        "label": "Confira a cena",
+        "labelLanguage": "pt-BR",
+        "rule": "Encontre um detalhe que contradiga o elogio.",
+        "examples": [
+          {
+            "en": "Three arrows at the same crossing point to different main entrances.",
+            "pt": "Três setas no mesmo cruzamento apontam para entradas principais diferentes."
+          }
+        ]
+      },
+      {
+        "label": "Reescreva a implicação",
+        "labelLanguage": "pt-BR",
+        "rule": "Para um leitor institucional, nomeie a consequência observável.",
+        "examples": [
+          {
+            "en": "Visitors cannot identify the intended entrance from the current signs.",
+            "pt": "Os visitantes não conseguem identificar a entrada indicada com as placas atuais."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como demonstrar que um elogio é irônico?",
+      "answer": "Cite o elogio e um detalhe do contexto que o contradiz. Depois esclareça a prática ou decisão que a frase critica."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "ted-ed-verbal-irony",
+      "title": "What is verbal irony?",
+      "source": "TED-Ed · Christopher Warner",
+      "language": "Em inglês",
+      "url": "https://ed.ted.com/lessons/what-is-verbal-irony-christopher-warner",
+      "focus": "Identifique um exemplo em que a mesma frase poderia ser literal em outra situação. Aplique o teste à reação do cronista à inauguração."
+    }
+  ],
+  "materials": [
+    {
+      "id": "cronica-parque",
+      "title": "Crônica sobre o novo abrigo do parque",
+      "kind": "reading",
+      "paragraphs": [
+        "The council has at last perfected the weatherproof waiting area. It has installed a roof above the display board. The board can now enjoy the splendid prospect of a dry winter, while the people reading it stand on the pavement and test the accuracy of the rain forecast.",
+        "At the unveiling, the project lead called the scheme a model of listening. In a sense, it was. The consultation asked where visitors waited, and 112 of them said 'by the timetable.' The drawing attached to the final order put the canopy over the timetable itself. It is difficult to imagine a more faithful reading of the answer or a less faithful reading of the question.",
+        "I am told the board cost little to insure, which may comfort those of us who have learned to bring a spare pair of socks."
+      ],
+      "glossary": [
+        {
+          "en": "unveiling",
+          "pt": "inauguração"
+        },
+        {
+          "en": "canopy",
+          "pt": "cobertura"
+        },
+        {
+          "en": "faithful reading",
+          "pt": "leitura fiel"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "aula-editorial",
+      "title": "Comentário de um editor sobre a crônica",
+      "kind": "listening",
+      "transcript": [
+        "The line about a faithful reading is doing more than mocking the architect. It concedes that the drawing could be defended word for word. The point is that nobody stopped to ask what the words were for. The people who said they waited by the timetable were telling us where rain protection was needed.",
+        "The last line carries that criticism into the question of priorities. 'Which may comfort' sounds reassuring for half a beat. Then the spare socks bring back the cost to the visitor, which is the cost the project was meant to reduce."
+      ],
+      "audio": "media/c2-interpretar-ironia-aula-editorial.wav",
+      "glossary": [
+        {
+          "en": "word for word",
+          "pt": "palavra por palavra"
+        },
+        {
+          "en": "carry into",
+          "pt": "estender a"
+        },
+        {
+          "en": "for half a beat",
+          "pt": "por um instante"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "It was a remarkably faithful reading of the answer and a remarkably poor reading of the question.",
+      "pt": "Foi uma leitura notavelmente fiel da resposta e notavelmente ruim da pergunta.",
+      "context": "O paralelismo mostra a diferença entre cumprir palavras e compreender o propósito."
+    },
+    {
+      "en": "The canopy matches the ticket description but leaves the waiting area exposed.",
+      "pt": "A cobertura corresponde à descrição do pedido, mas deixa o local de espera exposto.",
+      "context": "Versão direta da implicação, adequada a um relatório."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "deadpan",
+      "pt": "com seriedade que realça a ironia",
+      "category": "adjective"
+    },
+    {
+      "en": "echo",
+      "pt": "retomar ou ecoar",
+      "category": "verb"
+    },
+    {
+      "en": "at face value",
+      "pt": "pelo sentido aparente",
+      "category": "expression"
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-alvo",
+      "type": "choice",
+      "prompt": "Qual é o alvo principal da ironia em “a model of listening”?",
+      "options": [
+        "A insistência dos leitores em consultar previsões meteorológicas.",
+        "A diferença entre registrar literalmente uma resposta e levar a sério a necessidade expressa.",
+        "O custo de contratar seguros para equipamentos em parques.",
+        "O hábito de testar novos equipamentos antes de inaugurá-los."
+      ],
+      "correctAnswer": "A diferença entre registrar literalmente uma resposta e levar a sério a necessidade expressa.",
+      "feedback": "A crônica concede que o desenho segue as palavras da resposta. O efeito irônico vem da cobertura proteger o quadro quando a consulta buscava proteger quem espera.",
+      "materialIds": [
+        "cronica-parque",
+        "aula-editorial"
+      ],
+      "skillId": "formula-ironica",
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "atribuir-ressalva",
+      "type": "choice",
+      "prompt": "O que “In a sense, it was” acrescenta ao parágrafo?",
+      "options": [
+        "Retira a crítica e confirma que o atendimento ao público melhorou.",
+        "Sugere que os números do levantamento foram inventados.",
+        "Concede um sentido restrito de escuta antes de mostrar que ele é insuficiente."
+      ],
+      "correctAnswer": "Concede um sentido restrito de escuta antes de mostrar que ele é insuficiente.",
+      "feedback": "O autor aceita que houve escuta literal para evidenciar o contraste com a finalidade da consulta.",
+      "materialIds": [
+        "cronica-parque"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Escreva em inglês um trecho de 100 a 140 palavras para o relatório do parque. Preserve a crítica da crônica com evidências e recomende uma intervenção concreta.",
+      "modelAnswer": "The shelter design addressed the location mentioned most often in the consultation but failed to protect the people who wait there. Of the recorded responses, 112 placed the waiting area by the timetable. In the final drawing, the canopy was positioned over the board while the pavement where visitors stand remained exposed. The design therefore reproduces the reference point in the responses without meeting the need those responses identified. Before commissioning alterations, the council should observe where people stand in wet weather and ask a small group of visitors to review the revised shelter footprint. The revised plan should specify the area of pavement to be covered.",
+      "criteria": [
+        "Relaciona a posição da cobertura às respostas da consulta.",
+        "Torna explícita a crítica sem presumir intenção dos responsáveis.",
+        "Propõe um modo de testar se a solução atende à necessidade."
+      ],
+      "materialIds": [
+        "cronica-parque",
+        "aula-editorial"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "formula-ironica",
+      "title": "Construções que sinalizam ironia",
+      "hint": "A construção natural é a model of, seguida da qualidade elogiada, literal ou ironicamente.",
+      "feedback": "A model of introduz um exemplo supostamente exemplar. O contexto determina se o elogio é literal ou irônico.",
+      "example": {
+        "en": "It was a model of efficiency: the form took three visits to submit.",
+        "pt": "Foi um modelo de eficiência: entregar o formulário exigiu três idas."
+      },
+      "variants": [
+        {
+          "id": "organizacao-caixa",
+          "sentence": "A model ___ organisation, the office could not locate its only filing cabinet.",
+          "prompt": "Complete a construção a model seguida de uma qualidade.",
+          "acceptedAnswers": [
+            "of"
+          ]
+        },
+        {
+          "id": "clareza-sinalizacao",
+          "sentence": "The signs were a model ___ clarity: every arrow pointed to a different entrance.",
+          "prompt": "Complete a construção a model seguida de uma qualidade.",
+          "acceptedAnswers": [
+            "of"
+          ]
+        }
+      ]
+    }
+  ]
+}

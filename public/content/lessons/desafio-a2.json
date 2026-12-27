@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "desafio-a2",
+  "title": "Desafio A2 · Um encontro no museu",
+  "level": "A2",
+  "objective": "Compare horários, entenda um recado e responda ao convite combinando o encontro.",
+  "explanation": "1. Separe o que o anúncio do museu informa do que Ella diz no áudio. O anúncio traz opções de visita e antecedência de chegada. O recado traz sua disponibilidade e sugere o café como ponto de encontro.\n\n2. Escolha a visita compatível com a agenda dos dois. Parta da hora de início e volte os minutos indicados para saber a hora de chegar à entrada. Marque o encontro no café antes desse limite e reserve tempo para o deslocamento.\n\n3. Em sua resposta, confirme a visita escolhida e indique lugar e hora com How about meeting …? ou Let's meet …. Se você já tiver chegado, use I'm seguido do local em que está e diga o horário limite com by.",
+  "infographic": {
+    "title": "Dois horários, um encontro",
+    "description": "Resolva a agenda em um exemplo de visita diferente antes de responder a Ella.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Cruze as informações",
+        "labelLanguage": "pt-BR",
+        "rule": "Encontre a opção que cabe na agenda e confirme a hora da visita.",
+        "examples": [
+          {
+            "en": "I'm free after three. The four o'clock tour works for me.",
+            "pt": "Estou livre depois das três. A visita das quatro funciona para mim."
+          }
+        ]
+      },
+      {
+        "label": "Calcule a chegada",
+        "labelLanguage": "pt-BR",
+        "rule": "Use before para antecedência e by para indicar a hora limite.",
+        "examples": [
+          {
+            "en": "The tour starts at four. We need to get there by three forty-five.",
+            "pt": "A visita começa às quatro. Precisamos chegar até as três e quarenta e cinco."
+          }
+        ]
+      },
+      {
+        "label": "Proponha o encontro",
+        "labelLanguage": "pt-BR",
+        "rule": "Diga um lugar e um horário que deixem tempo para chegar juntos.",
+        "examples": [
+          {
+            "en": "Let's meet outside the shop at three thirty.",
+            "pt": "Vamos nos encontrar do lado de fora da loja às três e meia."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Se o passeio começa às quatro e a chegada é quinze minutos antes, qual é a hora limite? Diga em inglês.",
+      "answer": "We need to get there by three forty-five."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "replying-to-invitations-bbc",
+      "title": "Responder a um convite",
+      "source": "BBC Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=sc4T5xQr5-E",
+      "focus": "Identifique uma forma de aceitar o convite e adapte a resposta para confirmar um horário."
+    },
+    {
+      "id": "making-suggestions-british-council",
+      "title": "Propor como e quando se encontrar",
+      "source": "British Council LearnEnglish",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/making-suggestions",
+      "focus": "Observe os modelos com Let's e How about e adapte as frases para sugerir lugar e hora."
+    }
+  ],
+  "vocabulary": [
+    { "en": "guided tour", "pt": "visita guiada", "category": "noun" },
+    { "en": "available", "pt": "disponível", "category": "adjective" },
+    { "en": "meet outside", "pt": "encontrar-se do lado de fora", "category": "expression" }
+  ],
+  "examples": [
+    { "en": "I'm free after lunch.", "pt": "Estou livre depois do almoço.", "context": "Você informa sua disponibilidade." },
+    { "en": "The later tour works for me.", "pt": "A visita mais tarde funciona para mim.", "context": "Você confirma uma das opções." },
+    { "en": "Can we meet outside the café?", "pt": "Podemos nos encontrar do lado de fora do café?", "context": "Você propõe um ponto de encontro." }
+  ],
+  "materials": [
+    {
+      "id": "horarios-do-museu",
+      "title": "Saturday museum tours",
+      "kind": "reading",
+      "paragraphs": ["City Museum: Saturday guided tours", "Morning tour: 10:30 a.m.\nAfternoon tour: 2:30 p.m.", "Please arrive fifteen minutes before the tour. Tours start at the main entrance."],
+      "translation": ["Museu da Cidade: visitas guiadas de sábado", "Visita da manhã: 10h30\nVisita da tarde: 14h30", "Por favor, chegue quinze minutos antes da visita. As visitas começam na entrada principal."]
+    },
+    {
+      "id": "convite-da-ella",
+      "title": "Ella's voice message",
+      "kind": "listening",
+      "transcript": ["Hi! Would you like to visit the museum on Saturday? I work in the morning, but I'm free after lunch.", "We could meet outside the museum café before the tour. Text me when you know which time works for you."],
+      "translation": ["Oi! Você gostaria de visitar o museu no sábado? Trabalho de manhã, mas estou livre depois do almoço.", "Podemos nos encontrar do lado de fora do café do museu antes da visita. Me mande uma mensagem quando souber qual horário funciona para você."],
+      "audio": "media/desafio-a2-convite-da-ella.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-a-opcao-possivel",
+      "type": "choice",
+      "prompt": "Compare os horários com o recado. Qual visita Ella consegue fazer?",
+      "materialIds": ["horarios-do-museu", "convite-da-ella"],
+      "options": ["The 10:30 a.m. tour", "The 2:30 p.m. tour", "Both tours"],
+      "correctAnswer": "The 2:30 p.m. tour",
+      "feedback": "Ella trabalha de manhã e está livre depois do almoço. A opção da tarde começa às 14h30."
+    },
+    {
+      "id": "localizar-a-hora-de-chegada",
+      "type": "choice",
+      "prompt": "Qual é o horário mais tarde em que vocês podem chegar à entrada para cumprir a instrução da visita da tarde?",
+      "materialIds": ["horarios-do-museu"],
+      "options": ["2:15 p.m.", "2:30 p.m.", "2:45 p.m."],
+      "correctAnswer": "2:15 p.m.",
+      "feedback": "Fifteen minutes before the tour significa quinze minutos antes da visita. A visita das 14h30 pede chegada às 14h15."
+    },
+    {
+      "id": "responder-ao-convite-da-ella",
+      "type": "writing",
+      "prompt": "Você também pode à tarde. Responda a Ella em inglês, confirme a visita, proponha um horário para se encontrar do lado de fora do café e deixe tempo para chegar à entrada às 14h15.",
+      "materialIds": ["horarios-do-museu", "convite-da-ella"],
+      "modelAnswer": "Thanks for the invite, Ella! The two-thirty tour works for me. How about meeting outside the café at two? We can walk to the main entrance together.",
+      "criteria": ["Respondi ao convite e confirmei a visita das 14h30.", "Sugeri um horário antes das 14h15 para o encontro.", "Indiquei o ponto de encontro do lado de fora do café."]
+    },
+    {
+      "id": "avisar-que-chegou",
+      "type": "speaking",
+      "prompt": "Imagine que você já chegou às duas e Ella ainda está a caminho. Deixe um recado curto em inglês dizendo onde está, onde começam as visitas e a hora de chegada pedida pelo museu.",
+      "materialIds": ["horarios-do-museu"],
+      "modelAnswer": "Hi, Ella. I'm outside the café. The tour starts at the main entrance. We need to be there by two fifteen.",
+      "criteria": ["Disse onde estou.", "Expliquei que a visita começa na entrada principal.", "Indiquei a chegada até as 14h15."]
+    }
+  ]
+}

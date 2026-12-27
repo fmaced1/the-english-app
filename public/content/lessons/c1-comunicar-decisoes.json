@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "id": "c1-comunicar-decisoes",
+  "title": "Comunicar uma decisão difícil",
+  "level": "C1",
+  "objective": "Explicar uma decisão definitiva e indicar uma solução viável para quem será afetado.",
+  "explanation": "Nas notas do estúdio, sublinhe a decisão, a razão e as datas. Faça uma segunda marca para condições limitadas, como a capacidade da sala e o horário que pode ser solicitado. Identifique separadamente a possibilidade que a coordenação ainda está avaliando.\n\nAo redigir o aviso, informe o fechamento logo na abertura e reconheça seu efeito concreto nos preparativos. Depois explique como solicitar a alternativa com um verbo de ação e um prazo. Use will para compromissos confirmados e we are checking whether para opções em análise.\n\nLeia o texto como alguém que precisa reorganizar a semana. Confirme se estão claros o período de fechamento, as limitações da alternativa, a forma de solicitar um horário e o momento da resposta.",
+  "infographic": {
+    "title": "Decisão, impacto e alternativa",
+    "description": "Passe da notícia inicial à ação que a pessoa pode tomar.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Decisão",
+        "labelLanguage": "pt-BR",
+        "rule": "Use uma primeira frase que reúna mudança e período.",
+        "examples": [
+          {
+            "en": "The workroom will be closed on Tuesday and Wednesday.",
+            "pt": "A sala de trabalho estará fechada na terça e na quarta."
+          }
+        ]
+      },
+      {
+        "label": "Impacto",
+        "labelLanguage": "pt-BR",
+        "rule": "Reconheça o efeito concreto nos planos de quem recebe o aviso.",
+        "examples": [
+          {
+            "en": "We know you were relying on the room to finish your display.",
+            "pt": "Sabemos que você contava com a sala para finalizar sua exposição."
+          }
+        ]
+      },
+      {
+        "label": "Providência",
+        "labelLanguage": "pt-BR",
+        "rule": "Informe como agir e até quando.",
+        "examples": [
+          {
+            "en": "Email us by Monday morning to request a table in the annex.",
+            "pt": "Envie um e-mail até segunda de manhã para solicitar uma mesa no anexo."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como indicar em inglês que uma opção ainda está sendo avaliada?",
+      "answer": "Use We are checking whether…, seguido da possibilidade que falta confirmar."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "stanford-difficult-news",
+      "title": "Delivering Difficult News",
+      "source": "Stanford Graduate School of Business",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=UAInkDRqgac",
+      "focus": "Observe a combinação de clareza e empatia. Releia a abertura do seu aviso e confira se a decisão e seu efeito aparecem cedo."
+    }
+  ],
+  "materials": [
+    {
+      "id": "notas-residencia",
+      "title": "Notas sobre o acesso a um estúdio",
+      "kind": "reading",
+      "paragraphs": [
+        "The north studio must close from Monday through Thursday while the ventilation unit is replaced. The safety team has confirmed the dates, and the contractor cannot carry out the work while the room is in use. Artists were originally told they could use the studio through Wednesday to prepare for the open evening.",
+        "A small room in the south building is available on Tuesday and Wednesday. It can accommodate up to four people at a time and has no printmaking equipment. North studio users can request a two-hour slot by replying before noon on Friday. The event coordinator will confirm slots on Friday afternoon and is checking whether unfinished work can be shown the following month."
+      ],
+      "glossary": [
+        {
+          "en": "carry out",
+          "pt": "realizar"
+        },
+        {
+          "en": "accommodate",
+          "pt": "acomodar"
+        },
+        {
+          "en": "slot",
+          "pt": "horário reservado"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The north studio will be closed from Monday through Thursday.",
+      "pt": "O estúdio norte estará fechado de segunda a quinta-feira.",
+      "context": "O aviso apresenta a decisão com datas completas."
+    },
+    {
+      "en": "We are checking whether unfinished work can be shown next month.",
+      "pt": "Estamos verificando se as obras inacabadas poderão ser expostas no mês seguinte.",
+      "context": "A formulação conserva a incerteza sobre a exposição."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "disruption",
+      "pt": "transtorno ou interrupção",
+      "category": "noun"
+    },
+    {
+      "en": "availability",
+      "pt": "disponibilidade",
+      "category": "noun"
+    },
+    {
+      "en": "make arrangements",
+      "pt": "tomar providências",
+      "category": "expression"
+    }
+  ],
+  "activities": [
+    {
+      "id": "diferenciar-status",
+      "type": "choice",
+      "prompt": "Que medida ainda está em avaliação?",
+      "options": [
+        "A troca da unidade de ventilação.",
+        "A confirmação de horários de uso na sexta-feira à tarde.",
+        "A possibilidade de exibir obras inacabadas no mês seguinte."
+      ],
+      "correctAnswer": "A possibilidade de exibir obras inacabadas no mês seguinte.",
+      "feedback": "Checking whether marca uma opção em avaliação. A troca e a confirmação dos horários têm cronograma.",
+      "materialIds": [
+        "notas-residencia"
+      ],
+      "skillId": "sinalizar-possibilidade",
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "formular-pedido",
+      "type": "choice",
+      "prompt": "Qual instrução conserva a ação, o limite e o prazo?",
+      "options": [
+        "Reply by noon on Friday to request a two-hour slot.",
+        "Come to the south building on Monday to use the printmaking equipment.",
+        "The coordinator will accept room requests through Thursday."
+      ],
+      "correctAnswer": "Reply by noon on Friday to request a two-hour slot.",
+      "feedback": "Reply indica a ação, by noon on Friday preserva o prazo e request deixa claro que o horário depende de confirmação.",
+      "materialIds": [
+        "notas-residencia"
+      ]
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Redija um aviso de 100 a 140 palavras para as pessoas que usam o estúdio. Explique a mudança, reconheça o efeito nos preparativos e indique como pedir um horário alternativo.",
+      "modelAnswer": "The north studio will be closed from Monday through Thursday while its ventilation unit is replaced. We know that some of you were counting on access through Wednesday to prepare for the open evening, and we are sorry for the disruption. A smaller room in the south building is available on Tuesday and Wednesday for up to four people at a time. It has no printmaking equipment. If the space would be useful, reply by noon on Friday to request a two-hour slot. We will confirm slots on Friday afternoon. We are also checking whether unfinished work can be shown next month and will share an update once we know more.",
+      "criteria": [
+        "Comunica datas, razão e consequência logo no início.",
+        "Explica as condições e o prazo do espaço alternativo.",
+        "Indica o que ainda está em avaliação."
+      ],
+      "materialIds": [
+        "notas-residencia"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "sinalizar-possibilidade",
+      "title": "Sinalizar uma possibilidade em avaliação",
+      "hint": "Depois de checking, use uma palavra que indique que ainda há duas respostas possíveis.",
+      "feedback": "Checking whether introduz uma questão cuja resposta ainda precisa ser confirmada.",
+      "example": {
+        "en": "We are checking whether a replacement date is available.",
+        "pt": "Estamos verificando se há uma data alternativa disponível."
+      },
+      "variants": [
+        {
+          "id": "checar-voluntarios",
+          "sentence": "We are checking ___ volunteers can attend on Tuesday or not.",
+          "prompt": "Complete a estrutura que significa «se podem ou não».",
+          "acceptedAnswers": [
+            "whether",
+            "if"
+          ]
+        },
+        {
+          "id": "checar-acesso",
+          "sentence": "The team is checking ___ the back entrance can be reopened or not.",
+          "prompt": "Complete a estrutura que significa «se pode ou não».",
+          "acceptedAnswers": [
+            "whether",
+            "if"
+          ]
+        }
+      ]
+    }
+  ]
+}

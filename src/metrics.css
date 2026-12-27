@@ -1,0 +1,62 @@
+.study-layout.progress-page { max-width: 54rem; }
+.progress-page .study-heading { padding: 0; }
+.progress-page .study-heading h1 { margin: 0; }
+
+.progress-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-3);
+}
+
+.overview-item { min-width: 0; }
+.overview-item h2 { font-size: 1rem; }
+.overview-value { margin-top: 4px; font-size: clamp(1.4rem, 3vw, 1.9rem); font-weight: var(--weight-strong); }
+.overview-note, .indicator-note { color: var(--muted); font-size: .9rem; line-height: 1.6; }
+.overview-item progress { margin-top: var(--space-3); }
+.overview-action { min-height: 44px; }
+.metric-grid { display: grid; margin-block-start: var(--space-2); }
+.indicator { min-width: 0; padding-block: var(--space-3); }
+.indicator + .indicator { border-block-start: 1px solid var(--line); }
+.indicator h3 { font-size: 1rem; }
+.indicator-value { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 var(--space-2); }
+.indicator-value strong { font-size: 1.5rem; line-height: 1.5; }
+.indicator-value span { color: var(--muted); font-size: .9rem; }
+.indicator-note { margin-top: 3px; }
+.progress-disclosure > .indicator-note { margin: 0 0 var(--space-3); }
+.progress-details { display: grid; gap: var(--space-3); }
+
+.progress-list, .metric-errors, .metric-variants { padding: 0; list-style: none; }
+.progress-list li { border-block-start: 1px solid var(--line); }
+.progress-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-3) var(--space-2);
+  overflow-wrap: anywhere;
+}
+.progress-row:hover, .progress-row:focus-visible { background: var(--surface-raised); }
+.progress-copy p { margin-top: 3px; color: var(--muted); font-size: .88rem; line-height: 1.55; }
+.progress-row-action { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); font-size: .86rem; font-weight: var(--weight-medium); }
+
+.metric-skill { margin-inline-start: var(--space-3); overflow-wrap: anywhere; }
+.metric-skill summary span { margin-inline-start: 5px; color: var(--muted); font-size: .88rem; font-weight: var(--weight-medium); }
+.metric-skill .text-link { min-height: 44px; }
+.metric-variants li { padding: var(--space-2) 0 var(--space-2) var(--space-3); border-inline-start: 1px solid var(--line); font-size: .9rem; }
+.metric-variants li:last-child { margin-bottom: var(--space-3); }
+.metric-variants .variant-sentence { margin-top: 4px; font-weight: var(--weight-strong); }
+.metric-variants small { display: block; margin-top: 4px; color: var(--muted); font-size: .85rem; }
+
+@media (min-width: 56rem) {
+  .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .indicator:first-child { padding-inline-end: var(--space-4); }
+  .indicator + .indicator {
+    padding-inline-start: var(--space-4);
+    border-block-start: 0;
+    border-inline-start: 1px solid var(--line);
+  }
+}
+
+@media (max-width: 520px) {
+  .progress-row { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-comparar-dados",
+  "title": "Apresentar dados com contexto",
+  "level": "B2",
+  "objective": "Comparar medidas técnicas e explicar o que muda quando olhamos o conjunto ou os casos extremos.",
+  "explanation": "No relatório de atendimento, anote o que cada indicador descreve. A mediana dá uma referência para o caso típico. O 90º percentil ajuda a entender a parte mais lenta da distribuição. Compare cada indicador consigo mesmo antes e depois da mudança.\n\nUse from e to para indicar valores inicial e final e by para a diferença. Explique as duas direções no mesmo resumo e termine com um recorte a investigar, como dia e noite.",
+  "vocabulary": [
+    {
+      "en": "median",
+      "pt": "mediana",
+      "category": "noun"
+    },
+    {
+      "en": "percentile",
+      "pt": "percentil",
+      "category": "noun"
+    },
+    {
+      "en": "by a third",
+      "pt": "em um terço",
+      "category": "expression"
+    },
+    {
+      "en": "overnight",
+      "pt": "durante a noite",
+      "category": "adverb"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The median fell by thirty seconds, from ninety to sixty.",
+      "pt": "A mediana caiu trinta segundos, de noventa para sessenta."
+    },
+    {
+      "en": "The slowest users still waited longer, especially overnight.",
+      "pt": "Quem teve as respostas mais lentas ainda esperou mais, principalmente à noite."
+    }
+  ],
+  "materials": [
+    {
+      "id": "relatorio-tempos",
+      "title": "Response times before and after the change",
+      "kind": "reading",
+      "paragraphs": [
+        "The support team compared 400 requests from the week before routing changed with 400 requests from the following week. The median first response fell from 90 minutes to 55 minutes.",
+        "At the 90th percentile, the first response rose from 5 hours to 7 hours. In the second week, most of the longest waits were for requests sent outside office hours. Daytime staffing stayed the same, but the route for overnight requests changed.",
+        "The team wants to improve typical response times without increasing long waits for customers who contact support at night."
+      ],
+      "glossary": [
+        {
+          "en": "response time",
+          "pt": "tempo de resposta"
+        },
+        {
+          "en": "90th percentile",
+          "pt": "tempo até o qual se respondeu a 90% dos pedidos"
+        },
+        {
+          "en": "routing",
+          "pt": "encaminhamento"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "interpretar-medidas",
+      "type": "choice",
+      "prompt": "Qual leitura considera as duas medidas?",
+      "options": [
+        "Os tempos típicos diminuíram, mas o limiar entre as esperas mais longas aumentou.",
+        "Os tempos de todas as solicitações diminuíram.",
+        "As esperas noturnas causaram toda a variação da mediana."
+      ],
+      "correctAnswer": "Os tempos típicos diminuíram, mas o limiar entre as esperas mais longas aumentou.",
+      "feedback": "A mediana caiu, mas o 90º percentil aumentou. Isso mostra uma melhora no caso típico junto a uma piora na parte lenta da distribuição.",
+      "materialIds": [
+        "relatorio-tempos"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com a preposição que introduz a magnitude da queda.",
+      "sentence": "The median fell ___ 35 minutes, from 90 to 55.",
+      "acceptedAnswers": [
+        "by"
+      ],
+      "feedback": "Use by para indicar o quanto algo variou. Use to antes do novo valor e from antes do valor inicial.",
+      "skillId": "expressar-variacao-com-by"
+    },
+    {
+      "id": "comentar-indicadores",
+      "type": "speaking",
+      "prompt": "Explique em voz alta os resultados para uma equipe que conhece pouco de estatística. Cite as duas medidas e sugira qual recorte de dados investigar.",
+      "modelAnswer": "The typical first response got 35 minutes faster, with the median falling from 90 to 55 minutes. At the higher end, the 90th percentile rose from five to seven hours, so some customers waited longer. I’d compare daytime and overnight requests separately to see where the extended waits are coming from.",
+      "criteria": [
+        "Expliquei as duas medidas com valores.",
+        "Evitei generalizar a melhora para todos os pedidos.",
+        "Indiquei um recorte útil de investigação."
+      ],
+      "materialIds": [
+        "relatorio-tempos"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "expressar-variacao-com-by",
+      "title": "Expressar a magnitude de uma mudança com by",
+      "hint": "Antes da diferença entre dois valores, use a preposição by.",
+      "feedback": "Use by para indicar o quanto algo variou. Use to antes do novo valor e from antes do valor inicial.",
+      "example": {
+        "en": "The median fell by thirty seconds, from ninety to sixty.",
+        "pt": "A mediana caiu trinta segundos, de noventa para sessenta."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete com a preposição para dizer que os custos aumentaram 8%.",
+          "sentence": "Costs rose ___ 8%.",
+          "acceptedAnswers": [
+            "by"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Use a preposição que introduz a redução de quinze segundos.",
+          "sentence": "The average load time dropped ___ fifteen seconds.",
+          "acceptedAnswers": [
+            "by"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Qual medida mudou e quanto?",
+    "description": "Separe valor inicial, valor final e magnitude para comunicar tendências.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "From",
+        "rule": "Indique o valor inicial ou a primeira ponta da comparação.",
+        "examples": [
+          {
+            "en": "The median fell from 50 minutes to 30.",
+            "pt": "A mediana caiu de 50 para 30 minutos."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      },
+      {
+        "label": "To",
+        "rule": "Indique o valor final na unidade correta.",
+        "examples": [
+          {
+            "en": "The 90th percentile rose to four hours.",
+            "pt": "O 90º percentil subiu para quatro horas."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      },
+      {
+        "label": "By",
+        "rule": "Expresse o tamanho da mudança entre dois valores.",
+        "examples": [
+          {
+            "en": "The median fell by 20 minutes.",
+            "pt": "A mediana caiu 20 minutos."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      }
+    ],
+    "recall": {
+      "question": "Complete 50 minutes to 30 com a diferença usando by.",
+      "answer": "The median fell by 20 minutes."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "data-and-trends",
+      "title": "Business English Ep5: Data and Trends",
+      "source": "ABC Education",
+      "language": "Em inglês",
+      "url": "https://www.abc.net.au/education/learn-english/business-english-ep5-data-and-trends/101876888",
+      "focus": "Veja como o vídeo descreve movimentos de alta e de queda e usa tempos verbais para distinguir períodos concluídos e atuais."
+    }
+  ]
+}

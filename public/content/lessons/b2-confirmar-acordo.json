@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-confirmar-acordo",
+  "title": "Confirmar um acordo e uma pendência",
+  "level": "B2",
+  "objective": "Registrar de forma precisa acordos, condições e pendências após uma negociação.",
+  "explanation": "Na conversa sobre as oficinas, liste cada data, valor e compromisso. Classifique os itens como confirmados, condicionais ou em aberto. Anote quem vai verificar cada pendência e quando.\n\nComece seu e-mail com To recap e confirme os itens acordados. Use subject to antes da condição que mantém um item provisório. Em seguida, indique a pergunta em aberto e o próximo passo de cada pessoa.",
+  "vocabulary": [
+    {
+      "en": "to recap",
+      "pt": "para recapitular",
+      "category": "expression"
+    },
+    {
+      "en": "subject to",
+      "pt": "condicionado a",
+      "category": "expression"
+    },
+    {
+      "en": "fee",
+      "pt": "taxa",
+      "category": "noun"
+    },
+    {
+      "en": "pending",
+      "pt": "pendente",
+      "category": "adjective"
+    }
+  ],
+  "examples": [
+    {
+      "en": "To recap, we’ve agreed to start in September.",
+      "pt": "Para recapitular, combinamos de começar em setembro."
+    },
+    {
+      "en": "The second session is subject to room availability.",
+      "pt": "A segunda sessão está condicionada à disponibilidade da sala."
+    }
+  ],
+  "materials": [
+    {
+      "id": "conversa-oficinas",
+      "title": "Excerpts from the planning call",
+      "kind": "reading",
+      "paragraphs": [
+        "Imani: Let’s confirm one introductory workshop for 6 September. We’ll cover the agreed £300 fee for that session.",
+        "Grace: Agreed. I can also hold 13 September for a follow-up, subject to room availability. I can check that by Thursday. We haven’t set a fee for the follow-up yet.",
+        "Imani: Great. I’ll send you the numbers for the first workshop on Monday so you can prepare enough copies."
+      ],
+      "glossary": [
+        {
+          "en": "hold a date",
+          "pt": "reservar provisoriamente uma data"
+        },
+        {
+          "en": "follow-up",
+          "pt": "atividade de continuidade"
+        },
+        {
+          "en": "copies",
+          "pt": "cópias impressas"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "distinguir-acordo",
+      "type": "choice",
+      "prompt": "O que pode ser comunicado como confirmado?",
+      "options": [
+        "A oficina introdutória em 6 de setembro e a taxa de £300.",
+        "Duas oficinas de £300 cada.",
+        "A oficina de continuidade em 13 de setembro com sala reservada."
+      ],
+      "correctAnswer": "A oficina introdutória em 6 de setembro e a taxa de £300.",
+      "feedback": "O primeiro encontro e a taxa correspondente foram combinados. A data adicional depende da sala e ainda está sem taxa.",
+      "materialIds": [
+        "conversa-oficinas"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com a expressão de duas palavras que começa com subject.",
+      "sentence": "The follow-up is ___ room availability.",
+      "acceptedAnswers": [
+        "subject to"
+      ],
+      "feedback": "Subject to indica que o item depende de uma condição. Em geral vem antes de um substantivo ou grupo nominal.",
+      "skillId": "usar-subject-to"
+    },
+    {
+      "id": "enviar-confirmacao",
+      "type": "writing",
+      "prompt": "Escreva o e-mail de resumo. Separe a oficina já confirmada da data provisória. Registre valor, pendência e próximos passos das duas pessoas.",
+      "modelAnswer": "To recap, the introductory workshop is confirmed for 6 September at a fee of £300. I’ll send you the number of participants on Monday. We’re holding 13 September for a possible follow-up, subject to room availability, which you’ll check by Thursday. We still need to agree a fee for that session.",
+      "criteria": [
+        "Marquei claramente o que está confirmado.",
+        "Registrei sala e taxa pendentes para a continuidade.",
+        "Indiquei quem vai fazer o quê e em que dia."
+      ],
+      "materialIds": [
+        "conversa-oficinas"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "usar-subject-to",
+      "title": "Registrar uma condição com subject to",
+      "hint": "Use a expressão de duas palavras que começa com subject.",
+      "feedback": "Subject to indica que o item depende de uma condição. Em geral vem antes de um substantivo ou grupo nominal.",
+      "example": {
+        "en": "To recap, we’ve agreed to start in September.",
+        "pt": "Para recapitular, combinamos de começar em setembro."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete a condição, iniciada por subject.",
+          "sentence": "The revised schedule is ___ final approval.",
+          "acceptedAnswers": [
+            "subject to"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete com a locução de duas palavras equivalente a “condicionado a”. Use subject.",
+          "sentence": "The price is ___ written confirmation.",
+          "acceptedAnswers": [
+            "subject to"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Três estados de um acordo",
+    "description": "Dê um rótulo claro a cada item antes de confirmar por escrito.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Confirmado",
+        "rule": "Use is confirmed ou we agreed para registrar o que foi aceito.",
+        "examples": [
+          {
+            "en": "The first workshop is confirmed for 10 May.",
+            "pt": "A primeira oficina está confirmada para 10 de maio."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      },
+      {
+        "label": "Condicional",
+        "rule": "Use subject to seguido da condição.",
+        "examples": [
+          {
+            "en": "The second date is subject to venue availability.",
+            "pt": "A segunda data está condicionada à disponibilidade do local."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      },
+      {
+        "label": "Em aberto",
+        "rule": "Use still need to e explicite quem fará a verificação.",
+        "examples": [
+          {
+            "en": "We still need to agree the fee. I’ll send a proposal on Thursday.",
+            "pt": "Ainda precisamos combinar o valor. Vou enviar uma proposta na quinta-feira."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      }
+    ],
+    "recall": {
+      "question": "Que expressão pode marcar uma data dependente de confirmação do local?",
+      "answer": "Subject to venue availability."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "negotiating-in-english",
+      "title": "How to Negotiate in English",
+      "source": "Oxford Online English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=-3mFnAk9sbw",
+      "focus": "Na parte final, observe como as partes resumem o que ficou combinado e deixam explícito o que ainda vão discutir."
+    }
+  ]
+}

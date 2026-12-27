@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-relatar-imprevisto",
+  "title": "Explicar um imprevisto na viagem",
+  "level": "B1",
+  "objective": "Relatar em ordem o que aconteceu, o efeito no plano e a ação já tomada.",
+  "explanation": "Ao ouvir Dan, anote o último local em que ele estava, o momento em que percebeu o imprevisto e a ação que tomou. Ouça novamente para identificar o que já se resolveu e a previsão de chegada atual.\n\nPara recontar o caso, use o passado simples para os fatos. When introduz o momento em que algo aconteceu e so liga um acontecimento à sua consequência. Feche com uma frase sobre a situação atual ou o próximo passo.",
+  "vocabulary": [
+    {
+      "en": "get off",
+      "pt": "descer de um transporte",
+      "category": "verb"
+    },
+    {
+      "en": "leave something behind",
+      "pt": "esquecer algo para trás",
+      "category": "expression"
+    },
+    {
+      "en": "in the end",
+      "pt": "no fim",
+      "category": "expression"
+    },
+    {
+      "en": "lost property",
+      "pt": "achados e perdidos",
+      "category": "noun"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I got off at Central, but I left my bag on the bus.",
+      "pt": "Desci na Central, mas esqueci minha bolsa no ônibus."
+    },
+    {
+      "en": "I missed my connection, so I called the hotel.",
+      "pt": "Perdi a conexão, então liguei para o hotel."
+    }
+  ],
+  "materials": [
+    {
+      "id": "mensagem-dan",
+      "title": "A voice message from Dan",
+      "kind": "listening",
+      "transcript": [
+        "Hi, I got off at Central at about half past ten. When I reached the café, I realised I’d left my backpack on the number eight bus.",
+        "I called the bus company and they asked me to wait at the station. The driver found the bag, but I can’t collect it until eleven thirty. I’ll meet you at the museum after that."
+      ],
+      "glossary": [
+        {
+          "en": "realised",
+          "pt": "percebi"
+        },
+        {
+          "en": "collect it",
+          "pt": "buscá-la"
+        },
+        {
+          "en": "half past ten",
+          "pt": "dez e meia"
+        }
+      ],
+      "audio": "media/b1-relatar-imprevisto-mensagem-dan.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "entender-proximo-passo",
+      "type": "choice",
+      "prompt": "Por que Dan vai chegar mais tarde ao museu?",
+      "options": [
+        "O museu abre às 11h30.",
+        "Ele precisa buscar a mochila às 11h30.",
+        "Ele ainda está vindo no ônibus número oito."
+      ],
+      "correctAnswer": "Ele precisa buscar a mochila às 11h30.",
+      "feedback": "A mochila foi encontrada, mas Dan só consegue buscá-la às 11h30.",
+      "materialIds": [
+        "mensagem-dan"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com a conjunção que liga o problema à sua consequência.",
+      "sentence": "I missed the ferry, ___ I took the next one.",
+      "acceptedAnswers": [
+        "so"
+      ],
+      "feedback": "So liga o ocorrido à consequência ou à ação tomada. Apresente o problema antes de so.",
+      "skillId": "indicar-consequencia"
+    },
+    {
+      "id": "relatar-por-voz",
+      "type": "speaking",
+      "prompt": "Imagine que você é Dan e ligou para o museu. Explique em voz alta o que aconteceu, o que você já fez e quando espera chegar.",
+      "modelAnswer": "I left my backpack on the number eight bus this morning. I called the bus company and the driver found it. I can collect it at eleven thirty, so I expect to arrive at the museum around noon.",
+      "criteria": [
+        "Contei os fatos em ordem.",
+        "Liguei a ação tomada ao resultado.",
+        "Dei uma previsão de chegada."
+      ],
+      "materialIds": [
+        "mensagem-dan"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "indicar-consequencia",
+      "title": "Conectar um acontecimento à consequência",
+      "hint": "Use a conjunção curta correspondente a “então”.",
+      "feedback": "So liga o ocorrido à consequência ou à ação tomada. Apresente o problema antes de so.",
+      "example": {
+        "en": "I got off at Central, but I left my bag on the bus.",
+        "pt": "Desci na Central, mas esqueci minha bolsa no ônibus."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Conecte o problema à ação tomada com “então”.",
+          "sentence": "My phone died, ___ I asked a driver for help.",
+          "acceptedAnswers": [
+            "so"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Use a conjunção de consequência.",
+          "sentence": "They cancelled my flight, ___ I stayed an extra night.",
+          "acceptedAnswers": [
+            "so"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Imprevisto, reação e situação atual",
+    "description": "Organize o relato na ordem em que o ouvinte precisa entender os fatos.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Imprevisto",
+        "rule": "Diga o que aconteceu e onde, se isso ajudar.",
+        "examples": [
+          {
+            "en": "I left my wallet on the ferry.",
+            "pt": "Esqueci minha carteira na balsa."
+          }
+        ]
+      },
+      {
+        "label": "Reação",
+        "rule": "Use so para ligar o problema à ação que tomou.",
+        "examples": [
+          {
+            "en": "I left it on the ferry, so I called the ticket office.",
+            "pt": "Esqueci a carteira na balsa, então liguei para a bilheteria."
+          }
+        ]
+      },
+      {
+        "label": "Situação atual",
+        "rule": "Termine com o que falta fazer ou com uma previsão.",
+        "examples": [
+          {
+            "en": "They found it, and I can collect it at noon.",
+            "pt": "Encontraram a carteira, e posso buscá-la ao meio-dia."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como você ligaria esquecer a carteira à ação de ligar para a bilheteria?",
+      "answer": "I left my wallet on the ferry, so I called the ticket office."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "tell-a-story",
+      "title": "How to Tell a Story in English",
+      "source": "Oxford Online English",
+      "language": "Em inglês",
+      "url": "https://www.oxfordonlineenglish.com/tell-a-story",
+      "focus": "Veja como a narradora apresenta o acontecimento inesperado e leva o ouvinte até a resolução."
+    }
+  ]
+}

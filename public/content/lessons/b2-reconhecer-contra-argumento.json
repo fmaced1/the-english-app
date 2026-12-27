@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-reconhecer-contra-argumento",
+  "title": "Responder a um contra-argumento",
+  "level": "B2",
+  "objective": "Identificar uma objeção relevante e responder reconhecendo o que ela demonstra.",
+  "explanation": "Escute a proposta sobre a feira e anote o benefício que Amir espera. Na resposta de Ruth, identifique o grupo afetado e a condição que ela considera essencial. Reformule a objeção em suas palavras antes de responder.\n\nUse admittedly para reconhecer um ponto justificado. Em seguida, use still, however ou uma nova frase para propor o ajuste, explicar como ele trata a objeção e indicar o que observar durante o teste.",
+  "vocabulary": [
+    {
+      "en": "objection",
+      "pt": "objeção",
+      "category": "noun"
+    },
+    {
+      "en": "admittedly",
+      "pt": "reconhecidamente",
+      "category": "adverb"
+    },
+    {
+      "en": "affordable",
+      "pt": "acessível em termos de preço",
+      "category": "adjective"
+    },
+    {
+      "en": "regardless of",
+      "pt": "independentemente de",
+      "category": "expression"
+    }
+  ],
+  "examples": [
+    {
+      "en": "Admittedly, some people need to drive, but the proposal could make exceptions for them.",
+      "pt": "Reconheço que algumas pessoas precisam dirigir, mas a proposta poderia prever exceções para elas."
+    },
+    {
+      "en": "That concern is valid. We can still run a smaller trial.",
+      "pt": "Essa preocupação é válida. Ainda podemos fazer um teste menor."
+    }
+  ],
+  "materials": [
+    {
+      "id": "debate-feira",
+      "title": "A short debate about a car-free market",
+      "kind": "listening",
+      "transcript": [
+        "Amir: Closing Market Street to cars on Saturday mornings could give the stalls more room and make it safer for families to walk. We could test it for a month before deciding whether to continue.",
+        "Ruth: More space would be welcome, but the plan moves the nearest drop-off point two streets away. That may prevent some customers with limited mobility from coming at all. A trial only makes sense if the council deals with that first."
+      ],
+      "glossary": [
+        {
+          "en": "drop-off point",
+          "pt": "local de desembarque"
+        },
+        {
+          "en": "limited mobility",
+          "pt": "mobilidade reduzida"
+        },
+        {
+          "en": "stall",
+          "pt": "barraca"
+        }
+      ],
+      "audio": "media/b2-reconhecer-contra-argumento-debate-feira.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-objecao",
+      "type": "choice",
+      "prompt": "O que Ruth pede antes de realizar o teste?",
+      "options": [
+        "Uma solução para preservar o acesso de pessoas com mobilidade reduzida.",
+        "Trocar a feira de sábado por uma feira à noite.",
+        "Ampliar a duração do teste para dois meses."
+      ],
+      "correctAnswer": "Uma solução para preservar o acesso de pessoas com mobilidade reduzida.",
+      "feedback": "Ruth aceita o benefício de mais espaço e questiona o acesso se o desembarque ficar distante.",
+      "materialIds": [
+        "debate-feira"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com o advérbio derivado de admit.",
+      "sentence": "___, the route would be longer for some passengers.",
+      "acceptedAnswers": [
+        "admittedly"
+      ],
+      "feedback": "Admittedly introduz um ponto que você reconhece como válido. Uma vírgula separa a expressão quando ela abre a frase.",
+      "skillId": "reconhecer-com-admittedly"
+    },
+    {
+      "id": "responder-ruth",
+      "type": "speaking",
+      "prompt": "Responda em voz alta a Ruth. Reconheça a preocupação, proponha uma adaptação concreta e diga o que medir durante o teste.",
+      "modelAnswer": "Admittedly, moving the drop-off point could put the market out of reach for some customers. I’d keep an accessible drop-off area close to the stalls and only start the trial once it’s in place. We could ask visitors with limited mobility whether the new arrangement works for them.",
+      "criteria": [
+        "Reconheci a objeção específica.",
+        "Propus uma medida compatível com o problema.",
+        "Expliquei como verificar o resultado."
+      ],
+      "materialIds": [
+        "debate-feira"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "reconhecer-com-admittedly",
+      "title": "Reconhecer um ponto com admittedly",
+      "hint": "Use a forma adverbial de admit.",
+      "feedback": "Admittedly introduz um ponto que você reconhece como válido. Uma vírgula separa a expressão quando ela abre a frase.",
+      "example": {
+        "en": "Admittedly, some people need to drive, but the proposal could make exceptions for them.",
+        "pt": "Reconheço que algumas pessoas precisam dirigir, mas a proposta poderia prever exceções para elas."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Use o advérbio de admit para reconhecer o custo inicial.",
+          "sentence": "___, the initial investment is substantial.",
+          "acceptedAnswers": [
+            "admittedly"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete com o advérbio de admissão que termina em -ly.",
+          "sentence": "___, our current figures do not cover winter demand.",
+          "acceptedAnswers": [
+            "admittedly"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Ouvir a objeção e ajustar a proposta",
+    "description": "Use a preocupação apresentada para tornar o plano mais preciso.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Reconheça",
+        "rule": "Nomeie a dificuldade e quem será afetado.",
+        "examples": [
+          {
+            "en": "Admittedly, the new hours may make it harder for some families to visit.",
+            "pt": "Reconheço que o novo horário pode dificultar a visita de algumas famílias."
+          }
+        ]
+      },
+      {
+        "label": "Ajuste",
+        "rule": "Apresente uma medida que responda à preocupação específica.",
+        "examples": [
+          {
+            "en": "We could keep one afternoon session each week.",
+            "pt": "Poderíamos manter uma sessão à tarde por semana."
+          }
+        ]
+      },
+      {
+        "label": "Verifique",
+        "rule": "Diga como descobrirá se a medida funcionou.",
+        "examples": [
+          {
+            "en": "We can ask those families whether that makes the service easier to use.",
+            "pt": "Podemos perguntar a essas famílias se a medida facilita o uso do serviço."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "O que admittedly sinaliza ao abrir uma resposta?",
+      "answer": "Que você reconhece como válido um aspecto pontual da objeção."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "challenging-ideas",
+      "title": "Challenging someone’s ideas",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b2/challenging-someones-ideas",
+      "focus": "Ouça como os colegas reconhecem uma ideia antes de questionar como ela funcionaria na prática."
+    }
+  ]
+}

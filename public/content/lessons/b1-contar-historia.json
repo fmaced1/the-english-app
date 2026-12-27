@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-contar-historia",
+  "title": "Contar uma história breve",
+  "level": "B1",
+  "objective": "Organizar um relato curto, distinguindo o contexto, o imprevisto e o desfecho.",
+  "explanation": "No passeio à beira do rio, escute primeiro para separar cenário, mudança de planos e desfecho. Na segunda escuta, localize expressões que mostram a ordem ou o momento de cada ação.\n\nAo contar sua história, use o passado contínuo para a ação em andamento e o passado simples para o evento que a interrompe. Combine as duas ações com when e sinalize o desfecho com in the end quando isso facilitar o relato.",
+  "vocabulary": [
+    {
+      "en": "while",
+      "pt": "enquanto",
+      "category": "conjunction"
+    },
+    {
+      "en": "suddenly",
+      "pt": "de repente",
+      "category": "adverb"
+    },
+    {
+      "en": "turn back",
+      "pt": "voltar",
+      "category": "verb"
+    },
+    {
+      "en": "in the end",
+      "pt": "no fim",
+      "category": "expression"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I was making tea when the lights went out.",
+      "pt": "Eu estava fazendo chá quando as luzes se apagaram."
+    },
+    {
+      "en": "We turned back, and in the end we found a different path.",
+      "pt": "Voltamos e, no fim, encontramos outro caminho."
+    }
+  ],
+  "materials": [
+    {
+      "id": "relato-passeio",
+      "title": "An unexpected end to the walk",
+      "kind": "listening",
+      "transcript": [
+        "We were walking along the river when it started to rain. At first we carried on, but then the path disappeared under the water.",
+        "We turned back and stopped at a small café. The owner showed us a drier route to the village on her map. In the end we got there before dark, and the new route was quieter than the old one."
+      ],
+      "glossary": [
+        {
+          "en": "carried on",
+          "pt": "continuamos"
+        },
+        {
+          "en": "drier",
+          "pt": "mais seco"
+        },
+        {
+          "en": "before dark",
+          "pt": "antes de escurecer"
+        }
+      ],
+      "audio": "media/b1-contar-historia-relato-passeio.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-ajuda",
+      "type": "choice",
+      "prompt": "O que ajudou o grupo a chegar ao vilarejo?",
+      "options": [
+        "A chuva parou no caminho original.",
+        "A dona do café mostrou um caminho mais seco.",
+        "Um vizinho ofereceu carona."
+      ],
+      "correctAnswer": "A dona do café mostrou um caminho mais seco.",
+      "feedback": "O grupo volta quando a trilha alaga. No café, a dona mostra um caminho mais seco no mapa.",
+      "materialIds": [
+        "relato-passeio"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com “quando”.",
+      "sentence": "We were walking home ___ the rain started.",
+      "acceptedAnswers": [
+        "when"
+      ],
+      "feedback": "Use when para introduzir o evento que ocorre durante a ação em andamento.",
+      "skillId": "interromper-acao"
+    },
+    {
+      "id": "contar-um-imprevisto",
+      "type": "speaking",
+      "prompt": "Em voz alta, conte uma história parecida a um amigo. Inclua o que estava fazendo, o que aconteceu de repente e como terminou.",
+      "modelAnswer": "I was cycling home when one of my tyres went flat. I stopped outside a shop, and the owner lent me a pump. In the end, I could cycle the rest of the way.",
+      "criteria": [
+        "Dei contexto antes do imprevisto.",
+        "Usei conectores para ordenar os fatos.",
+        "Expliquei o desfecho."
+      ],
+      "materialIds": [
+        "relato-passeio"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "interromper-acao",
+      "title": "Introduzir um evento com when",
+      "hint": "Use a palavra equivalente a “quando”.",
+      "feedback": "Use when para introduzir o evento que ocorre durante a ação em andamento.",
+      "example": {
+        "en": "I was making tea when the lights went out.",
+        "pt": "Eu estava fazendo chá quando as luzes se apagaram."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Ligue a ação em andamento ao momento em que o telefone tocou.",
+          "sentence": "I was having dinner ___ the phone rang.",
+          "acceptedAnswers": [
+            "when"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete com a palavra “quando”.",
+          "sentence": "We were looking at the map ___ a neighbour stopped to help us.",
+          "acceptedAnswers": [
+            "when"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Cenário, interrupção e desfecho",
+    "description": "Monte uma história curta alternando o que estava acontecendo e o que aconteceu em seguida.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Cenário",
+        "rule": "Use was ou were seguido de verbo com -ing.",
+        "examples": [
+          {
+            "en": "I was walking to the station.",
+            "pt": "Eu estava andando até a estação."
+          }
+        ]
+      },
+      {
+        "label": "Interrupção",
+        "rule": "Use when e o passado simples para o evento pontual.",
+        "examples": [
+          {
+            "en": "I was walking to the station when it started to snow.",
+            "pt": "Eu estava andando até a estação quando começou a nevar."
+          }
+        ]
+      },
+      {
+        "label": "Desfecho",
+        "rule": "Indique a ação final e seu resultado.",
+        "examples": [
+          {
+            "en": "In the end, I shared a taxi with a neighbour.",
+            "pt": "No fim, dividi um táxi com um vizinho."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Em I was walking home when it started to snow, qual parte descreve o cenário?",
+      "answer": "I was walking home. It started to snow é o evento que interrompe a ação."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "tell-a-story",
+      "title": "How to Tell a Story in English",
+      "source": "Oxford Online English",
+      "language": "Em inglês",
+      "url": "https://www.oxfordonlineenglish.com/tell-a-story",
+      "focus": "Compare o começo e o fim de um dos relatos. Anote a frase que estabelece o cenário e a que fecha a história."
+    },
+    {
+      "id": "talk-about-the-past",
+      "title": "How to Talk About the Past in English",
+      "source": "Oxford Online English",
+      "language": "Em inglês",
+      "url": "https://www.oxfordonlineenglish.com/talk-about-the-past-in-english",
+      "focus": "Na parte sobre contar histórias, observe a troca do passado contínuo para o passado simples."
+    }
+  ]
+}

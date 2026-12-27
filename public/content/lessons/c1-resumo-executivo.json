@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "c1-resumo-executivo",
+  "title": "Escrever um resumo para decisão",
+  "level": "C1",
+  "objective": "Selecionar dados de um relatório e de um áudio para recomendar uma decisão.",
+  "explanation": "Leia o relatório de agendamento e escute a equipe de recepção. Em uma nota, escreva a decisão pendente. Em outra, copie a medida completa, incluindo o grupo, o prazo e o período. Preserve a unidade ao comparar duas proporções. A diferença de uma taxa de 40% para 55%, por exemplo, é de 15 pontos percentuais.\n\nProcure no briefing uma situação que pode ficar fora da contagem. Use reports ou observed para atribuir essa informação e limite a conclusão ao que foi medido. Compare a carga registrada com o trabalho que a recepção relata.\n\nEscreva primeiro a recomendação. Sustente-a com o dado principal e inclua a condição que deve ser atendida antes da decisão seguinte. Diga o que deve ser medido e quando os resultados devem ser comparados.",
+  "infographic": {
+    "title": "Decisão, evidência e próximo passo",
+    "description": "Organize um resumo para uma pessoa que precisa decidir rapidamente.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Recomendação",
+        "labelLanguage": "pt-BR",
+        "rule": "Abra dizendo o que a direção deve decidir.",
+        "examples": [
+          {
+            "en": "Keep the pilot at one site for another month.",
+            "pt": "Mantenha o piloto em um local por mais um mês."
+          }
+        ]
+      },
+      {
+        "label": "Resultado e alcance",
+        "labelLanguage": "pt-BR",
+        "rule": "Informe a unidade e uma condição que afeta a leitura.",
+        "examples": [
+          {
+            "en": "The share booked promptly rose by 15 percentage points outside peak weeks.",
+            "pt": "A proporção agendada prontamente subiu 15 pontos percentuais fora das semanas de pico."
+          }
+        ]
+      },
+      {
+        "label": "Próxima verificação",
+        "labelLanguage": "pt-BR",
+        "rule": "Relacione o próximo passo ao que falta medir.",
+        "examples": [
+          {
+            "en": "Record assisted requests before reviewing the rollout.",
+            "pt": "Registre as solicitações com assistência antes de revisar a expansão."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que unidade descreve a variação de 40% para 55%?",
+      "answer": "15 percentage points, ou 15 pontos percentuais."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "cmu-executive-summary",
+      "title": "Writing Your Engineering Executive Summary",
+      "source": "Carnegie Mellon University",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=mt27cULsRoA",
+      "focus": "Observe como o resumo responde à necessidade de um leitor ocupado. Compare o nível de detalhe com o seu resumo sobre agendamentos."
+    },
+    {
+      "id": "griffith-hedging",
+      "title": "Hedging and boosting",
+      "source": "Griffith University",
+      "language": "Em inglês",
+      "url": "https://www.griffith.edu.au/international/academic-language/hedging-and-boosting",
+      "focus": "Observe como a escolha de um verbo pode limitar o que os dados sustentam. Experimente suggests quando o piloto aponta uma tendência e establishes quando há base para uma afirmação conclusiva."
+    }
+  ],
+  "materials": [
+    {
+      "id": "relatorio-servico",
+      "title": "Relatório de um serviço de agendamento",
+      "kind": "reading",
+      "paragraphs": [
+        "The advice centre moved its new bookings to an online form for a six-week trial. The share of requests booked within two working days rose from 52 to 71 percent. Requests submitted on paper continued to be accepted at reception and were entered into the same system by staff.",
+        "The trial excluded the first week of each month, when demand is highest. The report recommends expanding the form to all sites immediately, on the grounds that a single system would simplify staff training. It does not include figures for callers who were advised to use the online form but did not submit it."
+      ],
+      "glossary": [
+        {
+          "en": "share",
+          "pt": "proporção"
+        },
+        {
+          "en": "on the grounds that",
+          "pt": "com base na justificativa de que"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "equipe-recepcao",
+      "title": "Áudio com observações da recepção",
+      "kind": "listening",
+      "transcript": [
+        "The queue at the desk did get shorter. We also saw people return a second time after giving up on the form at home. Some had tried on a phone and missed the field asking them to upload a document. We can walk them through it, but that shifts work from one part of the process to another.",
+        "I'd keep the form at the trial site and fix the upload step before adding other sites. For one full month, I'd count incomplete online requests and ask reception staff to record assisted bookings. Then we would have a better account of the total workload, including what never becomes a booking."
+      ],
+      "audio": "media/c1-resumo-executivo-equipe-recepcao.wav",
+      "glossary": [
+        {
+          "en": "give up on",
+          "pt": "desistir de"
+        },
+        {
+          "en": "walk someone through",
+          "pt": "orientar alguém passo a passo"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The share booked within two working days rose by nineteen percentage points.",
+      "pt": "A proporção de agendamentos em até dois dias úteis subiu dezenove pontos percentuais.",
+      "context": "A diferença entre 52% e 71% é descrita em pontos percentuais."
+    },
+    {
+      "en": "We recommend extending measurement before expanding the service.",
+      "pt": "Recomendamos estender a medição antes de expandir o serviço.",
+      "context": "O resumo informa a decisão pedida logo no começo."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "percentage point",
+      "pt": "ponto percentual",
+      "category": "noun"
+    },
+    {
+      "en": "assisted booking",
+      "pt": "agendamento com ajuda",
+      "category": "noun"
+    },
+    {
+      "en": "workload",
+      "pt": "carga de trabalho",
+      "category": "noun"
+    }
+  ],
+  "activities": [
+    {
+      "id": "comparar-unidade",
+      "type": "choice",
+      "prompt": "Como relatar com precisão a passagem de 52% para 71%?",
+      "options": [
+        "Bookings increased by 19 percent in every week of the trial.",
+        "The share booked within two working days rose by 19 percentage points during the trial.",
+        "The site handled nineteen extra requests each day."
+      ],
+      "correctAnswer": "The share booked within two working days rose by 19 percentage points during the trial.",
+      "feedback": "A afirmação descreve uma proporção de solicitações dentro de um prazo. Subtrair 52% de 71% dá 19 pontos percentuais.",
+      "materialIds": [
+        "relatorio-servico"
+      ],
+      "skillId": "comparar-proporcoes"
+    },
+    {
+      "id": "priorizar-risco",
+      "type": "choice",
+      "prompt": "O que o áudio acrescenta de mais relevante à decisão de expandir?",
+      "options": [
+        "O sistema passou a recusar todos os pedidos em papel.",
+        "A recepção confirmou que a carga total caiu em todos os horários.",
+        "Tentativas incompletas e atendimento de apoio podem escapar à métrica do relatório."
+      ],
+      "correctAnswer": "Tentativas incompletas e atendimento de apoio podem escapar à métrica do relatório.",
+      "feedback": "O relatório considera os agendamentos registrados. A recepção observa trabalho e desistências que podem ficar de fora.",
+      "materialIds": [
+        "relatorio-servico",
+        "equipe-recepcao"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Redija um resumo de 110 a 150 palavras para a diretoria. Abra com sua recomendação, apresente o principal resultado e defina a condição para expandir.",
+      "modelAnswer": "Keep the online form at the pilot site and defer a wider rollout until the centre has measured a full month of demand. The share of requests booked within two working days rose from 52 to 71 percent during the trial, but the busiest week was excluded. Reception also reports that some users returned for help after an unsuccessful attempt on their phones. Fix the upload step and track incomplete requests and assisted bookings so the next review captures the workload currently missed. Compare these figures with existing booking times before deciding whether to add another site. The board can then judge whether faster recorded bookings represent a genuine improvement across the full service.",
+      "criteria": [
+        "Abre com uma decisão acionável.",
+        "Apresenta a métrica com o grupo e o prazo corretos.",
+        "Leva em conta tanto o relatório quanto o relato da recepção."
+      ],
+      "materialIds": [
+        "relatorio-servico",
+        "equipe-recepcao"
+      ]
+    },
+    {
+      "id": "falar",
+      "type": "speaking",
+      "prompt": "Em até um minuto, apresente à recepção o que será medido no mês seguinte e explique por que a participação dela é importante.",
+      "modelAnswer": "We'll keep the booking form and make the upload step easier. For a month, including our busiest week, we'll record two things we haven't been measuring: people who stop before sending the form, and bookings you complete with someone at the desk. Your notes will help us see where the work is going and whether people are getting advice sooner. Please log assisted bookings as they happen so we can review the pattern together.",
+      "criteria": [
+        "Menciona os dois registros que faltam.",
+        "Explica como a equipe pode ajudar.",
+        "Evita atribuir culpa a quem desistiu do formulário."
+      ],
+      "materialIds": [
+        "relatorio-servico",
+        "equipe-recepcao"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "comparar-proporcoes",
+      "title": "Comparar proporções em pontos percentuais",
+      "hint": "Subtraia os percentuais e use um termo que preserve a unidade da comparação.",
+      "feedback": "Use percentage points para a diferença aritmética entre duas proporções expressas em porcentagem.",
+      "example": {
+        "en": "The rate rose from 30 to 40 percent, an increase of ten percentage points.",
+        "pt": "A taxa subiu de 30% para 40%, um aumento de dez pontos percentuais."
+      },
+      "variants": [
+        {
+          "id": "subida-dez",
+          "sentence": "It went from 44 to 54 percent, a rise of ten ___.",
+          "prompt": "Complete com a expressão em inglês para «pontos percentuais».",
+          "acceptedAnswers": [
+            "percentage points",
+            "percentage points."
+          ]
+        },
+        {
+          "id": "queda-cinco",
+          "sentence": "It fell from 80 to 75 percent, a drop of five ___.",
+          "prompt": "Complete com a expressão em inglês para «pontos percentuais».",
+          "acceptedAnswers": [
+            "percentage points",
+            "percentage points."
+          ]
+        }
+      ]
+    }
+  ]
+}

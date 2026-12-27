@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "desafio-a1",
+  "title": "Desafio A1 · Inscrição na aula de arte",
+  "level": "A1",
+  "objective": "Identifique as informações pedidas na recepção e preencha um perfil curto em inglês.",
+  "explanation": "1. Ouça a recepção da aula de arte e reconheça três sinais. First name pede o primeiro nome. Spell pede as letras. Where do you live? pergunta onde você mora hoje.\n\n2. Passe as informações para a ficha. Escreva um nome em First name, uma cidade em City e o horário que ouvir em Class start time. Na ficha, você pode registrar a hora com algarismos, como 9:30.\n\n3. Quando for responder em voz alta, use My first name is para dar o nome e I live in para dar a cidade. Faça uma pequena pausa entre as letras ao soletrar. Você pode usar dados fictícios.",
+  "infographic": {
+    "title": "Da pergunta ao campo da ficha",
+    "description": "Pratique com um cadastro diferente antes de responder ao desafio.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Primeiro nome",
+        "rule": "Associe first name ao primeiro nome da pessoa.",
+        "examples": [
+          {
+            "en": "What's your first name? My first name is Eva.",
+            "pt": "Qual é o seu primeiro nome? Meu primeiro nome é Eva."
+          }
+        ]
+      },
+      {
+        "label": "Cidade",
+        "rule": "Associe where do you live à cidade onde a pessoa mora.",
+        "examples": [
+          {
+            "en": "I live in Campinas.",
+            "pt": "Eu moro em Campinas."
+          }
+        ]
+      },
+      {
+        "label": "Hora de início",
+        "rule": "Associe starts at à hora que entra na ficha.",
+        "examples": [
+          {
+            "en": "The class starts at eight thirty.",
+            "pt": "A aula começa às oito e meia."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que informação entra em City para a frase I live in Campinas?",
+      "answer": "City: Campinas."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "personal-details-where-you-live-british-council",
+      "title": "Dizer onde você mora",
+      "source": "British Council LearnEnglish",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/talking-about-where-youre",
+      "focus": "Identifique o uso de I live in para responder com a cidade onde a pessoa mora hoje."
+    },
+    {
+      "id": "personal-details-introduction-british-council",
+      "title": "Dizer seu primeiro nome",
+      "source": "British Council LearnEnglish",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/meeting-new-people?page=1",
+      "focus": "Escute as apresentações e pratique dar seu nome em uma frase curta."
+    }
+  ],
+  "vocabulary": [
+    { "en": "first name", "pt": "primeiro nome", "category": "noun" },
+    { "en": "city", "pt": "cidade", "category": "noun" },
+    { "en": "spell", "pt": "soletrar", "category": "verb" }
+  ],
+  "examples": [
+    { "en": "My first name is Mila.", "pt": "Meu primeiro nome é Mila.", "context": "Você se apresenta." },
+    { "en": "I live in Natal.", "pt": "Moro em Natal.", "context": "Você informa onde mora atualmente." },
+    { "en": "The class starts at nine.", "pt": "A aula começa às nove.", "context": "Você confirma o horário de início." }
+  ],
+  "materials": [
+    {
+      "id": "recepcao-da-aula",
+      "title": "Questions at the front desk",
+      "kind": "listening",
+      "transcript": ["Hi! Welcome to the art class. What's your first name?", "Can you spell it, please? Where do you live?", "Thanks! The class starts at ten."],
+      "translation": ["Oi! Boas-vindas à aula de arte. Qual é o seu primeiro nome?", "Pode soletrar, por favor? Onde você mora?", "Valeu! A aula começa às dez."],
+      "audio": "media/desafio-a1-recepcao-da-aula.wav"
+    },
+    {
+      "id": "formulario-da-aula",
+      "title": "Art class form",
+      "kind": "reading",
+      "paragraphs": ["Art class sign-up", "First name: ___\nCity: ___\nClass start time: ___"],
+      "translation": ["Inscrição na aula de arte", "Primeiro nome: ___\nCidade: ___\nHorário de início da aula: ___"]
+    }
+  ],
+  "activities": [
+    {
+      "id": "entender-dados-pedidos",
+      "type": "choice",
+      "prompt": "Ouça a recepção. Quais duas informações sobre você a pessoa pede?",
+      "materialIds": ["recepcao-da-aula"],
+      "options": ["First name and city", "Last name and age", "First name and phone number"],
+      "correctAnswer": "First name and city",
+      "feedback": "What's your first name? pede seu primeiro nome. Where do you live? pede onde você mora."
+    },
+    {
+      "id": "ouvir-hora-da-aula",
+      "type": "choice",
+      "prompt": "Ouça novamente. Que horário a pessoa informa para o início da aula?",
+      "materialIds": ["recepcao-da-aula"],
+      "options": ["9:00", "10:00", "11:00"],
+      "correctAnswer": "10:00",
+      "feedback": "A última frase diz The class starts at ten."
+    },
+    {
+      "id": "preencher-ficha-da-aula",
+      "type": "writing",
+      "prompt": "Preencha a ficha com três linhas em inglês. Use seu primeiro nome, a cidade onde mora e a hora em que a aula começa. Você pode usar dados fictícios.",
+      "materialIds": ["formulario-da-aula", "recepcao-da-aula"],
+      "modelAnswer": "First name: Kai\nCity: Recife\nClass start time: 10:00",
+      "criteria": ["Escrevi um primeiro nome e uma cidade nos campos correspondentes.", "Registrei o início às dez.", "Escrevi uma informação por linha."]
+    },
+    {
+      "id": "responder-na-recepcao",
+      "type": "speaking",
+      "prompt": "Responda em voz alta às perguntas da recepção. Diga seu primeiro nome, soletre-o e indique onde mora.",
+      "materialIds": ["recepcao-da-aula"],
+      "modelAnswer": "My first name is Kai. K, A, I. I live in Recife.",
+      "criteria": ["Disse meu primeiro nome.", "Falei as letras do nome na ordem certa.", "Respondi onde moro usando I live in."]
+    }
+  ]
+}

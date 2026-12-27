@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "c1-discordar-com-tato",
+  "title": "Discordar com tato",
+  "level": "C1",
+  "objective": "Responder a uma proposta contestando a conclusão e reconhecendo a preocupação de quem a fez.",
+  "explanation": "Antes de responder à proposta editorial, escreva em uma frase a preocupação que as duas pessoas compartilham. Em seguida, compare o número de comentários sinalizados com a proporção de comentários sinalizados. O efeito de uma mudança no volume total depende de qual dessas medidas está em discussão.\n\nEm voz alta, reconheça a dificuldade do turno antes de questionar a interpretação. Você pode usar I share your concern about para marcar o ponto comum e I read the figures differently para introduzir a divergência com clareza.\n\nFormule uma alternativa com duração e forma de avaliação. Could we trial abre a proposta para discussão. Diga quando a equipe deve revisar o resultado e qual medida ajudará a decidir se o esforço diminuiu.",
+  "infographic": {
+    "title": "Discorde sobre a decisão",
+    "description": "Conecte a preocupação comum, os dados e uma alternativa verificável.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Reconheça",
+        "labelLanguage": "pt-BR",
+        "rule": "Nomeie o problema que ambos querem resolver.",
+        "examples": [
+          {
+            "en": "I share your concern about the late team’s workload.",
+            "pt": "Compartilho sua preocupação com a carga da equipe da noite."
+          }
+        ]
+      },
+      {
+        "label": "Delimite",
+        "labelLanguage": "pt-BR",
+        "rule": "Diga qual interpretação sua leitura questiona.",
+        "examples": [
+          {
+            "en": "The count rose, while the proportion stayed roughly the same.",
+            "pt": "O número subiu, enquanto a proporção ficou praticamente igual."
+          }
+        ]
+      },
+      {
+        "label": "Proponha",
+        "labelLanguage": "pt-BR",
+        "rule": "Faça um pedido que possa ser testado e revisto.",
+        "examples": [
+          {
+            "en": "Could we measure handling time for a fortnight before changing the policy?",
+            "pt": "Podemos medir o tempo de atendimento por duas semanas antes de mudar a política?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Qual expressão ajuda a reconhecer a preocupação antes de apresentar outra leitura?",
+      "answer": "I share your concern about…, seguida do problema concreto que vocês têm em comum."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "ted-julia-dhar",
+      "title": "How to disagree productively and find common ground",
+      "source": "TED · Julia Dhar",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=phgjouv0BUA",
+      "focus": "Identifique onde Julia Dhar separa as ideias das pessoas que as defendem. Faça o mesmo ao contestar a interpretação dos dados na reunião editorial."
+    }
+  ],
+  "materials": [
+    {
+      "id": "proposta-editorial",
+      "title": "Nota sobre o fechamento dos comentários",
+      "kind": "reading",
+      "paragraphs": [
+        "We should close comments on the publication for the next quarter. Since we switched to evening releases, the number of comments flagged for review has doubled. The two editors on late duty now spend the first hour after publication moderating threads instead of checking the next day's copy.",
+        "Readers still have our contact form, so closing public comments would not remove the ability to respond. It would give the editorial team time to complete work that is currently being squeezed into the last part of the shift."
+      ],
+      "glossary": [
+        {
+          "en": "flag for review",
+          "pt": "sinalizar para análise"
+        },
+        {
+          "en": "on late duty",
+          "pt": "no turno da noite"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "retorno-editora",
+      "title": "Áudio de uma conversa da equipe editorial",
+      "kind": "listening",
+      "transcript": [
+        "I don't want the late editors to keep absorbing the extra work. I'd check one point before we close the threads, though. The volume of comments also doubled after the time change. The proportion flagged stayed roughly the same, and most of the difficult cases arrived in the first twenty minutes.",
+        "Could we try holding comments for approval during that window? We could move one task to the afternoon shift and review the moderation time after two weeks. The contact form is useful, but it doesn't let readers answer one another, which is how some corrections reach us."
+      ],
+      "audio": "media/c1-discordar-com-tato-retorno-editora.wav",
+      "glossary": [
+        {
+          "en": "absorb extra work",
+          "pt": "assumir trabalho extra"
+        },
+        {
+          "en": "hold for approval",
+          "pt": "reter para aprovação"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I share your concern about the late shift. I read the figures somewhat differently.",
+      "pt": "Compartilho sua preocupação com o turno da noite, mas interpreto os números de outra forma.",
+      "context": "A frase reconhece o problema e delimita a divergência."
+    },
+    {
+      "en": "Could we trial a shorter moderation window before taking comments down altogether?",
+      "pt": "Podemos testar uma janela menor de moderação antes de tirar os comentários do ar de vez?",
+      "context": "Uma alternativa concreta abre espaço para negociação."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "share a concern",
+      "pt": "compartilhar uma preocupação",
+      "category": "expression"
+    },
+    {
+      "en": "window",
+      "pt": "intervalo de tempo",
+      "category": "noun"
+    },
+    {
+      "en": "on balance",
+      "pt": "considerando os dois lados",
+      "category": "expression"
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-acordo",
+      "type": "choice",
+      "prompt": "Em que ponto as duas pessoas concordam?",
+      "options": [
+        "O turno da noite precisa de alívio na carga de trabalho.",
+        "A proporção de comentários problemáticos dobrou.",
+        "O formulário de contato tem as mesmas funções de um tópico público."
+      ],
+      "correctAnswer": "O turno da noite precisa de alívio na carga de trabalho.",
+      "feedback": "As duas pessoas reconhecem a sobrecarga. Elas divergem sobre a evidência e sobre fechar os comentários.",
+      "materialIds": [
+        "proposta-editorial",
+        "retorno-editora"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "discordar-em-reuniao",
+      "type": "choice",
+      "prompt": "Qual resposta mostra discordância clara e mantém a colaboração?",
+      "options": [
+        "I doubt anyone would miss the comments, but you can decide.",
+        "If you looked at the data properly, you would reach my conclusion.",
+        "I share the concern about workload. Since the flagged share held steady, I would try a shorter approval window first."
+      ],
+      "correctAnswer": "I share the concern about workload. Since the flagged share held steady, I would try a shorter approval window first.",
+      "feedback": "A resposta apresenta a preocupação em comum, distingue volume de proporção e propõe um teste com limite.",
+      "materialIds": [
+        "proposta-editorial",
+        "retorno-editora"
+      ],
+      "skillId": "reconhecer-preocupacao"
+    },
+    {
+      "id": "falar",
+      "type": "speaking",
+      "prompt": "Responda à primeira proposta em uma reunião. Em até um minuto, reconheça a sobrecarga, conteste a interpretação dos dados e proponha um teste com prazo.",
+      "modelAnswer": "I agree that the late editors need some relief. The figures do give me pause, though: flagged comments doubled, but so did comments overall. Most of the extra work seems to come at the start of the thread. Could we hold comments for approval for the first twenty minutes and move one of the editors' other tasks to the afternoon shift? Let's measure moderation time for two weeks before deciding whether to close the threads.",
+      "criteria": [
+        "Nomeia a preocupação compartilhada.",
+        "Explica a diferença entre quantidade e proporção.",
+        "Apresenta um teste viável e um prazo."
+      ],
+      "materialIds": [
+        "proposta-editorial",
+        "retorno-editora"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "reconhecer-preocupacao",
+      "title": "Reconhecer a preocupação do interlocutor",
+      "hint": "Complete a expressão share a concern about.",
+      "feedback": "I share your concern about nomeia um interesse comum e deixa espaço para discordar sobre a decisão.",
+      "example": {
+        "en": "I share your concern about the delay.",
+        "pt": "Compartilho sua preocupação com o atraso."
+      },
+      "variants": [
+        {
+          "id": "preocupacao-prazos",
+          "sentence": "I share your concern ___ the new deadlines.",
+          "prompt": "Complete com a preposição da expressão share a concern.",
+          "acceptedAnswers": [
+            "about",
+            "over",
+            "regarding"
+          ]
+        },
+        {
+          "id": "preocupacao-equipe",
+          "sentence": "We share your concern ___ the staffing gap.",
+          "prompt": "Complete com uma preposição que significa «em relação a».",
+          "acceptedAnswers": [
+            "about",
+            "over",
+            "regarding"
+          ]
+        }
+      ]
+    }
+  ]
+}

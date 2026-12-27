@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "c1-ajustar-registro",
+  "title": "Ajustar o registro ao público",
+  "level": "C1",
+  "objective": "Apresentar a mesma atualização a públicos diferentes com foco e tom adequados.",
+  "explanation": "Ouça o briefing e anote três coisas em colunas separadas. Registre o que está confirmado, o que depende da inspeção e quem age se a rota mudar. Reouça para conferir em quais trechos se fala da prévia e em quais se fala da abertura pública.\n\nUse as orientações de comunicação para decidir qual informação vem primeiro. Para operações, associe a condição à providência e ao responsável. Para os convidados, informe chegada e orientação no local com um verbo direto, como follow ou ask.\n\nCompare as versões antes de enviar. As duas devem preservar datas, possibilidades e ações decididas. A diferença está na ordem das informações e na linguagem que cada público consegue usar.",
+  "infographic": {
+    "title": "Um fato, dois registros",
+    "description": "Mude a abertura e o vocabulário de acordo com a tarefa do público.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Equipe interna",
+        "labelLanguage": "pt-BR",
+        "rule": "Destaque o evento que exige decisão e quem vai executá-la.",
+        "examples": [
+          {
+            "en": "If the hall is unavailable, reception will guide visitors to the annex.",
+            "pt": "Se o salão estiver indisponível, a recepção guiará os visitantes até o anexo."
+          }
+        ]
+      },
+      {
+        "label": "Público",
+        "labelLanguage": "pt-BR",
+        "rule": "Comece pela ação de quem chega e indique como receber ajuda.",
+        "examples": [
+          {
+            "en": "Come to the main doors. Our team will show you where to go.",
+            "pt": "Vá até a entrada principal. Nossa equipe vai indicar o caminho."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "O que deve continuar idêntico nas duas versões?",
+      "answer": "As datas, o que já foi confirmado e a definição do que ainda depende de uma condição."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "bbc-context-register",
+      "title": "Four tips about using context and register",
+      "source": "BBC Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=1mKkHCgh4QY",
+      "focus": "Na situação do café, observe por que as mesmas boas maneiras podem soar diferentes conforme o público. Aplique o princípio ao aviso da exposição."
+    },
+    {
+      "id": "ted-melissa-marshall",
+      "title": "Talk nerdy to me",
+      "source": "TED · Melissa Marshall",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=y66YKWz_sf0",
+      "focus": "Ouça como a palestrante substitui linguagem técnica por imagens concretas. Identifique uma expressão interna do briefing que você poderia substituir para os convidados."
+    }
+  ],
+  "materials": [
+    {
+      "id": "briefing",
+      "title": "Áudio de planejamento de uma exposição",
+      "kind": "listening",
+      "transcript": [
+        "A quick update on the exhibition. The prints are in place, but the lighting contractor hasn't signed off the east gallery yet. The inspection is now booked for Thursday morning. We've kept the members' preview on Friday evening, though it's possible we'll need to route the first group through the west wing.",
+        "If anyone asks whether the exhibition is delayed, please distinguish the public opening from the preview. We're still on course to open to the public on Saturday at ten. The only unresolved point is which entrance members will use on Friday. If the east gallery is unavailable, front-of-house staff will put signs by the main doors and direct guests around the courtyard."
+      ],
+      "audio": "media/c1-ajustar-registro-briefing.wav",
+      "glossary": [
+        {
+          "en": "sign off",
+          "pt": "aprovar formalmente"
+        },
+        {
+          "en": "on course",
+          "pt": "dentro do previsto"
+        },
+        {
+          "en": "front-of-house staff",
+          "pt": "equipe de atendimento ao público"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "destinatarios",
+      "title": "Orientações de comunicação",
+      "kind": "reading",
+      "paragraphs": [
+        "Operations manager: Please flag anything that requires a decision by Thursday afternoon. Include confirmed dates and specify who will handle on-site changes.",
+        "Member services: Our guests need to know when to arrive and how to find the entrance. If a change is still possible, explain where they will get reliable information on the day."
+      ],
+      "glossary": [
+        {
+          "en": "flag",
+          "pt": "sinalizar"
+        },
+        {
+          "en": "on-site",
+          "pt": "no local"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The public opening remains scheduled for Saturday at ten.",
+      "pt": "A abertura ao público permanece marcada para sábado às dez.",
+      "context": "Atualização operacional centrada no cronograma."
+    },
+    {
+      "en": "Come to the main doors and our team will point you in the right direction.",
+      "pt": "Venha até a entrada principal, e nossa equipe indicará o caminho.",
+      "context": "Orientação direta a quem vai chegar ao local."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "remain scheduled",
+      "pt": "continuar marcado",
+      "category": "expression"
+    },
+    {
+      "en": "subject to",
+      "pt": "sujeito a",
+      "category": "expression"
+    },
+    {
+      "en": "on the day",
+      "pt": "no dia do evento",
+      "category": "expression"
+    }
+  ],
+  "activities": [
+    {
+      "id": "ouvir-mudanca",
+      "type": "choice",
+      "prompt": "Qual fato deve permanecer nas duas versões da atualização?",
+      "options": [
+        "O acesso pela galeria leste já foi aprovado.",
+        "A abertura pública permanece no sábado às dez.",
+        "A prévia de sexta-feira receberá o público geral."
+      ],
+      "correctAnswer": "A abertura pública permanece no sábado às dez.",
+      "feedback": "A inspeção afeta o percurso da prévia de sexta. O áudio mantém a abertura pública de sábado às dez.",
+      "materialIds": [
+        "briefing"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "registro-visitante",
+      "type": "choice",
+      "prompt": "Qual formulação atende ao público da prévia?",
+      "options": [
+        "Access will be contingent on contractor sign-off. See the inspection log.",
+        "All entry arrangements have now been confirmed.",
+        "The preview is still on Friday evening. Follow the signs by the main doors when you arrive."
+      ],
+      "correctAnswer": "The preview is still on Friday evening. Follow the signs by the main doors when you arrive.",
+      "feedback": "Quem visita precisa de horário e instruções de chegada. O texto conserva a possibilidade de ajuste sem exigir conhecimento do procedimento interno.",
+      "materialIds": [
+        "briefing",
+        "destinatarios"
+      ],
+      "skillId": "manter-incerteza"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Escreva dois avisos em inglês, com 45 a 70 palavras cada. Dirija o primeiro à gerência de operações e o segundo aos membros convidados para a prévia.",
+      "modelAnswer": "Operations update: Thursday morning's lighting inspection will determine Friday's route. If the east gallery is still unavailable on Thursday afternoon, front-of-house staff will put up signs at the main entrance and direct groups through the west wing. We will confirm the route with member services. Saturday's public opening remains scheduled for ten.\n\nMembers' preview: We look forward to welcoming you on Friday evening. Please come to the main doors and follow any signs put up for the preview. Our team will be there to help if we need to use a different route. The entrance signs will show you where to go.",
+      "criteria": [
+        "Conserva a distinção entre a prévia e a abertura pública.",
+        "Indica a inspeção e a providência da equipe na versão interna.",
+        "Dá aos convidados uma orientação clara de chegada."
+      ],
+      "materialIds": [
+        "briefing",
+        "destinatarios"
+      ]
+    },
+    {
+      "id": "falar",
+      "type": "speaking",
+      "prompt": "Faça um anúncio de cerca de 30 segundos para o primeiro grupo de membros. Imagine que a rota pela ala oeste foi adotada.",
+      "modelAnswer": "Good evening and welcome. We're taking the first group through the west wing tonight, so please follow the signs by the main doors and head across the courtyard. A member of the team will meet you at the entrance. Thank you for bearing with the change, and enjoy the preview.",
+      "criteria": [
+        "Explica a rota que vale no momento.",
+        "Soa como orientação oral a visitantes.",
+        "Menciona onde a equipe pode ajudar."
+      ],
+      "materialIds": [
+        "briefing"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "manter-incerteza",
+      "title": "Cronograma confirmado e condição pendente",
+      "hint": "A lacuna precisa introduzir um fator do qual depende a ação.",
+      "feedback": "Subject to indica que o plano depende de uma condição ainda válida.",
+      "example": {
+        "en": "The switch is subject to final approval.",
+        "pt": "A mudança está sujeita à aprovação final."
+      },
+      "variants": [
+        {
+          "id": "pronta-aprovacao",
+          "sentence": "The new entrance will open on Friday, ___ to final inspection.",
+          "prompt": "Complete com a palavra que indica «sujeito a».",
+          "acceptedAnswers": [
+            "subject"
+          ]
+        },
+        {
+          "id": "visita-confirmacao",
+          "sentence": "The tour is scheduled for Monday, ___ to confirmation from the host.",
+          "prompt": "Complete com a palavra que indica «sujeito a».",
+          "acceptedAnswers": [
+            "subject"
+          ]
+        }
+      ]
+    }
+  ]
+}

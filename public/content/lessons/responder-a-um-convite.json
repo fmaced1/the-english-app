@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "responder-a-um-convite",
+  "title": "Confirmar ou recusar um convite",
+  "level": "A2",
+  "objective": "Responda a um convite com uma confirmação ou uma alternativa de horário.",
+  "explanation": "1. Leia o convite da Maya e separe a atividade do dia e da hora. Em um convite com duas opções, a resposta deve indicar qual delas funciona para você.\n\n2. Para aceitar, agradeça e confirme com Yes, I'd love to ou use o horário antes de works for me. Se precisar recusar, agradeça e diga I can't make it, seguido do dia ou da hora. Você pode acrescentar um motivo curto com because.\n\n3. Para manter o convite aberto, ofereça outro horário com How about …? Use on antes de um dia e at antes da hora em frases como I can go on Sunday at three. Em uma sugestão curta, How about Sunday at three? já identifica bem a opção.",
+  "infographic": {
+    "title": "Três partes de uma resposta ao convite",
+    "description": "Combine a frase que se encaixa na sua disponibilidade com um dia e uma hora claros.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Aceitar",
+        "labelLanguage": "pt-BR",
+        "rule": "Diga qual opção funciona para você.",
+        "examples": [
+          {
+            "en": "Thanks! Sunday at four works for me.",
+            "pt": "Valeu! Domingo às quatro funciona para mim."
+          }
+        ]
+      },
+      {
+        "label": "Recusar",
+        "labelLanguage": "pt-BR",
+        "rule": "Agradeça e explique rapidamente o conflito.",
+        "examples": [
+          {
+            "en": "Thanks, but I can't make it on Monday. I'm at work.",
+            "pt": "Valeu, mas não consigo ir na segunda. Estou no trabalho."
+          }
+        ]
+      },
+      {
+        "label": "Oferecer outra opção",
+        "labelLanguage": "pt-BR",
+        "rule": "Use How about e diga o novo dia ou horário.",
+        "examples": [
+          {
+            "en": "How about Tuesday at seven?",
+            "pt": "Que tal terça às sete?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como sugerir quinta às cinco em uma pergunta curta?",
+      "answer": "How about Thursday at five?"
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "replying-to-invitations-bbc",
+      "title": "Aceitar ou recusar um convite",
+      "source": "BBC Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=sc4T5xQr5-E",
+      "focus": "Compare as respostas para aceitar e recusar, e escolha uma frase para acrescentar um novo horário."
+    },
+    {
+      "id": "decline-an-invitation-bbc",
+      "title": "Recusar com um motivo curto",
+      "source": "BBC Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=D58LCh_1jmM",
+      "focus": "Observe como a conversa dá um motivo depois de sinalizar que o convite não cabe na agenda."
+    }
+  ],
+  "vocabulary": [
+    { "en": "I'd love to", "pt": "adoraria", "category": "expression" },
+    { "en": "works for me", "pt": "funciona para mim", "category": "expression" },
+    { "en": "make it", "pt": "conseguir ir, conseguir comparecer", "category": "expression" },
+    { "en": "how about", "pt": "que tal", "category": "expression" }
+  ],
+  "examples": [
+    { "en": "Yes, I'd love to. See you on Friday!", "pt": "Sim, adoraria. Até sexta!", "context": "Você aceita o convite de uma amiga." },
+    { "en": "Thanks, but I can't make it at six.", "pt": "Valeu, mas não consigo ir às seis.", "context": "Você agradece e diz que não consegue chegar no horário." },
+    { "en": "How about Saturday at three?", "pt": "Que tal sábado às três?", "context": "Você sugere outro dia e horário." }
+  ],
+  "materials": [
+    {
+      "id": "convite-da-maya",
+      "title": "An invitation to the cinema",
+      "kind": "reading",
+      "paragraphs": ["Maya: Hi, Sam! Want to see a film on Friday at six? I can also go on Saturday at three.", "Sam: Thanks! I can't make it on Friday. Saturday at three works for me. See you there!"],
+      "translation": ["Maya: Oi, Sam! Quer ver um filme na sexta às seis? Também posso ir no sábado às três.", "Sam: Valeu! Não consigo ir na sexta. Sábado às três funciona para mim. Até lá!"]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "sugerir-horario-alternativo",
+      "title": "Sugerir outro dia ou horário",
+      "hint": "A sugestão começa com How e continua com uma palavra antes do horário.",
+      "feedback": "How about seguido de um dia ou horário equivale a Que tal …?",
+      "example": { "en": "How about Monday at five?", "pt": "Que tal segunda às cinco?" },
+      "variants": [
+        { "id": "propor-terca", "prompt": "Complete «Que tal terça às duas?» com uma palavra.", "sentence": "How ___ Tuesday at two?", "acceptedAnswers": ["about"] },
+        { "id": "propor-amanha", "prompt": "Complete «Que tal amanhã de manhã?» com uma palavra.", "sentence": "How ___ tomorrow morning?", "acceptedAnswers": ["about"] }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "reconhecer-convite-confirmado",
+      "type": "choice",
+      "prompt": "Leia a conversa. Qual horário Sam confirma?",
+      "materialIds": ["convite-da-maya"],
+      "options": ["Friday at six", "Saturday at three", "Saturday at six"],
+      "correctAnswer": "Saturday at three",
+      "feedback": "Sam escreve Saturday at three works for me. Essa é a opção que Sam aceita."
+    },
+    {
+      "id": "escrever-uma-sugestao",
+      "type": "text",
+      "prompt": "Complete «Que tal domingo à tarde?» com uma palavra.",
+      "sentence": "How ___ Sunday afternoon?",
+      "acceptedAnswers": ["about"],
+      "skillId": "sugerir-horario-alternativo",
+      "feedback": "A expressão How about introduz a sugestão. Sunday afternoon é domingo à tarde."
+    },
+    {
+      "id": "recusar-e-oferecer-outra-data",
+      "type": "writing",
+      "prompt": "Maya convidou você para ver um filme na sexta às seis. Você trabalha nesse horário e só pode no sábado às três. Responda em inglês, agradeça, explique o motivo e proponha sábado.",
+      "materialIds": ["convite-da-maya"],
+      "modelAnswer": "Thanks for the invite, Maya! I can't make it on Friday because I'm at work. How about Saturday at three?",
+      "criteria": ["Agradeci o convite.", "Expliquei por que não consigo ir na sexta.", "Sugeri sábado às três."]
+    }
+  ]
+}

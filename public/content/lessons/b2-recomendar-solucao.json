@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-recomendar-solucao",
+  "title": "Recomendar uma solução técnica",
+  "level": "B2",
+  "objective": "Justificar uma recomendação técnica considerando um risco e uma forma de verificação.",
+  "explanation": "Ao ouvir a atualização sobre a fila, anote o problema, o que o teste mostrou e os tipos de lembrete que ficaram de fora. Compare a velocidade de um lançamento amplo com a oportunidade de aprender e reverter um teste pequeno.\n\nAbra a recomendação com I recommend e vincule a escolha à evidência disponível. Especifique o indicador que acompanhará e use if para dizer em qual resultado a equipe deve interromper ou reverter a mudança.",
+  "vocabulary": [
+    {
+      "en": "roll out",
+      "pt": "lançar gradualmente",
+      "category": "verb"
+    },
+    {
+      "en": "pilot",
+      "pt": "projeto piloto",
+      "category": "noun"
+    },
+    {
+      "en": "rollback",
+      "pt": "reversão",
+      "category": "noun"
+    },
+    {
+      "en": "threshold",
+      "pt": "limiar",
+      "category": "noun"
+    }
+  ],
+  "examples": [
+    {
+      "en": "A small pilot would let us measure the effect before rolling the change out.",
+      "pt": "Um piloto pequeno permitiria medir o efeito antes de disponibilizar a mudança."
+    },
+    {
+      "en": "If the failure rate rises above our threshold, we can roll back the change.",
+      "pt": "Se a taxa de falhas superar o limiar, podemos reverter a mudança."
+    }
+  ],
+  "materials": [
+    {
+      "id": "mudanca-notificacoes",
+      "title": "An update on the notification queue",
+      "kind": "listening",
+      "transcript": [
+        "The current notification queue slows down when many reminders go out at once. We tested a new queue with internal accounts for one afternoon. It processed twice as many messages per minute, but the test did not include several types of customer reminders.",
+        "We could switch everyone over now or enable it for a small customer group first. A full switch would reduce the backlog sooner. With a pilot group, we could check delivery time and message failure rates, and move the group back to the old queue if needed."
+      ],
+      "glossary": [
+        {
+          "en": "backlog",
+          "pt": "fila acumulada"
+        },
+        {
+          "en": "switch over",
+          "pt": "migrar de um sistema a outro"
+        },
+        {
+          "en": "failure rate",
+          "pt": "taxa de falhas"
+        }
+      ],
+      "audio": "media/b2-recomendar-solucao-mudanca-notificacoes.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-lacuna",
+      "type": "choice",
+      "prompt": "Que lacuna do teste importa para decidir a forma de lançamento?",
+      "options": [
+        "O teste ocorreu apenas no período da manhã.",
+        "A fila atual nunca acumula mensagens.",
+        "O teste interno não incluiu vários tipos de lembrete de clientes."
+      ],
+      "correctAnswer": "O teste interno não incluiu vários tipos de lembrete de clientes.",
+      "feedback": "A taxa de processamento dobrou no teste interno, que não cobriu todos os lembretes usados por clientes.",
+      "materialIds": [
+        "mudanca-notificacoes"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Introduza a condição de reversão com a palavra equivalente a “se”.",
+      "sentence": "___ the failure rate rises, we can roll back the change.",
+      "acceptedAnswers": [
+        "if"
+      ],
+      "feedback": "If introduz a condição que determina a reação. Use um resultado observável, como a taxa superar um limiar.",
+      "skillId": "condicao-com-if"
+    },
+    {
+      "id": "enviar-recomendacao",
+      "type": "writing",
+      "prompt": "Escreva a recomendação para a equipe. Compare as opções de lançamento, justifique a escolha e proponha um indicador e uma condição de reversão.",
+      "modelAnswer": "I recommend starting with a pilot group. A full switch could clear the backlog sooner, but our internal test did not cover all customer reminders. We should track delivery times and failures by reminder type. If the failure rate exceeds the old queue’s rate for the same type of reminder, move the pilot group back while we investigate.",
+      "criteria": [
+        "Expliquei o benefício e o risco de cada opção.",
+        "Usei a limitação real do teste.",
+        "Defini um indicador e uma condição de reversão."
+      ],
+      "materialIds": [
+        "mudanca-notificacoes"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "condicao-com-if",
+      "title": "Definir uma condição de reversão com if",
+      "hint": "Use a conjunção equivalente a “se”.",
+      "feedback": "If introduz a condição que determina a reação. Use um resultado observável, como a taxa superar um limiar.",
+      "example": {
+        "en": "A small pilot would let us measure the effect before rolling the change out.",
+        "pt": "Um piloto pequeno permitiria medir o efeito antes de disponibilizar a mudança."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete a condição que define quando pausar o teste.",
+          "sentence": "___ delivery takes longer than five minutes, pause the pilot.",
+          "acceptedAnswers": [
+            "if"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Use a conjunção de condição equivalente a “se”.",
+          "sentence": "___ the error rate stays stable, we can expand the test.",
+          "acceptedAnswers": [
+            "if"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Recomendação, acompanhamento e reversão",
+    "description": "Explicite o que a equipe fará e quando precisará mudar de rumo.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Recomendação",
+        "rule": "Diga qual opção você propõe e o ganho esperado.",
+        "examples": [
+          {
+            "en": "I recommend a pilot so that we can test with a small group.",
+            "pt": "Recomendo um piloto para podermos testar com um grupo pequeno."
+          }
+        ]
+      },
+      {
+        "label": "Indicador",
+        "rule": "Escolha uma medida que detecte o risco relevante.",
+        "examples": [
+          {
+            "en": "We’ll track failed deliveries by message type.",
+            "pt": "Vamos acompanhar falhas de entrega por tipo de mensagem."
+          }
+        ]
+      },
+      {
+        "label": "Reversão",
+        "rule": "Use if e defina uma condição observável.",
+        "examples": [
+          {
+            "en": "If the failure rate doubles, we’ll return to the old system.",
+            "pt": "Se a taxa de falhas dobrar, voltaremos ao sistema antigo."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "O que permite agir se um piloto piorar o serviço?",
+      "answer": "Um indicador acompanhado e uma condição de reversão definida de antemão."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "advantages-disadvantages",
+      "title": "Discussing advantages and disadvantages",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b2/discussing-advantages-disadvantages",
+      "focus": "Observe como as pessoas comparam benefícios e riscos antes de aceitar uma proposta."
+    },
+    {
+      "id": "persuading-someone",
+      "title": "Persuading someone to do something",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b2/persuading-someone-do-something",
+      "focus": "Ouça como os argumentos respondem à preocupação da pessoa que precisa tomar a decisão."
+    }
+  ]
+}

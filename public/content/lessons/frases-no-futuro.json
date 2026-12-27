@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "id": "frases-no-futuro",
+  "title": "Frases no futuro",
+  "level": "A2",
+  "objective": "Use will para escrever uma decisão, uma negativa e uma pergunta sobre o futuro.",
+  "explanation": "Depois de will, escreva o verbo na forma básica para qualquer sujeito. Use essa estrutura, por exemplo, para prometer ajuda, tomar uma decisão na hora ou fazer uma previsão. I will pode virar I’ll.\n\nPara negar, use will not ou won’t. Para perguntar, coloque Will antes do sujeito. Uma expressão como tomorrow pode indicar quando a ação acontece.",
+  "infographic": {
+    "title": "Will em três formas",
+    "description": "O verbo principal fica igual nas três formas. Observe o que acontece com will.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Afirmação",
+        "rule": "Sujeito + will + verbo básico.",
+        "examples": [
+          {
+            "en": "She will check the report.",
+            "pt": "Ela vai conferir o relatório."
+          }
+        ]
+      },
+      {
+        "label": "Negativa",
+        "rule": "Sujeito + won’t + verbo básico.",
+        "examples": [
+          {
+            "en": "She won't check the report.",
+            "pt": "Ela não vai conferir o relatório."
+          }
+        ]
+      },
+      {
+        "label": "Pergunta",
+        "rule": "Will + sujeito + verbo básico?",
+        "examples": [
+          {
+            "en": "Will she check the report?",
+            "pt": "Ela vai conferir o relatório?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Passe «They will open the file.» para a negativa e para uma pergunta.",
+      "answer": "They won't open the file. → Will they open the file? Open fica na forma básica."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "report",
+      "pt": "relatório",
+      "category": "noun",
+      "example": "I'll send the report tomorrow."
+    },
+    {
+      "en": "ticket",
+      "pt": "chamado, ticket",
+      "category": "noun",
+      "example": "Will you check the ticket?"
+    },
+    {
+      "en": "send",
+      "pt": "enviar",
+      "category": "verb",
+      "example": "We'll send the file soon."
+    },
+    {
+      "en": "tomorrow",
+      "pt": "amanhã",
+      "category": "adverb",
+      "example": "I'll work with her tomorrow."
+    },
+    {
+      "en": "next week",
+      "pt": "na semana que vem",
+      "category": "expression",
+      "example": "Will the team meet next week?"
+    },
+    {
+      "en": "later",
+      "pt": "mais tarde",
+      "category": "adverb",
+      "example": "I'll read it later."
+    }
+  ],
+  "examples": [
+    {
+      "en": "I'll send the report tomorrow.",
+      "pt": "Vou enviar o relatório amanhã.",
+      "context": "Você assume um compromisso com o time.",
+      "audio": "media/frases-no-futuro-exemplo-1.wav"
+    },
+    {
+      "en": "We won't open the file today.",
+      "pt": "Não vamos abrir o arquivo hoje.",
+      "context": "Você informa que a tarefa ficou para depois.",
+      "audio": "media/frases-no-futuro-exemplo-2.wav"
+    },
+    {
+      "en": "Will you help me with this ticket?",
+      "pt": "Você vai me ajudar com este chamado?",
+      "context": "Você confirma se pode contar com ajuda.",
+      "audio": "media/frases-no-futuro-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "futuro-will-ellii",
+      "title": "Futuro simples com will",
+      "source": "Ellii",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=n14zCZAvSjI",
+      "focus": "Veja a estrutura com o verbo básico, as contrações e as questões ao final."
+    },
+    {
+      "id": "futuro-will-engvid",
+      "title": "Usos de will e won’t",
+      "source": "engVid",
+      "language": "Em inglês",
+      "url": "https://www.engvid.com/future-simple/",
+      "focus": "Observe como will funciona em promessas, previsões e perguntas."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "futuro-afirmativa",
+      "title": "Compromissos com will",
+      "hint": "Depois do sujeito, coloque o auxiliar de futuro e deixe o verbo na forma básica.",
+      "feedback": "Use will ou sua contração ’ll antes do verbo básico para anunciar um compromisso.",
+      "example": {
+        "en": "I'll help you later.",
+        "pt": "Vou ajudar você mais tarde."
+      },
+      "variants": [
+        {
+          "id": "abrir-chamado-amanha",
+          "prompt": "Escreva «Vou abrir o chamado amanhã». Use will, open e ticket.",
+          "acceptedAnswers": [
+            "I will open the ticket tomorrow.",
+            "I will open the ticket tomorrow",
+            "I'll open the ticket tomorrow.",
+            "I’ll open the ticket tomorrow.",
+            "I'll open the ticket tomorrow",
+            "I’ll open the ticket tomorrow",
+            "Tomorrow, I will open the ticket.",
+            "Tomorrow, I will open the ticket",
+            "Tomorrow, I'll open the ticket.",
+            "Tomorrow, I’ll open the ticket.",
+            "Tomorrow, I'll open the ticket",
+            "Tomorrow, I’ll open the ticket"
+          ]
+        },
+        {
+          "id": "enviar-arquivo-hoje",
+          "prompt": "Escreva «Vamos enviar o arquivo hoje». Use will e send.",
+          "acceptedAnswers": [
+            "We will send the file today.",
+            "We will send the file today",
+            "We'll send the file today.",
+            "We’ll send the file today.",
+            "We'll send the file today",
+            "We’ll send the file today",
+            "Today, we will send the file.",
+            "Today, we will send the file",
+            "Today, we'll send the file.",
+            "Today, we’ll send the file.",
+            "Today, we'll send the file",
+            "Today, we’ll send the file"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "futuro-negativa",
+      "title": "Negativas com will",
+      "hint": "Troque o auxiliar por sua forma negativa e deixe o verbo básico no mesmo lugar.",
+      "feedback": "Negue com will not ou won’t. O verbo principal continua na forma básica.",
+      "example": {
+        "en": "We won't finish today.",
+        "pt": "Não vamos terminar hoje."
+      },
+      "variants": [
+        {
+          "id": "negativa-abrir-chamado",
+          "prompt": "Passe «They will open the ticket tomorrow.» para a negativa.",
+          "acceptedAnswers": [
+            "They won't open the ticket tomorrow.",
+            "They won’t open the ticket tomorrow.",
+            "They won't open the ticket tomorrow",
+            "They won’t open the ticket tomorrow",
+            "They will not open the ticket tomorrow.",
+            "They will not open the ticket tomorrow"
+          ]
+        },
+        {
+          "id": "negativa-enviar-relatorio",
+          "prompt": "Passe «She will send the report today.» para a negativa.",
+          "acceptedAnswers": [
+            "She won't send the report today.",
+            "She won’t send the report today.",
+            "She won't send the report today",
+            "She won’t send the report today",
+            "She will not send the report today.",
+            "She will not send the report today"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "futuro-pergunta",
+      "title": "Perguntas com will",
+      "hint": "Mova o auxiliar para antes do sujeito.",
+      "feedback": "Comece a pergunta com Will, depois escreva o sujeito e a forma básica do verbo.",
+      "example": {
+        "en": "Will we meet tomorrow?",
+        "pt": "Vamos nos reunir amanhã?"
+      },
+      "variants": [
+        {
+          "id": "pergunta-checar-arquivo",
+          "prompt": "Transforme «You will check the file tomorrow.» em uma pergunta de sim ou não.",
+          "acceptedAnswers": [
+            "Will you check the file tomorrow?",
+            "Will you check the file tomorrow"
+          ]
+        },
+        {
+          "id": "pergunta-enviar-arquivo",
+          "prompt": "Transforme «They will send the file next week.» em uma pergunta de sim ou não.",
+          "acceptedAnswers": [
+            "Will they send the file next week?",
+            "Will they send the file next week"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "escolher-forma-basica",
+      "type": "choice",
+      "prompt": "Complete a afirmação sobre o futuro.",
+      "sentence": "She will ___ the file tomorrow.",
+      "options": [
+        "opens",
+        "opened",
+        "open"
+      ],
+      "correctAnswer": "open",
+      "feedback": "Depois de will, use open para qualquer sujeito.",
+      "study": {
+        "title": "Depois de will, use o verbo básico",
+        "explanation": "Mesmo quando o sujeito é she ou he, depois de will o verbo permanece na forma básica.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e auxiliar",
+              "en": "He will"
+            },
+            {
+              "label": "Verbo básico",
+              "en": "read"
+            },
+            {
+              "label": "Objeto e tempo",
+              "en": "the report tomorrow."
+            }
+          ],
+          "pt": "Ele vai ler o relatório amanhã."
+        },
+        "videoIds": [
+          "futuro-will-ellii",
+          "futuro-will-engvid"
+        ]
+      },
+      "skillId": "futuro-afirmativa"
+    },
+    {
+      "id": "escolher-wont",
+      "type": "choice",
+      "prompt": "Indique que a equipe não vai conferir o relatório hoje.",
+      "sentence": "We ___ check the report today.",
+      "options": [
+        "don't",
+        "won't",
+        "will"
+      ],
+      "correctAnswer": "won't",
+      "feedback": "Won’t é a contração de will not e mantém a frase no futuro.",
+      "study": {
+        "title": "Forma curta de will not",
+        "explanation": "Use won’t antes do verbo básico para dizer que algo não vai acontecer.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e negativa",
+              "en": "They won't"
+            },
+            {
+              "label": "Ação e tempo",
+              "en": "send the file today."
+            }
+          ],
+          "pt": "Eles não vão enviar o arquivo hoje."
+        },
+        "videoIds": [
+          "futuro-will-ellii",
+          "futuro-will-engvid"
+        ]
+      },
+      "skillId": "futuro-negativa"
+    },
+    {
+      "id": "compromisso-futuro",
+      "type": "text",
+      "prompt": "Escreva «Vou enviar o relatório amanhã». Use will e send.",
+      "acceptedAnswers": [
+        "I will send the report tomorrow.",
+        "I will send the report tomorrow",
+        "I'll send the report tomorrow.",
+        "I’ll send the report tomorrow.",
+        "I'll send the report tomorrow",
+        "I’ll send the report tomorrow",
+        "Tomorrow, I will send the report.",
+        "Tomorrow, I will send the report",
+        "Tomorrow I will send the report.",
+        "Tomorrow I will send the report",
+        "Tomorrow, I'll send the report.",
+        "Tomorrow, I’ll send the report.",
+        "Tomorrow, I'll send the report",
+        "Tomorrow, I’ll send the report",
+        "Tomorrow I'll send the report.",
+        "Tomorrow I’ll send the report.",
+        "Tomorrow I'll send the report",
+        "Tomorrow I’ll send the report"
+      ],
+      "feedback": "I will send e I’ll send expressam o mesmo compromisso. Tomorrow indica quando.",
+      "study": {
+        "title": "Assuma um compromisso",
+        "explanation": "Diga o que você fará com I will ou I’ll e acrescente o momento, se ele for conhecido.",
+        "example": {
+          "parts": [
+            {
+              "label": "Compromisso",
+              "en": "I'll"
+            },
+            {
+              "label": "Ação",
+              "en": "check the ticket"
+            },
+            {
+              "label": "Tempo",
+              "en": "tomorrow."
+            }
+          ],
+          "pt": "Vou conferir o chamado amanhã."
+        },
+        "videoIds": [
+          "futuro-will-ellii",
+          "futuro-will-engvid"
+        ]
+      },
+      "skillId": "futuro-afirmativa"
+    },
+    {
+      "id": "transformar-futuro-negativa",
+      "type": "text",
+      "prompt": "Passe «We will open the file today.» para a negativa.",
+      "acceptedAnswers": [
+        "We won't open the file today.",
+        "We won’t open the file today.",
+        "We won't open the file today",
+        "We won’t open the file today",
+        "We will not open the file today.",
+        "We will not open the file today"
+      ],
+      "feedback": "Troque will por won’t ou will not. Open fica na forma básica.",
+      "study": {
+        "title": "Transforme a afirmativa",
+        "explanation": "Acrescente not depois de will ou use won’t. O sujeito e o verbo principal ficam nas mesmas posições.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e negativa",
+              "en": "We won't"
+            },
+            {
+              "label": "Ação e tempo",
+              "en": "send the report today."
+            }
+          ],
+          "pt": "Não vamos enviar o relatório hoje."
+        },
+        "videoIds": [
+          "futuro-will-ellii",
+          "futuro-will-engvid"
+        ]
+      },
+      "skillId": "futuro-negativa"
+    },
+    {
+      "id": "transformar-futuro-pergunta",
+      "type": "text",
+      "prompt": "Transforme «You will help me tomorrow.» em pergunta de sim ou não.",
+      "acceptedAnswers": [
+        "Will you help me tomorrow?",
+        "Will you help me tomorrow"
+      ],
+      "feedback": "Mova Will para antes de you e mantenha help na forma básica.",
+      "study": {
+        "title": "Mude a posição de will",
+        "explanation": "A pergunta começa por Will, seguido de quem faz a ação e do verbo básico.",
+        "example": {
+          "parts": [
+            {
+              "label": "Auxiliar e sujeito",
+              "en": "Will you"
+            },
+            {
+              "label": "Ação",
+              "en": "check the file"
+            },
+            {
+              "label": "Tempo",
+              "en": "tomorrow?"
+            }
+          ],
+          "pt": "Você vai conferir o arquivo amanhã?"
+        },
+        "videoIds": [
+          "futuro-will-ellii",
+          "futuro-will-engvid"
+        ]
+      },
+      "skillId": "futuro-pergunta"
+    },
+    {
+      "id": "mensagem-entrega-futura",
+      "type": "text",
+      "prompt": "Avise «Nós enviaremos os arquivos na semana que vem». Use will, send e next week.",
+      "acceptedAnswers": [
+        "We will send the files next week.",
+        "We will send the files next week",
+        "We'll send the files next week.",
+        "We’ll send the files next week.",
+        "We'll send the files next week",
+        "We’ll send the files next week",
+        "Next week, we will send the files.",
+        "Next week, we will send the files",
+        "Next week we will send the files.",
+        "Next week we will send the files",
+        "Next week, we'll send the files.",
+        "Next week, we’ll send the files.",
+        "Next week, we'll send the files",
+        "Next week, we’ll send the files",
+        "Next week we'll send the files.",
+        "Next week we’ll send the files.",
+        "Next week we'll send the files",
+        "Next week we’ll send the files"
+      ],
+      "feedback": "We will ou We’ll introduz o compromisso. Next week indica a semana que vem, sem preposição.",
+      "study": {
+        "title": "Confirme a próxima entrega",
+        "explanation": "Use We will ou We’ll para um compromisso do time. Depois diga a ação e o prazo.",
+        "example": {
+          "parts": [
+            {
+              "label": "Compromisso",
+              "en": "We'll"
+            },
+            {
+              "label": "Ação",
+              "en": "send the report"
+            },
+            {
+              "label": "Prazo",
+              "en": "later."
+            }
+          ],
+          "pt": "Nós vamos enviar o relatório mais tarde."
+        },
+        "videoIds": [
+          "futuro-will-ellii",
+          "futuro-will-engvid"
+        ]
+      },
+      "skillId": "futuro-afirmativa"
+    },
+    {
+      "id": "dizer-futuro-ajuda",
+      "type": "speaking",
+      "prompt": "Diga «Eu vou ajudar você amanhã».",
+      "modelAnswer": "I'll help you tomorrow.",
+      "study": {
+        "title": "Ofereça ajuda",
+        "explanation": "Combine I’ll com help e a pessoa que recebe a ajuda. Use tomorrow para dizer quando.",
+        "example": {
+          "parts": [
+            {
+              "label": "Oferta",
+              "en": "I'll"
+            },
+            {
+              "label": "Ação",
+              "en": "help her"
+            },
+            {
+              "label": "Tempo",
+              "en": "tomorrow."
+            }
+          ],
+          "pt": "Vou ajudá-la amanhã."
+        },
+        "videoIds": [
+          "futuro-will-ellii",
+          "futuro-will-engvid"
+        ]
+      },
+      "audio": "media/frases-no-futuro-dizer-futuro-ajuda.wav",
+      "skillId": "futuro-afirmativa"
+    },
+    {
+      "id": "perguntar-futuro-relatorio",
+      "type": "speaking",
+      "prompt": "Pergunte «Você vai enviar o relatório amanhã?».",
+      "modelAnswer": "Will you send the report tomorrow?",
+      "study": {
+        "title": "Pergunte sobre uma entrega",
+        "explanation": "Abra com Will you e termine com a ação e o prazo.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Will you"
+            },
+            {
+              "label": "Ação",
+              "en": "send the file"
+            },
+            {
+              "label": "Prazo",
+              "en": "next week?"
+            }
+          ],
+          "pt": "Você vai enviar o arquivo na semana que vem?"
+        },
+        "videoIds": [
+          "futuro-will-ellii",
+          "futuro-will-engvid"
+        ]
+      },
+      "audio": "media/frases-no-futuro-perguntar-futuro-relatorio.wav",
+      "skillId": "futuro-pergunta"
+    }
+  ]
+}

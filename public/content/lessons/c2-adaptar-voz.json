@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "id": "c2-adaptar-voz",
+  "title": "Adaptar voz e ponto de vista",
+  "level": "C2",
+  "objective": "Reconhecer como a voz narrativa constrói uma posição e adaptar seu efeito a outro gênero.",
+  "explanation": "Leia a crônica e a nota institucional sobre a estação. Marque um detalhe físico que aparece em cada texto e identifique a função que o autor lhe atribui. Nos trechos sobre os bancos, compare a conservação do objeto com a experiência de esperar no local.\n\nObserve a sequência das frases finais da crônica. A pessoa narradora concorda com o valor da restauração e usa uma pergunta curta para trazer à tona outra necessidade. Formule em uma frase a implicação da pergunta, apoiada em um detalhe da memória.\n\nAo escrever para o fórum, preserve essa posição com um exemplo concreto. Depois proponha uma mudança que respeite a razão pela qual o mobiliário ficou protegido. Confira se a proposta e o tom cabem em uma discussão comunitária.",
+  "infographic": {
+    "title": "Um lugar, diferentes pontos de vista",
+    "description": "Observe como os detalhes servem ao propósito de cada gênero.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Nota institucional",
+        "labelLanguage": "pt-BR",
+        "rule": "Use os elementos físicos para descrever a conservação.",
+        "examples": [
+          {
+            "en": "The timber benches have been conserved and remain on display.",
+            "pt": "Os bancos de madeira foram conservados e continuam em exposição."
+          }
+        ]
+      },
+      {
+        "label": "Crônica",
+        "labelLanguage": "pt-BR",
+        "rule": "Mostre o que o detalhe revela sobre o uso do espaço.",
+        "examples": [
+          {
+            "en": "He always left the seat by the radiator free for whoever came in soaked.",
+            "pt": "Ele sempre deixava livre o assento ao lado do radiador para quem entrasse encharcado."
+          }
+        ]
+      },
+      {
+        "label": "Fórum comunitário",
+        "labelLanguage": "pt-BR",
+        "rule": "Transforme a tensão em um pedido que preserve as duas preocupações.",
+        "examples": [
+          {
+            "en": "Could we test indoor seating while keeping the original benches protected?",
+            "pt": "Podemos testar assentos internos e manter os bancos originais protegidos?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Por que uma lembrança sobre onde secar um casaco pode ser relevante para o fórum?",
+      "answer": "O detalhe mostra como as pessoas usavam o espaço e justifica discutir uma função que a nota de preservação deixa de lado."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "ted-chimamanda-single-story",
+      "title": "The danger of a single story",
+      "source": "TED · Chimamanda Ngozi Adichie",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=D9Ihs241zeg",
+      "focus": "Observe como Adichie usa experiências concretas para revelar o que uma versão única deixa de fora. Compare a escolha de detalhes com a da crônica da estação."
+    }
+  ],
+  "materials": [
+    {
+      "id": "memoria-estacao",
+      "title": "Crônica ficcional · A sala de espera",
+      "kind": "reading",
+      "paragraphs": [
+        "By the time the station reopened, the waiting room had acquired a name. It was now the Heritage Waiting Room, capital letters and all, and you could read about the tiles on a square of glass where the coat hooks used to be. There was a quiet, satisfying account of every change the building had survived.",
+        "My grandfather had waited there without leaving much of an account. He folded the paper twice and kept one finger inside it when a train was due. He knew which seat caught the draught and would leave it free for the coat that needed drying. No notice tells you about the draught, or why people once had a good reason for calling it the warm room.",
+        "The curator was pleased that the benches had been saved. I was pleased too. I asked when we might sit on them."
+      ],
+      "glossary": [
+        {
+          "en": "coat hook",
+          "pt": "gancho para casaco"
+        },
+        {
+          "en": "draught",
+          "pt": "corrente de ar"
+        },
+        {
+          "en": "tiles",
+          "pt": "ladrilhos"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "texto-institucional",
+      "title": "Texto oficial da reabertura",
+      "kind": "reading",
+      "paragraphs": [
+        "The restored Heritage Waiting Room celebrates the station's architectural history. Original benches have been conserved and remain on display. To protect the timber, the room is currently presented as an exhibition rather than a working waiting area. Visitors can use the covered seats on the platform."
+      ],
+      "glossary": [
+        {
+          "en": "conserved",
+          "pt": "conservado"
+        },
+        {
+          "en": "on display",
+          "pt": "em exposição"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I was pleased too. I asked when we might sit on them.",
+      "pt": "Eu também fiquei contente. Perguntei quando poderíamos nos sentar neles.",
+      "context": "As frases curtas deixam a frustração emergir por inferência."
+    },
+    {
+      "en": "Restoration has preserved the room's fittings. Its role as a place to wait remains unresolved.",
+      "pt": "A restauração preservou o mobiliário da sala. Seu papel como espaço de espera segue em aberto.",
+      "context": "Uma formulação analítica explicita a tensão da crônica."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "fittings",
+      "pt": "elementos fixos de um espaço",
+      "category": "noun"
+    },
+    {
+      "en": "understatement",
+      "pt": "formulação deliberadamente comedida",
+      "category": "noun"
+    },
+    {
+      "en": "evoke",
+      "pt": "evocar",
+      "category": "verb"
+    }
+  ],
+  "activities": [
+    {
+      "id": "inferir-atitude",
+      "type": "choice",
+      "prompt": "Que efeito a última pergunta produz na voz da crônica?",
+      "options": [
+        "Mostra que a pessoa narradora rejeita a preservação dos móveis.",
+        "Conserva o apreço pelos bancos e põe em questão sua retirada do uso cotidiano.",
+        "Confirma que os bancos serão liberados para uso logo após a inauguração."
+      ],
+      "correctAnswer": "Conserva o apreço pelos bancos e põe em questão sua retirada do uso cotidiano.",
+      "feedback": "“I was pleased too” alinha as duas perspectivas quanto à conservação. A pergunta muda o critério de sucesso para o uso das pessoas.",
+      "materialIds": [
+        "memoria-estacao",
+        "texto-institucional"
+      ],
+      "skillId": "contrastar-preservacao-uso",
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escolher-detalhe",
+      "type": "choice",
+      "prompt": "Qual pormenor sustenta mais diretamente a ideia de que o espaço era um lugar de convivência, além de um objeto arquitetônico?",
+      "options": [
+        "A nova plaqueta é quadrada e feita de vidro.",
+        "O novo nome aparece com letras maiúsculas.",
+        "O avô deixava o assento na corrente de ar disponível para um casaco secar."
+      ],
+      "correctAnswer": "O avô deixava o assento na corrente de ar disponível para um casaco secar.",
+      "feedback": "O comportamento do avô sugere conhecimento prático e cuidado com o uso do espaço. Os outros detalhes descrevem o tratamento expositivo.",
+      "materialIds": [
+        "memoria-estacao"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Escreva de 110 a 150 palavras para o fórum comunitário da estação. Reconheça a conservação, mostre o que se perdeu no cotidiano e formule um pedido viável.",
+      "modelAnswer": "The restoration has saved the room's original benches and made the station's architectural history easier to discover. It has also changed what the room is for: the benches are now exhibits, and people waiting for trains are directed to the platform. The account of a passenger who knew where a coat could dry points to another kind of heritage, the practical knowledge acquired by sharing a room over years. The platform seats offer cover but do not bring that indoor experience back. Could the station test a small area of indoor seating, using appropriate replacement furniture where the original timber needs protection? A short trial could show whether everyday use and conservation can be maintained side by side.",
+      "criteria": [
+        "Reconhece a conservação antes de discutir o uso.",
+        "Usa um detalhe da crônica sem exagerar seu alcance.",
+        "Formula um pedido que respeita a proteção da madeira."
+      ],
+      "materialIds": [
+        "memoria-estacao",
+        "texto-institucional"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "contrastar-preservacao-uso",
+      "title": "Contrapor resultado e questão em aberto",
+      "hint": "Use remains para indicar que uma questão continua em aberto no presente.",
+      "feedback": "Remains unresolved marca que não houve solução, embora um resultado relacionado possa já ter sido obtido.",
+      "example": {
+        "en": "The furniture was restored, but access remains unresolved.",
+        "pt": "O mobiliário foi restaurado, mas o acesso continua sem solução."
+      },
+      "variants": [
+        {
+          "id": "acesso-continua",
+          "sentence": "The room is ready, but the access issue ___ unresolved.",
+          "prompt": "Complete com uma palavra que significa «continua».",
+          "acceptedAnswers": [
+            "remains",
+            "stays"
+          ]
+        },
+        {
+          "id": "responsavel-continua",
+          "sentence": "The policy has been approved, but responsibility for enforcement ___ unresolved.",
+          "prompt": "Complete com uma palavra que significa «continua».",
+          "acceptedAnswers": [
+            "remains",
+            "stays"
+          ]
+        }
+      ]
+    }
+  ]
+}

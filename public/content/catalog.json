@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 2,
+  "reviewIntervals": [
+    1,
+    3,
+    7,
+    14,
+    30
+  ],
+  "levels": [
+    {
+      "code": "A1",
+      "objective": "Apresente-se, fale da sua rotina e entenda informações simples do dia a dia.",
+      "modules": [
+        {
+          "id": "a1-apresentacoes-rotina",
+          "title": "Apresentações e rotina",
+          "lessonIds": [
+            "apresentar-se-e-soletrar",
+            "pronomes-sujeito-objeto",
+            "pronomes-possessivos",
+            "frases-no-presente"
+          ]
+        },
+        {
+          "id": "a1-compras-objetos",
+          "title": "Compras e objetos",
+          "lessonIds": [
+            "artigos-no-cotidiano",
+            "demonstrativos-perto-longe",
+            "numeros-1-a-100",
+            "pedir-no-cafe"
+          ]
+        },
+        {
+          "id": "a1-horarios-lugares",
+          "title": "Horários e lugares",
+          "lessonIds": [
+            "there-presente",
+            "horarios-e-lugares",
+            "there-passado",
+            "numeros-centenas-a-milhao"
+          ]
+        }
+      ],
+      "challengeId": "desafio-a1"
+    },
+    {
+      "code": "A2",
+      "objective": "Conte experiências, compare opções e combine planos em situações familiares.",
+      "modules": [
+        {
+          "id": "a2-experiencias-imprevistos",
+          "title": "Experiências e imprevistos",
+          "lessonIds": [
+            "frases-no-passado",
+            "experiencias-have-been",
+            "contar-um-imprevisto"
+          ]
+        },
+        {
+          "id": "a2-planos-convites",
+          "title": "Planos e convites",
+          "lessonIds": [
+            "frases-no-futuro",
+            "responder-a-um-convite",
+            "ler-instrucoes-e-confirmar"
+          ]
+        },
+        {
+          "id": "a2-pedidos-comparacoes",
+          "title": "Pedidos e comparações",
+          "lessonIds": [
+            "pronomes-reflexivos",
+            "comparar-opcoes",
+            "pedir-ajuda-e-explicar-um-problema"
+          ]
+        }
+      ],
+      "challengeId": "desafio-a2"
+    },
+    {
+      "code": "B1",
+      "objective": "Entenda os pontos principais de relatos e avisos, explique imprevistos e sugira soluções.",
+      "modules": [
+        {
+          "id": "b1-viagens-problemas",
+          "title": "Viagens e resolução de problemas",
+          "lessonIds": [
+            "b1-ler-aviso-atraso",
+            "b1-relatar-imprevisto",
+            "b1-propor-alternativa"
+          ]
+        },
+        {
+          "id": "b1-historias-opinioes",
+          "title": "Histórias e opiniões",
+          "lessonIds": [
+            "b1-contar-historia",
+            "b1-expressar-opiniao",
+            "b1-recomendar-lugar"
+          ]
+        },
+        {
+          "id": "b1-comunicacao-trabalho",
+          "title": "Comunicação no trabalho",
+          "lessonIds": [
+            "b1-atualizar-andamento",
+            "b1-pedir-esclarecimento",
+            "b1-resumir-reuniao"
+          ],
+          "practiceIds": [
+            "atualizacao-daily",
+            "relato-de-bug"
+          ]
+        }
+      ],
+      "challengeId": "desafio-b1"
+    },
+    {
+      "code": "B2",
+      "objective": "Compare argumentos, negocie condições e defenda recomendações com evidências.",
+      "modules": [
+        {
+          "id": "b2-argumentos-evidencias",
+          "title": "Argumentos e evidências",
+          "lessonIds": [
+            "b2-distinguir-evidencia",
+            "b2-comparar-propostas",
+            "b2-reconhecer-contra-argumento"
+          ]
+        },
+        {
+          "id": "b2-negociacao-acordos",
+          "title": "Negociação e acordos",
+          "lessonIds": [
+            "b2-negociar-prazo",
+            "b2-propor-concessao",
+            "b2-confirmar-acordo"
+          ],
+          "practiceIds": [
+            "mudanca-pull-request"
+          ]
+        },
+        {
+          "id": "b2-comunicacao-tecnica",
+          "title": "Comunicação técnica",
+          "lessonIds": [
+            "b2-explicar-causa",
+            "b2-comparar-dados",
+            "b2-recomendar-solucao"
+          ]
+        }
+      ],
+      "challengeId": "desafio-b2"
+    },
+    {
+      "code": "C1",
+      "objective": "Interprete posições implícitas, sintetize fontes e adapte o registro em conversas delicadas.",
+      "modules": [
+        {
+          "id": "c1-sentidos-registro",
+          "title": "Sentidos implícitos e registro",
+          "lessonIds": [
+            "c1-inferir-ressalvas",
+            "c1-ajustar-registro"
+          ]
+        },
+        {
+          "id": "c1-sintese-fontes",
+          "title": "Síntese de fontes",
+          "lessonIds": [
+            "c1-sintetizar-fontes",
+            "c1-resumo-executivo"
+          ]
+        },
+        {
+          "id": "c1-comunicacao-delicada",
+          "title": "Comunicação delicada",
+          "lessonIds": [
+            "c1-discordar-com-tato",
+            "c1-comunicar-decisoes"
+          ]
+        }
+      ],
+      "challengeId": "desafio-c1"
+    },
+    {
+      "code": "C2",
+      "objective": "Interprete nuances, integre perspectivas divergentes e adapte estilo e tom ao público.",
+      "modules": [
+        {
+          "id": "c2-nuance-ambiguidade",
+          "title": "Nuance, ironia e ambiguidade",
+          "lessonIds": [
+            "c2-interpretar-ironia",
+            "c2-esclarecer-ambiguidade"
+          ]
+        },
+        {
+          "id": "c2-perspectivas-divergentes",
+          "title": "Síntese de perspectivas divergentes",
+          "lessonIds": [
+            "c2-conciliar-fontes",
+            "c2-avaliar-evidencias"
+          ]
+        },
+        {
+          "id": "c2-adaptacao-estilo",
+          "title": "Adaptação de estilo",
+          "lessonIds": [
+            "c2-adaptar-voz",
+            "c2-transpor-generos"
+          ]
+        }
+      ],
+      "challengeId": "desafio-c2"
+    }
+  ],
+  "lessons": {
+    "apresentar-se-e-soletrar": {
+      "title": "Apresentar-se e soletrar o nome",
+      "objective": "Diga seu nome e de onde você é. Soletre seu nome quando alguém pedir."
+    },
+    "pronomes-sujeito-objeto": {
+      "title": "Pronomes de sujeito e de objeto",
+      "objective": "Escolha o pronome certo para dizer quem faz e quem recebe uma ação."
+    },
+    "pronomes-possessivos": {
+      "title": "Possessivos",
+      "objective": "Diga de quem é uma tarefa ou um arquivo usando my, your, our e formas como mine ou yours."
+    },
+    "frases-no-presente": {
+      "title": "Frases no presente",
+      "objective": "Escreva a mesma rotina como afirmação, negativa e pergunta com do ou does."
+    },
+    "artigos-no-cotidiano": {
+      "title": "Artigos no cotidiano",
+      "objective": "Use a, an, the e some para falar de pessoas, objetos e quantidades."
+    },
+    "demonstrativos-perto-longe": {
+      "title": "Demonstrativos",
+      "objective": "Escolha this, that, these ou those para identificar objetos perto e longe."
+    },
+    "numeros-1-a-100": {
+      "title": "Números de 1 a 100",
+      "objective": "Escreva preços e quantidades por extenso e diferencie thirteen de thirty."
+    },
+    "pedir-no-cafe": {
+      "title": "Ler o cardápio e pedir no café",
+      "objective": "Encontre um item e seu preço no cardápio e faça um pedido curto."
+    },
+    "there-presente": {
+      "title": "O que existe agora",
+      "objective": "Diga o que há em um lugar e faça perguntas com there is e there are."
+    },
+    "horarios-e-lugares": {
+      "title": "Perguntar onde e combinar um horário",
+      "objective": "Pergunte onde fica um lugar e combine uma hora para se encontrar."
+    },
+    "there-passado": {
+      "title": "O que existia antes",
+      "objective": "Descreva o que havia antes e compare com o que existe agora."
+    },
+    "numeros-centenas-a-milhao": {
+      "title": "Centenas a 1 milhão",
+      "objective": "Escreva números por extenso em preços, quantidades e relatórios até um milhão."
+    },
+    "desafio-a1": {
+      "title": "Desafio A1 · Inscrição na aula de arte",
+      "objective": "Identifique as informações pedidas na recepção e preencha um perfil curto em inglês."
+    },
+    "frases-no-passado": {
+      "title": "Frases no passado",
+      "objective": "Relate uma ação que terminou e transforme a frase em negativa e pergunta com did."
+    },
+    "experiencias-have-been": {
+      "title": "Experiências com have been",
+      "objective": "Pergunte sobre visitas e conte suas experiências com been to, ever e never."
+    },
+    "contar-um-imprevisto": {
+      "title": "Contar o que aconteceu",
+      "objective": "Relate um imprevisto em ordem e explique por que ele afetou seu dia."
+    },
+    "frases-no-futuro": {
+      "title": "Frases no futuro",
+      "objective": "Use will para escrever uma decisão, uma negativa e uma pergunta sobre o futuro."
+    },
+    "responder-a-um-convite": {
+      "title": "Confirmar ou recusar um convite",
+      "objective": "Responda a um convite com uma confirmação ou uma alternativa de horário."
+    },
+    "ler-instrucoes-e-confirmar": {
+      "title": "Ler instruções e confirmar presença",
+      "objective": "Localize a hora, o local e o item pedido em um aviso e confirme que vai levar o necessário."
+    },
+    "pronomes-reflexivos": {
+      "title": "Pronomes reflexivos",
+      "objective": "Use myself, herself e formas relacionadas para indicar quando alguém age sobre si ou faz algo sem ajuda."
+    },
+    "comparar-opcoes": {
+      "title": "Comparar duas opções",
+      "objective": "Compare duas opções de transporte e explique qual atende ao que você precisa."
+    },
+    "pedir-ajuda-e-explicar-um-problema": {
+      "title": "Pedir ajuda e explicar um problema",
+      "objective": "Explique um problema no balcão de atendimento e faça um pedido específico."
+    },
+    "desafio-a2": {
+      "title": "Desafio A2 · Um encontro no museu",
+      "objective": "Compare horários, entenda um recado e responda ao convite combinando o encontro."
+    },
+    "b1-ler-aviso-atraso": {
+      "title": "Entender um aviso de atraso",
+      "objective": "Localizar em um aviso o que mudou, o motivo e o que fazer em seguida."
+    },
+    "b1-relatar-imprevisto": {
+      "title": "Explicar um imprevisto na viagem",
+      "objective": "Relatar em ordem o que aconteceu, o efeito no plano e a ação já tomada."
+    },
+    "b1-propor-alternativa": {
+      "title": "Propor uma alternativa de viagem",
+      "objective": "Comparar alternativas em um plano de viagem e justificar uma sugestão."
+    },
+    "b1-contar-historia": {
+      "title": "Contar uma história breve",
+      "objective": "Organizar um relato curto, distinguindo o contexto, o imprevisto e o desfecho."
+    },
+    "b1-expressar-opiniao": {
+      "title": "Dar uma opinião com motivo",
+      "objective": "Identificar dois pontos de vista e expressar uma opinião com uma justificativa."
+    },
+    "b1-recomendar-lugar": {
+      "title": "Recomendar um lugar para alguém",
+      "objective": "Usar avaliações e preferências para recomendar uma opção com uma ressalva."
+    },
+    "b1-atualizar-andamento": {
+      "title": "Dar uma atualização de andamento",
+      "objective": "Dizer o que já foi feito, o que falta e qual é o próximo passo."
+    },
+    "b1-pedir-esclarecimento": {
+      "title": "Pedir um esclarecimento por escrito",
+      "objective": "Identificar uma ambiguidade em uma mensagem de trabalho e fazer uma pergunta específica."
+    },
+    "b1-resumir-reuniao": {
+      "title": "Resumir uma reunião curta",
+      "objective": "Distinguir decisões de pendências e registrar quem vai fazer o quê e quando."
+    },
+    "desafio-b1": {
+      "title": "Desafio B1 — Reorganizar uma viagem",
+      "objective": "Integrar um aviso e uma atualização falada para propor uma solução de viagem com justificativa."
+    },
+    "b2-distinguir-evidencia": {
+      "title": "Distinguir evidência de opinião",
+      "objective": "Avaliar se um dado sustenta uma afirmação e apontar uma limitação da evidência."
+    },
+    "b2-comparar-propostas": {
+      "title": "Comparar propostas com critérios",
+      "objective": "Comparar custos, benefícios e restrições de duas propostas antes de recomendar uma delas."
+    },
+    "b2-reconhecer-contra-argumento": {
+      "title": "Responder a um contra-argumento",
+      "objective": "Identificar uma objeção relevante e responder reconhecendo o que ela demonstra."
+    },
+    "b2-negociar-prazo": {
+      "title": "Negociar um prazo com entregas parciais",
+      "objective": "Negociar uma alternativa quando duas partes precisam de datas diferentes."
+    },
+    "b2-propor-concessao": {
+      "title": "Fazer uma concessão com condição",
+      "objective": "Propor uma concessão que preserve um requisito importante para o acordo."
+    },
+    "b2-confirmar-acordo": {
+      "title": "Confirmar um acordo e uma pendência",
+      "objective": "Registrar de forma precisa acordos, condições e pendências após uma negociação."
+    },
+    "b2-explicar-causa": {
+      "title": "Explicar um problema técnico com precisão",
+      "objective": "Distinguir observação, hipótese e evidência ao comunicar um problema técnico."
+    },
+    "b2-comparar-dados": {
+      "title": "Apresentar dados com contexto",
+      "objective": "Comparar medidas técnicas e explicar o que muda quando olhamos o conjunto ou os casos extremos."
+    },
+    "b2-recomendar-solucao": {
+      "title": "Recomendar uma solução técnica",
+      "objective": "Justificar uma recomendação técnica considerando um risco e uma forma de verificação."
+    },
+    "desafio-b2": {
+      "title": "Desafio B2 — Defender uma recomendação",
+      "objective": "Comparar duas propostas com base em evidências e defender uma escolha que trate a principal objeção."
+    },
+    "c1-inferir-ressalvas": {
+      "title": "Inferir ressalvas em uma proposta",
+      "objective": "Identificar uma objeção implícita e formular uma recomendação condicional."
+    },
+    "c1-ajustar-registro": {
+      "title": "Ajustar o registro ao público",
+      "objective": "Apresentar a mesma atualização a públicos diferentes com foco e tom adequados."
+    },
+    "c1-sintetizar-fontes": {
+      "title": "Reunir informações de fontes diferentes",
+      "objective": "Sintetizar informações complementares, deixando claro o que cada fonte estabelece."
+    },
+    "c1-resumo-executivo": {
+      "title": "Escrever um resumo para decisão",
+      "objective": "Selecionar dados de um relatório e de um áudio para recomendar uma decisão."
+    },
+    "c1-discordar-com-tato": {
+      "title": "Discordar com tato",
+      "objective": "Responder a uma proposta contestando a conclusão e reconhecendo a preocupação de quem a fez."
+    },
+    "c1-comunicar-decisoes": {
+      "title": "Comunicar uma decisão difícil",
+      "objective": "Explicar uma decisão definitiva e indicar uma solução viável para quem será afetado."
+    },
+    "desafio-c1": {
+      "title": "Desafio C1 · Resumir uma decisão de serviço",
+      "objective": "Sintetizar um relatório e um briefing e adaptar a comunicação para a direção e para usuários."
+    },
+    "c2-interpretar-ironia": {
+      "title": "Ler ironia e duplo sentido",
+      "objective": "Sustentar uma interpretação de ironia e preservar sua implicação ao mudar de registro."
+    },
+    "c2-esclarecer-ambiguidade": {
+      "title": "Esclarecer ambiguidades de escopo",
+      "objective": "Separar leituras plausíveis de uma cláusula e reescrevê-la para o leitor agir com segurança."
+    },
+    "c2-conciliar-fontes": {
+      "title": "Conciliar perspectivas divergentes",
+      "objective": "Explicar por que duas fontes divergem e construir uma síntese que conserve as duas perspectivas."
+    },
+    "c2-avaliar-evidencias": {
+      "title": "Pesar evidências em conflito",
+      "objective": "Avaliar alegações concorrentes distinguindo unidade, momento e limites da medição."
+    },
+    "c2-adaptar-voz": {
+      "title": "Adaptar voz e ponto de vista",
+      "objective": "Reconhecer como a voz narrativa constrói uma posição e adaptar seu efeito a outro gênero."
+    },
+    "c2-transpor-generos": {
+      "title": "Transpor a mesma informação entre gêneros",
+      "objective": "Reorganizar a mesma informação para uma justificativa escrita e uma atualização oral."
+    },
+    "desafio-c2": {
+      "title": "Desafio C2 · Integrar fontes e adaptar a síntese",
+      "objective": "Conciliar critérios de sucesso concorrentes e comunicar uma recomendação a públicos diferentes."
+    }
+  }
+}

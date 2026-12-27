@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "desafio-b2",
+  "title": "Desafio B2 — Defender uma recomendação",
+  "level": "B2",
+  "objective": "Comparar duas propostas com base em evidências e defender uma escolha que trate a principal objeção.",
+  "explanation": "Leia o relatório e anote a prioridade do conselho, o grupo coberto pela amostra e os critérios de custo e horário. Ouça a coordenadora para identificar a demanda que a amostra deixa de fora e os efeitos que ela pede para acompanhar.\n\nNo parecer, compare as propostas sob a mesma prioridade. Defenda uma escolha, reconheça a objeção mais forte e descreva quais resultados fariam você rever a decisão. No relato oral, use uma frase por ideia e cite um dado que sustente seu argumento.",
+  "vocabulary": [
+    {
+      "en": "coverage",
+      "pt": "cobertura",
+      "category": "noun"
+    },
+    {
+      "en": "estimate",
+      "pt": "estimativa",
+      "category": "noun"
+    },
+    {
+      "en": "peak",
+      "pt": "pico",
+      "category": "noun"
+    },
+    {
+      "en": "weigh up",
+      "pt": "ponderar",
+      "category": "verb"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The evening option covers more hours, whereas the afternoon option targets a known peak.",
+      "pt": "A opção noturna cobre mais horas, ao passo que a opção da tarde atende a um pico conhecido."
+    },
+    {
+      "en": "The trial would let us test an assumption before spending more of the budget.",
+      "pt": "O teste permitiria verificar uma hipótese antes de usar mais do orçamento."
+    }
+  ],
+  "materials": [
+    {
+      "id": "relatorio-atendimento",
+      "title": "Two proposals for reducing long waits",
+      "kind": "reading",
+      "paragraphs": [
+        "A six-week sample showed that waiting times peaked between 3 and 5 p.m. on weekdays. Of 260 customers who took more than ten minutes to reach an adviser, 170 called during those two hours. The service closes at 6 p.m.",
+        "Proposal A would move one adviser from morning to afternoon, providing extra cover until 5 p.m. at no additional cost. It could increase morning waits. Proposal B would add coverage until 8 p.m. on Tuesdays and Thursdays, at a cost of £180 a week. The team has a budget for a four-week trial of either option.",
+        "The board’s priority is to make fewer people wait longer than ten minutes. It also wants to learn how much demand falls outside existing hours."
+      ],
+      "glossary": [
+        {
+          "en": "extra cover",
+          "pt": "reforço no atendimento"
+        },
+        {
+          "en": "additional cost",
+          "pt": "custo adicional"
+        },
+        {
+          "en": "falls outside",
+          "pt": "fica fora de"
+        }
+      ]
+    },
+    {
+      "id": "recado-coordenacao",
+      "title": "A message from the access coordinator",
+      "kind": "listening",
+      "transcript": [
+        "I agree the afternoon peak is real, but people who can’t call before six aren’t represented in the waiting-time figures. We already receive occasional emails from customers who only become available after work.",
+        "If we try the afternoon shift first, we could ask a simple question on the contact form about preferred times. If we go with the evening option, we should record whether the calls are from people who couldn’t reach us earlier. Either way, check that the number of long waits doesn’t rise in the morning."
+      ],
+      "glossary": [
+        {
+          "en": "represented",
+          "pt": "representadas"
+        },
+        {
+          "en": "preferred times",
+          "pt": "horários de preferência"
+        },
+        {
+          "en": "either way",
+          "pt": "em qualquer dos casos"
+        }
+      ],
+      "audio": "media/desafio-b2-recado-coordenacao.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "comparar-evidencia",
+      "type": "choice",
+      "prompt": "O que os dados e o áudio permitem dizer juntos?",
+      "options": [
+        "O período das 15h às 17h concentra a maioria das esperas longas observadas, e os dados pouco dizem sobre a demanda após as 18h.",
+        "A demanda noturna é nula porque nenhum tempo de espera foi registrado depois das 18h.",
+        "A opção noturna não cabe no orçamento do teste."
+      ],
+      "correctAnswer": "O período das 15h às 17h concentra a maioria das esperas longas observadas, e os dados pouco dizem sobre a demanda após as 18h.",
+      "feedback": "Os dados mostram o pico entre as 15h e as 17h. Como o serviço fecha às 18h, a demanda posterior exige outra coleta.",
+      "materialIds": [
+        "relatorio-atendimento",
+        "recado-coordenacao"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "relacionar-proposta-risco",
+      "type": "choice",
+      "prompt": "Qual risco faz sentido acompanhar ao transferir um atendente da manhã para a tarde?",
+      "options": [
+        "O aumento do valor semanal da proposta A.",
+        "A queda de demanda em todos os turnos.",
+        "O aumento das esperas longas pela manhã."
+      ],
+      "correctAnswer": "O aumento das esperas longas pela manhã.",
+      "feedback": "A transferência fortalece a tarde, mas diminui a cobertura da manhã. Por isso, os dois períodos precisam ser observados.",
+      "materialIds": [
+        "relatorio-atendimento",
+        "recado-coordenacao"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "redigir-recomendacao",
+      "type": "writing",
+      "prompt": "Escreva um parecer de um ou dois parágrafos para o conselho. Compare as duas propostas, escolha uma para o teste de quatro semanas e indique como verificar a principal limitação de sua escolha.",
+      "modelAnswer": "I recommend Proposal A for the four-week trial. Moving one adviser to the afternoon targets the period when 170 of the 260 recorded long waits occurred, at no extra cost. Proposal B could reveal demand after work, but it is unlikely to relieve the weekday afternoon peak directly.\n\nDuring the trial, we should count waits over ten minutes in both the morning and afternoon. To address the access coordinator’s concern, I’d also add a question about preferred calling times to the contact form. If morning waits rise or many customers ask for evening access, the board should reconsider how it allocates staff.",
+      "criteria": [
+        "Comparei as propostas segundo a mesma prioridade.",
+        "Usei dados do relatório e a ressalva do áudio.",
+        "Indiquei medidas para observar benefícios e riscos."
+      ],
+      "materialIds": [
+        "relatorio-atendimento",
+        "recado-coordenacao"
+      ]
+    },
+    {
+      "id": "defender-recomendacao",
+      "type": "speaking",
+      "prompt": "Apresente sua recomendação em voz alta em cerca de um minuto. Reconheça o melhor argumento a favor da outra proposta e diga em que condições mudaria de decisão.",
+      "modelAnswer": "I’d test Proposal A first, because most recorded long waits occurred in the afternoon. The strongest point in favour of evening coverage is that our figures tell us nothing about people who can only call after six. I’d collect information about preferred times while monitoring morning and afternoon waits. If the survey shows substantial evening demand, I’d support testing the evening slot next.",
+      "criteria": [
+        "Apresentei uma posição e uma razão direta.",
+        "Reconheci o ponto mais forte da proposta alternativa.",
+        "Indiquei uma condição concreta para rever a decisão."
+      ],
+      "materialIds": [
+        "relatorio-atendimento",
+        "recado-coordenacao"
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Defenda a escolha sem perder a ressalva",
+    "description": "Conecte os números do relatório à preocupação levantada na escuta.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Evidência",
+        "rule": "Use o dado que se relaciona melhor com a prioridade da decisão.",
+        "examples": [
+          {
+            "en": "Most recorded delays happened in the same two-hour window.",
+            "pt": "A maioria dos atrasos registrados ocorreu no mesmo intervalo de duas horas."
+          }
+        ]
+      },
+      {
+        "label": "Objeção",
+        "rule": "Identifique uma limitação real para a opção que você defende.",
+        "examples": [
+          {
+            "en": "Admittedly, the survey did not cover evening demand.",
+            "pt": "Reconheço que a pesquisa não abrangeu a demanda noturna."
+          }
+        ]
+      },
+      {
+        "label": "Verificação",
+        "rule": "Diga o que medirá e em qual cenário mudaria o plano.",
+        "examples": [
+          {
+            "en": "If evening demand turns out to be high, we should test later opening.",
+            "pt": "Se a demanda noturna for alta, devemos testar a abertura até mais tarde."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Quais partes tornam uma recomendação convincente para quem discorda?",
+      "answer": "Um dado ligado à prioridade, a objeção legítima e uma condição concreta para rever a escolha."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "advantages-disadvantages",
+      "title": "Discussing advantages and disadvantages",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b2/discussing-advantages-disadvantages",
+      "focus": "Observe como apresentar as vantagens e responder a uma objeção sem interromper a comparação."
+    },
+    {
+      "id": "misleading-statistics",
+      "title": "How statistics can be misleading",
+      "source": "TED-Ed",
+      "language": "Em inglês",
+      "url": "https://www.ted.com/talks/mark_liddell_how_statistics_can_be_misleading",
+      "focus": "Relacione o exemplo do vídeo à necessidade de saber quem aparece nos números antes de recomendar uma mudança."
+    }
+  ]
+}

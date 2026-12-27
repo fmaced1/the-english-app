@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-negociar-prazo",
+  "title": "Negociar um prazo com entregas parciais",
+  "level": "B2",
+  "objective": "Negociar uma alternativa quando duas partes precisam de datas diferentes.",
+  "explanation": "Na ligação entre Ava e Sol, diferencie a necessidade do conselho na terça da data em que os números podem ser aprovados. Liste o que cada parte já consegue entregar e o que ainda exige conferência.\n\nProponha uma entrega parcial com Would it work if we sent …? e indique data, conteúdo e limites. Feche com a data do relatório completo e uma pergunta de confirmação para verificar se o plano atende à reunião.",
+  "vocabulary": [
+    {
+      "en": "deadline",
+      "pt": "prazo",
+      "category": "noun"
+    },
+    {
+      "en": "bring forward",
+      "pt": "antecipar",
+      "category": "verb"
+    },
+    {
+      "en": "sign off on",
+      "pt": "aprovar formalmente",
+      "category": "verb"
+    },
+    {
+      "en": "would it work if",
+      "pt": "funcionaria se",
+      "category": "expression"
+    }
+  ],
+  "examples": [
+    {
+      "en": "Would it work if we sent the summary on Monday?",
+      "pt": "Funcionaria se enviássemos o resumo na segunda-feira?"
+    },
+    {
+      "en": "The detailed figures will still need to be checked.",
+      "pt": "Os números detalhados ainda precisarão ser conferidos."
+    }
+  ],
+  "materials": [
+    {
+      "id": "pedido-prazo",
+      "title": "A call about the review date",
+      "kind": "listening",
+      "transcript": [
+        "Ava: The board wants something to discuss on Tuesday morning. We originally agreed on Thursday for the final report, but would it be possible to bring that forward?",
+        "Sol: We can finish the executive summary by Monday afternoon. The detailed figures won’t be signed off until Wednesday, and we need a full day to check the report after that.",
+        "Ava: The board mostly needs the recommendations and an estimate of the cost. They don’t need the appendix on Tuesday if you can make clear which numbers are provisional."
+      ],
+      "glossary": [
+        {
+          "en": "bring that forward",
+          "pt": "antecipar esse prazo"
+        },
+        {
+          "en": "executive summary",
+          "pt": "resumo executivo"
+        },
+        {
+          "en": "provisional",
+          "pt": "provisório"
+        }
+      ],
+      "audio": "media/b2-negociar-prazo-pedido-prazo.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "negociar-entregavel",
+      "type": "choice",
+      "prompt": "Qual proposta atende ao pedido de Ava sem prometer números definitivos cedo demais?",
+      "options": [
+        "Entregar o relatório final na segunda sem conferência.",
+        "Enviar apenas o apêndice na terça.",
+        "Enviar o resumo na segunda e sinalizar estimativas como provisórias."
+      ],
+      "correctAnswer": "Enviar o resumo na segunda e sinalizar estimativas como provisórias.",
+      "feedback": "O conselho precisa de recomendações e estimativas para terça. O resumo está viável na segunda, e os números definitivos dependem de conferência.",
+      "materialIds": [
+        "pedido-prazo"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com o modal que abre a proposta hipotética.",
+      "sentence": "___ it work if we sent a summary first?",
+      "acceptedAnswers": [
+        "would"
+      ],
+      "feedback": "Would it work if apresenta uma alternativa para a outra pessoa avaliar. A hipótese pode usar o passado, como if we sent.",
+      "skillId": "sondar-com-would"
+    },
+    {
+      "id": "oferecer-alternativa",
+      "type": "speaking",
+      "prompt": "Responda como Sol. Ofereça um plano em duas entregas, explique o que ainda exige validação e peça a confirmação de Ava.",
+      "modelAnswer": "Would it work if we sent the executive summary on Monday afternoon? It can include recommendations and provisional cost estimates for the board. We’ll have the figures checked on Wednesday and can send the complete report on Thursday as agreed. Does that give you enough for Tuesday’s meeting?",
+      "criteria": [
+        "Separei entregas e datas.",
+        "Expliquei quais números estão provisórios.",
+        "Convidei a outra pessoa a confirmar a proposta."
+      ],
+      "materialIds": [
+        "pedido-prazo"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "sondar-com-would",
+      "title": "Sondar uma alternativa com Would it work if",
+      "hint": "Use o modal que abre uma pergunta hipotética de trabalho.",
+      "feedback": "Would it work if apresenta uma alternativa para a outra pessoa avaliar. A hipótese pode usar o passado, como if we sent.",
+      "example": {
+        "en": "Would it work if we sent the summary on Monday?",
+        "pt": "Funcionaria se enviássemos o resumo na segunda-feira?"
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Use a mesma construção para propor outro horário.",
+          "sentence": "___ it work if we moved the call to Thursday?",
+          "acceptedAnswers": [
+            "would"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete a abertura da alternativa, com o modal que começa com w.",
+          "sentence": "___ it work if we shared a preview today?",
+          "acceptedAnswers": [
+            "would"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Negociar duas entregas",
+    "description": "Divida o prazo pela necessidade de quem recebe e pelo tempo de validação.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Necessidade",
+        "rule": "Descubra o que a outra parte precisa ter à mão e quando.",
+        "examples": [
+          {
+            "en": "What does the panel need by Tuesday?",
+            "pt": "De que o painel precisa até terça-feira?"
+          }
+        ]
+      },
+      {
+        "label": "Entrega parcial",
+        "rule": "Proponha data e conteúdo viáveis com Would it work if.",
+        "examples": [
+          {
+            "en": "Would it work if we sent a provisional summary tomorrow?",
+            "pt": "Funcionaria se enviássemos um resumo provisório amanhã?"
+          }
+        ]
+      },
+      {
+        "label": "Entrega final",
+        "rule": "Separe a confirmação do resumo do prazo para a versão completa.",
+        "examples": [
+          {
+            "en": "We can send the approved version on Friday. Would that work for you?",
+            "pt": "Podemos enviar a versão aprovada na sexta-feira. Isso funcionaria para você?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como abrir uma contraproposta para enviar um resumo primeiro?",
+      "answer": "Would it work if we sent a summary first?"
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "negotiations",
+      "title": "Business English Ep3: Negotiations",
+      "source": "ABC Education",
+      "language": "Em inglês",
+      "url": "https://www.abc.net.au/education/learn-english/business-english-ep3-negotiations/101876884",
+      "focus": "Na segunda conversa, observe como a equipe explica o prazo, apresenta uma contraproposta e identifica a contrapartida."
+    },
+    {
+      "id": "negotiating-in-english",
+      "title": "How to Negotiate in English",
+      "source": "Oxford Online English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=-3mFnAk9sbw",
+      "focus": "Preste atenção em como as partes negociam a partir de limites reais e sondam uma alternativa antes de confirmar."
+    }
+  ]
+}

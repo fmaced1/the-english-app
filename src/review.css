@@ -1,0 +1,33 @@
+.review-due {
+  margin-top: var(--space-3);
+  color: var(--muted);
+  font-size: .93rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.review-hint {
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-inline-start: 2px solid var(--accent);
+  background: var(--field);
+  line-height: 1.6;
+}
+
+.review-form .button[aria-disabled="true"] { border-color: var(--line); background: transparent; color: var(--muted); cursor: default; }
+.review-list { padding: 0; list-style: none; }
+.review-list li {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 0;
+  font-size: .91rem;
+  overflow-wrap: anywhere;
+}
+.review-list li + li { border-top: 1px solid var(--line); }
+.review-list small { display: block; margin-top: 2px; color: var(--muted); font-size: .8rem; }
+.due-day { flex: none; text-align: end; }
+.review-scores li { display: grid; grid-template-columns: auto minmax(30px, 1fr) auto; }
+

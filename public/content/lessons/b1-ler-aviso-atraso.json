@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-ler-aviso-atraso",
+  "title": "Entender um aviso de atraso",
+  "level": "B1",
+  "objective": "Localizar em um aviso o que mudou, o motivo e o que fazer em seguida.",
+  "explanation": "Leia o aviso da estação em duas passagens. Primeiro, identifique o destino e a partida original para saber a qual trem o aviso se refere. Depois, procure will now para localizar o novo horário e from … to … para descobrir a nova plataforma.\n\nDue to introduz a causa, como um problema de sinalização. Procure também a instrução para passageiros com urgência e destaque onde embarcar e qual bilhete apresentar. Em uma mensagem a outra pessoa, comece pela mudança que afeta o trajeto dela.",
+  "vocabulary": [
+    {
+      "en": "departure",
+      "pt": "partida",
+      "category": "noun"
+    },
+    {
+      "en": "due to",
+      "pt": "devido a",
+      "category": "expression"
+    },
+    {
+      "en": "instead",
+      "pt": "em vez disso",
+      "category": "adverb"
+    },
+    {
+      "en": "replacement bus",
+      "pt": "ônibus substituto",
+      "category": "noun"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The train is delayed due to a signal problem.",
+      "pt": "O trem está atrasado devido a um problema de sinalização."
+    },
+    {
+      "en": "Take the replacement bus instead.",
+      "pt": "Pegue o ônibus substituto."
+    }
+  ],
+  "materials": [
+    {
+      "id": "aviso-estacao",
+      "title": "Service update at Eastbank Station",
+      "kind": "reading",
+      "paragraphs": [
+        "The 14:20 train to Northgate will now leave Eastbank at 15:05 due to a signal problem. The departure platform has changed from 2 to 4.",
+        "If you need to reach Northgate before 16:00, take the replacement bus from the station entrance at 14:35. Show your train ticket when you get on. Passengers who can wait should check the screens for further updates."
+      ],
+      "glossary": [
+        {
+          "en": "signal problem",
+          "pt": "problema de sinalização"
+        },
+        {
+          "en": "platform",
+          "pt": "plataforma"
+        },
+        {
+          "en": "further updates",
+          "pt": "novas atualizações"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "encontrar-alternativa",
+      "type": "choice",
+      "prompt": "O que uma pessoa que precisa chegar antes das 16h deve fazer?",
+      "options": [
+        "Pegar o ônibus das 14h35 na entrada.",
+        "Esperar na plataforma 2.",
+        "Comprar outra passagem para o trem."
+      ],
+      "correctAnswer": "Pegar o ônibus das 14h35 na entrada.",
+      "feedback": "O aviso indica ônibus na entrada às 14h35 e diz que a passagem do trem é aceita.",
+      "materialIds": [
+        "aviso-estacao"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com a expressão equivalente a “devido a”.",
+      "sentence": "The boat is late ___ fog.",
+      "acceptedAnswers": [
+        "due to"
+      ],
+      "feedback": "Use due to antes de um substantivo que indica a causa, como a signal problem.",
+      "skillId": "indicar-causa"
+    },
+    {
+      "id": "avisar-colega",
+      "type": "writing",
+      "prompt": "Escreva duas ou três frases em inglês para uma amiga que precisa estar em Northgate antes das 16h. Explique a mudança no trem e indique o que fazer com a passagem.",
+      "modelAnswer": "The 14:20 train is delayed and will now leave at 15:05 from platform 4. Take the 14:35 replacement bus from the station entrance instead. You can use your train ticket on the bus.",
+      "criteria": [
+        "Informei o novo horário do trem.",
+        "Indiquei horário e local do ônibus.",
+        "Expliquei o uso da passagem."
+      ],
+      "materialIds": [
+        "aviso-estacao"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "indicar-causa",
+      "title": "Indicar a causa de uma alteração",
+      "hint": "A expressão tem duas palavras e termina em to.",
+      "feedback": "Use due to antes de um substantivo que indica a causa, como a signal problem.",
+      "example": {
+        "en": "The train is delayed due to a signal problem.",
+        "pt": "O trem está atrasado devido a um problema de sinalização."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Explique a causa usando a mesma expressão de duas palavras.",
+          "sentence": "The flight was delayed ___ strong winds.",
+          "acceptedAnswers": [
+            "due to"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete com a expressão que significa “por causa da manutenção”.",
+          "sentence": "The platform is closed ___ maintenance.",
+          "acceptedAnswers": [
+            "due to"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Do aviso à decisão",
+    "description": "Classifique os detalhes de um aviso antes de passá-los adiante.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Identifique o serviço",
+        "rule": "Use o destino e o horário original como referência.",
+        "examples": [
+          {
+            "en": "The 8:10 train to Bayford is delayed.",
+            "pt": "O trem das 8h10 para Bayford está atrasado."
+          }
+        ]
+      },
+      {
+        "label": "Localize a mudança",
+        "rule": "Will now aponta para a informação que vale daqui em diante.",
+        "examples": [
+          {
+            "en": "It will now leave at 8:40 from platform 3.",
+            "pt": "Ele vai sair agora às 8h40 da plataforma 3."
+          }
+        ]
+      },
+      {
+        "label": "Encontre a próxima ação",
+        "rule": "Procure um verbo de instrução, como check, show ou take.",
+        "examples": [
+          {
+            "en": "Take the replacement bus if you need to leave now.",
+            "pt": "Pegue o ônibus substituto se precisar sair agora."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que expressão sinaliza o novo horário?",
+      "answer": "Will now leave. Depois dela costuma vir o horário atualizado."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "train-station",
+      "title": "Problems at the train station",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/skills/speaking/b1-speaking/problems-train-station",
+      "focus": "Observe como Makayla confirma partida, chegada, plataforma e validade do bilhete depois de perder o trem."
+    }
+  ]
+}

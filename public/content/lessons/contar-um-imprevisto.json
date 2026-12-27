@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "contar-um-imprevisto",
+  "title": "Contar o que aconteceu",
+  "level": "A2",
+  "objective": "Relate um imprevisto em ordem e explique por que ele afetou seu dia.",
+  "explanation": "1. Diga quando aconteceu e dê a notícia principal. Use o passado simples para as ações terminadas. Em relatos desse tipo, miss vira missed e walk vira walked. Take vira took e get vira got.\n\n2. Monte a sequência. First aponta o primeiro passo e then indica o que veio depois. Em um relato curto, comece pelo imprevisto e use then para avançar até a reação ou a chegada.\n\n3. Para explicar, escolha o conector pela informação que vem depois. Use because antes da causa e so antes da consequência. No recado de Ben, separe o acontecimento que provocou o atraso do que ele fez para chegar à aula.",
+  "infographic": {
+    "title": "Do imprevisto ao resultado",
+    "description": "Organize o recado em três partes e mostre a ligação entre elas.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Diga o que aconteceu",
+        "labelLanguage": "pt-BR",
+        "rule": "Use o passado simples para apresentar o problema.",
+        "examples": [
+          {
+            "en": "This morning, I lost my keys.",
+            "pt": "Hoje de manhã, perdi minhas chaves."
+          }
+        ]
+      },
+      {
+        "label": "Ligue à reação",
+        "labelLanguage": "pt-BR",
+        "rule": "Use so antes da reação. Se você começar pela reação, use because antes do motivo.",
+        "examples": [
+          {
+            "en": "I lost my keys, so I called my sister.",
+            "pt": "Perdi minhas chaves, por isso liguei para minha irmã."
+          }
+        ]
+      },
+      {
+        "label": "Avance até o desfecho",
+        "labelLanguage": "pt-BR",
+        "rule": "Use then para indicar o passo seguinte e dizer como terminou.",
+        "examples": [
+          {
+            "en": "Then she came home and opened the door.",
+            "pt": "Depois, ela veio para casa e abriu a porta."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Qual conector introduz a causa em I called my sister ___ I lost my keys?",
+      "answer": "I called my sister because I lost my keys."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "past-simple-bbc",
+      "title": "Passado simples para relatar ações concluídas",
+      "source": "BBC Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=PgsG98vByiw",
+      "focus": "Veja de 0:28 a 3:20 para comparar formas regulares e irregulares usadas em relatos."
+    },
+    {
+      "id": "showing-interest-british-council",
+      "title": "Acompanhar o relato de um imprevisto",
+      "source": "British Council LearnEnglish",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a2/showing-interest",
+      "focus": "Escute o relato de Bob e identifique o primeiro problema e o que aconteceu depois."
+    }
+  ],
+  "vocabulary": [
+    { "en": "miss the bus", "pt": "perder o ônibus", "category": "expression" },
+    { "en": "get there", "pt": "chegar lá", "category": "expression" },
+    { "en": "then", "pt": "depois", "category": "adverb" },
+    { "en": "so", "pt": "por isso, então", "category": "conjunção" }
+  ],
+  "examples": [
+    { "en": "First, I called a friend. Then I walked to the station.", "pt": "Primeiro, liguei para uma pessoa amiga. Depois, fui a pé até a estação.", "context": "Você conta duas ações em sequência." },
+    { "en": "I was late because my bus broke down.", "pt": "Cheguei atrasado porque meu ônibus quebrou.", "context": "Você explica o motivo de um atraso." },
+    { "en": "It started to rain, so I went home.", "pt": "Começou a chover, por isso fui para casa.", "context": "Você liga o que aconteceu à sua decisão." }
+  ],
+  "materials": [
+    {
+      "id": "recado-do-ben",
+      "title": "Late for class",
+      "kind": "listening",
+      "transcript": ["Hi, Ana. Sorry I was late this morning. I missed the bus, so I walked to the station.", "Then I took the train. I got to class at nine thirty."],
+      "translation": ["Oi, Ana. Desculpa pelo atraso hoje de manhã. Perdi o ônibus, por isso fui a pé até a estação.", "Depois, peguei o trem. Cheguei à aula às nove e meia."],
+      "audio": "media/contar-um-imprevisto-recado-do-ben.wav"
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "consequencia-com-so",
+      "title": "Ligar um imprevisto à sua consequência",
+      "hint": "Procure a palavra curta em inglês que corresponde a por isso.",
+      "feedback": "Use so para introduzir o resultado da primeira ideia.",
+      "example": { "en": "The shop was closed, so I went home.", "pt": "A loja estava fechada, por isso fui para casa." },
+      "variants": [
+        { "id": "queda-de-internet", "prompt": "Complete a ideia com o equivalente de «por isso». Digite uma palavra.", "sentence": "The internet went down, ___ I called the office.", "acceptedAnswers": ["so"] },
+        { "id": "perdeu-a-chave", "prompt": "Complete a ideia com o equivalente de «por isso». Digite uma palavra.", "sentence": "I lost my key, ___ I waited outside.", "acceptedAnswers": ["so"] }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "encontrar-a-primeira-reacao",
+      "type": "choice",
+      "prompt": "Ouça o recado. O que a pessoa fez logo depois de perder o ônibus?",
+      "materialIds": ["recado-do-ben"],
+      "options": ["Took the train", "Walked to the station", "Went back home"],
+      "correctAnswer": "Walked to the station",
+      "feedback": "A pessoa diz I missed the bus, so I walked to the station. Só depois ela pegou o trem."
+    },
+    {
+      "id": "ligar-o-motivo-ao-resultado",
+      "type": "text",
+      "prompt": "Complete a ideia com o equivalente de «por isso». Digite uma palavra.",
+      "sentence": "My bike had a flat tire, ___ I took the bus.",
+      "acceptedAnswers": ["so"],
+      "skillId": "consequencia-com-so",
+      "feedback": "O pneu furado foi o problema. So apresenta a consequência: pegar o ônibus."
+    },
+    {
+      "id": "explicar-um-atraso",
+      "type": "speaking",
+      "prompt": "Deixe um recado em inglês para uma colega. Você perdeu o ônibus, foi a pé até a estação e chegou à aula às dez. Conte em duas ou três frases o que aconteceu.",
+      "modelAnswer": "Hi! I missed the bus, so I walked to the station. Then I took the train. I got to class at ten.",
+      "criteria": ["Usei o passado para contar o que aconteceu.", "Indiquei o problema e organizei os acontecimentos em ordem.", "Disse a hora em que cheguei."]
+    }
+  ]
+}

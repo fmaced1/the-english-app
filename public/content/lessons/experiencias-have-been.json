@@ -1,0 +1,507 @@
+{
+  "schemaVersion": 1,
+  "id": "experiencias-have-been",
+  "title": "Experiências com have been",
+  "level": "A2",
+  "objective": "Pergunte sobre visitas e conte suas experiências com been to, ever e never.",
+  "explanation": "Para dizer que já visitou um lugar em algum momento da vida, use have been to. Para he, she e it, use has been to. Para perguntar se a pessoa já esteve lá, coloque Have ou Has antes do sujeito e ever antes de been.\n\nUse never depois de have ou has para dizer que nunca esteve em um lugar. Se disser exatamente quando aconteceu uma visita terminada, use o passado simples, como I went there last year.",
+  "infographic": {
+    "title": "Conte, pergunte e responda",
+    "description": "Use been to com um lugar visitado. Ever e never mudam a finalidade da frase.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Experiência",
+        "rule": "Sujeito + have ou has + been to.",
+        "examples": [
+          {
+            "en": "I've been to London.",
+            "pt": "Já estive em Londres."
+          }
+        ]
+      },
+      {
+        "label": "Pergunta com ever",
+        "rule": "Have ou has antes do sujeito. Ever antes de been.",
+        "examples": [
+          {
+            "en": "Have you ever been to London?",
+            "pt": "Você já esteve em Londres?"
+          }
+        ]
+      },
+      {
+        "label": "Resposta com never",
+        "rule": "Never entre have ou has e been.",
+        "examples": [
+          {
+            "en": "I've never been to London.",
+            "pt": "Nunca estive em Londres."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como perguntar se um colega já esteve no Canadá? Como responder que você nunca esteve lá?",
+      "answer": "Have you ever been to Canada? → I've never been to Canada."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "office",
+      "pt": "escritório",
+      "category": "noun",
+      "example": "Have you been to our office?"
+    },
+    {
+      "en": "last year",
+      "pt": "no ano passado",
+      "category": "expression",
+      "example": "We went there last year."
+    },
+    {
+      "en": "ever",
+      "pt": "já, alguma vez",
+      "category": "adverb",
+      "example": "Have you ever been there?"
+    },
+    {
+      "en": "never",
+      "pt": "nunca",
+      "category": "adverb",
+      "example": "I've never been there."
+    },
+    {
+      "en": "twice",
+      "pt": "duas vezes",
+      "category": "adverb",
+      "example": "I've been to London twice."
+    },
+    {
+      "en": "conference",
+      "pt": "conferência",
+      "category": "noun",
+      "example": "She's been to that conference."
+    }
+  ],
+  "examples": [
+    {
+      "en": "I've been to Canada twice.",
+      "pt": "Já estive no Canadá duas vezes.",
+      "context": "Você conta uma experiência de viagem em uma conversa.",
+      "audio": "media/experiencias-have-been-exemplo-1.wav"
+    },
+    {
+      "en": "Have you ever been to our office?",
+      "pt": "Você já esteve no nosso escritório?",
+      "context": "Você pergunta a um colega remoto se ele conhece o local.",
+      "audio": "media/experiencias-have-been-exemplo-2.wav"
+    },
+    {
+      "en": "She's never been to London.",
+      "pt": "Ela nunca esteve em Londres.",
+      "context": "Você descreve a experiência de outra pessoa.",
+      "audio": "media/experiencias-have-been-exemplo-3.wav"
+    },
+    {
+      "en": "I went there last year.",
+      "pt": "Fui para lá no ano passado.",
+      "context": "Você informa quando aconteceu uma visita já mencionada.",
+      "audio": "media/experiencias-have-been-exemplo-4.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "experiencias-british-council",
+      "title": "Experiências em uma conversa sobre viagens",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishkids.britishcouncil.org/grammar-vocabulary/grammar-videos/grans-adventures",
+      "focus": "Observe como a personagem pergunta sobre lugares visitados. A página oferece o roteiro."
+    },
+    {
+      "id": "perguntas-esp-experiencia",
+      "title": "Como usar Have you ever…?",
+      "source": "engVid",
+      "language": "Em inglês",
+      "url": "https://www.engvid.com/present-perfect/",
+      "focus": "Veja como formar perguntas sobre experiências, começando pelo exemplo com been to."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "been-experiencia",
+      "title": "Visitas com been to",
+      "hint": "Pense no particípio de be e no auxiliar que combina com o sujeito.",
+      "feedback": "Use have been to ou has been to para uma experiência de visita sem informar a data.",
+      "example": {
+        "en": "She's been to Berlin.",
+        "pt": "Ela já esteve em Berlim."
+      },
+      "variants": [
+        {
+          "id": "visita-ao-museu",
+          "prompt": "Escreva «Já estive naquele museu». Use have been to e that museum.",
+          "acceptedAnswers": [
+            "I have been to that museum.",
+            "I have been to that museum",
+            "I've been to that museum.",
+            "I’ve been to that museum.",
+            "I've been to that museum",
+            "I’ve been to that museum"
+          ]
+        },
+        {
+          "id": "visita-dela-aqui",
+          "prompt": "Escreva «Ela já esteve no nosso escritório». Use been to e our office.",
+          "acceptedAnswers": [
+            "She has been to our office.",
+            "She has been to our office",
+            "She's been to our office.",
+            "She’s been to our office.",
+            "She's been to our office",
+            "She’s been to our office"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "been-pergunta-ever",
+      "title": "Experiências com ever",
+      "hint": "Para perguntar sobre alguma vez na vida, coloque o auxiliar antes do sujeito.",
+      "feedback": "Use Have ou Has antes do sujeito e coloque ever antes de been to.",
+      "example": {
+        "en": "Have you ever been to Paris?",
+        "pt": "Você já esteve em Paris?"
+      },
+      "variants": [
+        {
+          "id": "perguntar-madri",
+          "prompt": "Pergunte «Você já esteve em Madri?». Use ever, been to e Madrid.",
+          "acceptedAnswers": [
+            "Have you ever been to Madrid?",
+            "Have you ever been to Madrid"
+          ]
+        },
+        {
+          "id": "perguntar-roma",
+          "prompt": "Pergunte «Ela já esteve em Roma?». Use ever, been to e Rome.",
+          "acceptedAnswers": [
+            "Has she ever been to Rome?",
+            "Has she ever been to Rome"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "been-negativa-never",
+      "title": "Experiências com never",
+      "hint": "Na afirmação negativa com never, ponha o advérbio entre have ou has e been.",
+      "feedback": "Have never been to e has never been to indicam que a visita nunca aconteceu.",
+      "example": {
+        "en": "I've never been to Scotland.",
+        "pt": "Nunca estive na Escócia."
+      },
+      "variants": [
+        {
+          "id": "nunca-mexico",
+          "prompt": "Escreva «Nunca estive no México». Use never e been to.",
+          "acceptedAnswers": [
+            "I have never been to Mexico.",
+            "I have never been to Mexico",
+            "I've never been to Mexico.",
+            "I’ve never been to Mexico.",
+            "I've never been to Mexico",
+            "I’ve never been to Mexico"
+          ]
+        },
+        {
+          "id": "ela-nunca-em-boston",
+          "prompt": "Escreva «Ela nunca esteve em Boston». Use never e been to.",
+          "acceptedAnswers": [
+            "She has never been to Boston.",
+            "She has never been to Boston",
+            "She's never been to Boston.",
+            "She’s never been to Boston.",
+            "She's never been to Boston",
+            "She’s never been to Boston"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "reconhecer-been",
+      "type": "choice",
+      "prompt": "Indique que a pessoa já visitou Londres.",
+      "sentence": "I have ___ to London.",
+      "options": [
+        "was",
+        "be",
+        "been"
+      ],
+      "correctAnswer": "been",
+      "feedback": "Have pede o particípio been nesse padrão. Have been to indica uma visita.",
+      "study": {
+        "title": "Fale de uma visita",
+        "explanation": "Use have been to para uma experiência de visita. Depois de to, escreva o nome do lugar.",
+        "example": {
+          "parts": [
+            {
+              "label": "Experiência",
+              "en": "I have been to"
+            },
+            {
+              "label": "Lugar",
+              "en": "Lisbon."
+            }
+          ],
+          "pt": "Já estive em Lisboa."
+        },
+        "videoIds": [
+          "experiencias-british-council",
+          "perguntas-esp-experiencia"
+        ]
+      },
+      "skillId": "been-experiencia"
+    },
+    {
+      "id": "reconhecer-ever",
+      "type": "choice",
+      "prompt": "Pergunte se a pessoa já esteve em Dublin alguma vez.",
+      "sentence": "Have you ___ been to Dublin?",
+      "options": [
+        "yesterday",
+        "ever",
+        "never"
+      ],
+      "correctAnswer": "ever",
+      "feedback": "Ever pergunta se a experiência aconteceu alguma vez. Vem entre you e been.",
+      "study": {
+        "title": "Alguma vez na vida",
+        "explanation": "Use ever para perguntar por uma experiência sem situá-la em uma data terminada.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Have you ever"
+            },
+            {
+              "label": "Experiência e lugar",
+              "en": "been to Paris?"
+            }
+          ],
+          "pt": "Você já esteve em Paris?"
+        },
+        "videoIds": [
+          "experiencias-british-council",
+          "perguntas-esp-experiencia"
+        ]
+      },
+      "skillId": "been-pergunta-ever"
+    },
+    {
+      "id": "has-com-she",
+      "type": "text",
+      "prompt": "Complete a afirmação com a forma de have que combina com she. Digite só o verbo.",
+      "sentence": "She ___ been to Lisbon twice.",
+      "acceptedAnswers": [
+        "has"
+      ],
+      "feedback": "Com she, use has been. Twice significa «duas vezes».",
+      "study": {
+        "title": "Troque have por has",
+        "explanation": "He, she e it usam has na forma afirmativa. Been não muda.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e auxiliar",
+              "en": "He has"
+            },
+            {
+              "label": "Experiência e lugar",
+              "en": "been to Canada."
+            }
+          ],
+          "pt": "Ele já esteve no Canadá."
+        },
+        "videoIds": [
+          "experiencias-british-council",
+          "perguntas-esp-experiencia"
+        ]
+      },
+      "skillId": "been-experiencia"
+    },
+    {
+      "id": "responder-com-never",
+      "type": "text",
+      "prompt": "Escreva «Nunca estive em Londres». Use never e been to.",
+      "acceptedAnswers": [
+        "I have never been to London.",
+        "I have never been to London",
+        "I've never been to London.",
+        "I’ve never been to London.",
+        "I've never been to London",
+        "I’ve never been to London"
+      ],
+      "feedback": "Never vem entre have ou ’ve e been. Use to antes de London para falar da visita.",
+      "study": {
+        "title": "Diga que a experiência nunca aconteceu",
+        "explanation": "Em uma frase sobre você, comece com I have never ou I’ve never e complete com been to e o lugar.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e frequência",
+              "en": "I've never"
+            },
+            {
+              "label": "Experiência e lugar",
+              "en": "been to Canada."
+            }
+          ],
+          "pt": "Nunca estive no Canadá."
+        },
+        "videoIds": [
+          "experiencias-british-council",
+          "perguntas-esp-experiencia"
+        ]
+      },
+      "skillId": "been-negativa-never"
+    },
+    {
+      "id": "perguntar-com-ever",
+      "type": "text",
+      "prompt": "Pergunte «Você já esteve em Lisboa?». Use ever e been to.",
+      "acceptedAnswers": [
+        "Have you ever been to Lisbon?",
+        "Have you ever been to Lisbon"
+      ],
+      "feedback": "Coloque Have antes de you e ever antes de been. Use to antes do lugar.",
+      "study": {
+        "title": "Monte a pergunta de experiência",
+        "explanation": "Comece por Have you ever. Depois indique a visita e o lugar.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Have you ever"
+            },
+            {
+              "label": "Experiência",
+              "en": "been to"
+            },
+            {
+              "label": "Lugar",
+              "en": "Dublin?"
+            }
+          ],
+          "pt": "Você já esteve em Dublin?"
+        },
+        "videoIds": [
+          "experiencias-british-council",
+          "perguntas-esp-experiencia"
+        ]
+      },
+      "skillId": "been-pergunta-ever"
+    },
+    {
+      "id": "escrever-experiencia-profissional",
+      "type": "text",
+      "prompt": "Diga ao colega «Já estive no nosso escritório duas vezes». Use been to, our office e twice.",
+      "acceptedAnswers": [
+        "I have been to our office twice.",
+        "I have been to our office twice",
+        "I've been to our office twice.",
+        "I’ve been to our office twice.",
+        "I've been to our office twice",
+        "I’ve been to our office twice"
+      ],
+      "feedback": "I have been ou I’ve been expressa a experiência. Twice indica quantas vezes sem dizer uma data.",
+      "study": {
+        "title": "Acrescente a frequência da experiência",
+        "explanation": "Para dizer quantas vezes uma visita aconteceu, coloque twice ou three times após o lugar.",
+        "example": {
+          "parts": [
+            {
+              "label": "Experiência",
+              "en": "I've been to"
+            },
+            {
+              "label": "Lugar",
+              "en": "London"
+            },
+            {
+              "label": "Frequência",
+              "en": "three times."
+            }
+          ],
+          "pt": "Já estive em Londres três vezes."
+        },
+        "videoIds": [
+          "experiencias-british-council",
+          "perguntas-esp-experiencia"
+        ]
+      },
+      "skillId": "been-experiencia"
+    },
+    {
+      "id": "dizer-experiencia-negativa",
+      "type": "speaking",
+      "prompt": "Diga «Ela nunca esteve no Canadá».",
+      "modelAnswer": "She's never been to Canada.",
+      "study": {
+        "title": "Fale da experiência de outra pessoa",
+        "explanation": "Use She has ou She’s. Coloque never antes de been para expressar «nunca».",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e frequência",
+              "en": "She's never"
+            },
+            {
+              "label": "Experiência e lugar",
+              "en": "been to Lisbon."
+            }
+          ],
+          "pt": "Ela nunca esteve em Lisboa."
+        },
+        "videoIds": [
+          "experiencias-british-council",
+          "perguntas-esp-experiencia"
+        ]
+      },
+      "audio": "media/experiencias-have-been-dizer-experiencia-negativa.wav",
+      "skillId": "been-negativa-never"
+    },
+    {
+      "id": "perguntar-experiencia-conferencia",
+      "type": "speaking",
+      "prompt": "Pergunte «Você já esteve naquela conferência?» usando ever e been to.",
+      "modelAnswer": "Have you ever been to that conference?",
+      "study": {
+        "title": "Transfira a estrutura para um evento",
+        "explanation": "Have you ever been to também permite perguntar sobre um evento que a pessoa visitou ou frequentou.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Have you ever"
+            },
+            {
+              "label": "Experiência e lugar",
+              "en": "been to that office?"
+            }
+          ],
+          "pt": "Você já esteve nesse escritório?"
+        },
+        "videoIds": [
+          "experiencias-british-council",
+          "perguntas-esp-experiencia"
+        ]
+      },
+      "audio": "media/experiencias-have-been-perguntar-experiencia-conferencia.wav",
+      "skillId": "been-pergunta-ever"
+    }
+  ]
+}

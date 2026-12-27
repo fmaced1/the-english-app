@@ -1,0 +1,103 @@
+.lesson-infographic {
+  container: infographic / inline-size;
+  margin: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.infographic-heading p { max-width: var(--reading-measure); margin-top: var(--space-2); color: var(--muted); }
+
+.infographic-steps {
+  display: grid;
+  gap: .75rem;
+  margin: 1.15rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.infographic-sequence { gap: 1.3rem; }
+
+.infographic-step {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: .5rem;
+  min-width: 0;
+  padding: .85rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  background: var(--field);
+}
+
+.infographic-sequence .infographic-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  inset-block-end: -.9rem;
+  inset-inline-start: calc(50% - .2rem);
+  width: .45rem;
+  height: .45rem;
+  border-inline-end: 2px solid var(--control-line);
+  border-block-end: 2px solid var(--control-line);
+  transform: rotate(45deg);
+}
+
+.infographic-step h3 {
+  color: var(--accent);
+  font-size: 1.13rem;
+  font-weight: var(--weight-strong);
+  line-height: 1.25;
+}
+
+.infographic-choices .infographic-step h3 { font-size: 1.45rem; line-height: 1; }
+.infographic-step > p { color: var(--muted); font-size: .94rem; line-height: 1.6; }
+
+.infographic-examples {
+  display: grid;
+  gap: .35rem;
+  margin-top: .2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.infographic-examples li {
+  display: grid;
+  gap: .18rem;
+  padding: .45rem .55rem;
+  border-radius: 6px;
+  background: var(--surface-raised);
+  line-height: 1.4;
+}
+
+.infographic-examples strong { font-size: 1rem; font-weight: var(--weight-medium); }
+.infographic-examples span { color: var(--muted); font-size: .94rem; }
+
+.infographic-reminder {
+  margin-top: 1rem;
+  padding: .7rem .85rem;
+  border-radius: 8px;
+  background: var(--accent-surface);
+}
+
+.infographic-reminder h3, .infographic-recall h3 { font-size: .94rem; font-weight: var(--weight-strong); }
+.infographic-reminder p, .infographic-recall p { margin-top: .35rem; color: var(--muted); line-height: 1.6; }
+.infographic-recall { margin-top: 1rem; }
+.infographic-recall details { margin-top: .5rem; }
+.infographic-recall summary { width: fit-content; min-height: 44px; padding-block: .65rem; color: var(--accent); cursor: pointer; font-size: .9rem; font-weight: var(--weight-strong); }
+
+@container infographic (min-width: 28rem) {
+  .infographic-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@container infographic (min-width: 33rem) {
+  .infographic-sequence:not(:has(> :nth-child(4))) {
+    grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  }
+
+  .infographic-sequence:not(:has(> :nth-child(4))) .infographic-step:not(:last-child)::after {
+    inset-block-start: calc(50% - .2rem);
+    inset-block-end: auto;
+    inset-inline-start: auto;
+    inset-inline-end: -.88rem;
+    transform: rotate(-45deg);
+  }
+}

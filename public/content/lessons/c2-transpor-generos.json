@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "id": "c2-transpor-generos",
+  "title": "Transpor a mesma informação entre gêneros",
+  "level": "C2",
+  "objective": "Reorganizar a mesma informação para uma justificativa escrita e uma atualização oral.",
+  "explanation": "Leia o pedido de financiamento e ouça a entrevista de rádio. Separe as informações que os dois públicos precisam das que só servem a um gênero. Identifique no áudio a expressão booking e a expectativa que ela pode despertar em quem ouve.\n\nPara o texto de financiamento, explique a razão de oferecer dois canais e o que a equipe aprenderia ao registrar pedidos que ficaram sem vaga. Nomeie a limitação da consulta anterior. Use unmet demand quando estiver descrevendo uma demanda ainda sem atendimento.\n\nPara o anúncio oral, abra com exemplos que façam o ouvinte reconhecer o que já tem em mãos. Depois diga como marcar e como manifestar interesse quando não houver vagas. Leia em voz alta e verifique se as duas opções de contato ficam claras em uma única escuta.",
+  "infographic": {
+    "title": "A mesma proposta em dois gêneros",
+    "description": "Mude a ordem das informações conforme o que o público precisa fazer.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Pedido de financiamento",
+        "labelLanguage": "pt-BR",
+        "rule": "Ligue a etapa experimental ao critério de avaliação.",
+        "examples": [
+          {
+            "en": "The team will record requests for places it cannot offer to estimate unmet demand.",
+            "pt": "A equipe vai registrar pedidos de vagas que não pode oferecer para estimar a demanda não atendida."
+          }
+        ]
+      },
+      {
+        "label": "Anúncio de rádio",
+        "labelLanguage": "pt-BR",
+        "rule": "Dê uma ação concreta e uma alternativa se as vagas acabarem.",
+        "examples": [
+          {
+            "en": "Ring us with an old address or a name. If we are full, you can still register your interest.",
+            "pt": "Ligue para a gente com um endereço antigo ou um nome. Se estivermos sem vagas, você ainda pode manifestar interesse."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "O que muda quando se passa de um pedido de financiamento para o anúncio no rádio?",
+      "answer": "Mudam a abertura, a ordem e a linguagem. A finalidade do teste e as incertezas permanecem."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "ted-melissa-marshall",
+      "title": "Talk nerdy to me",
+      "source": "TED · Melissa Marshall",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=y66YKWz_sf0",
+      "focus": "Observe como a palestrante explica ideias complexas a partir de algo que o público já conhece. Use um ponto de partida concreto para abrir seu anúncio."
+    },
+    {
+      "id": "stanford-speaking-framework",
+      "title": "How to Make Your Communication Memorable",
+      "source": "Stanford Graduate School of Business · Matt Abrahams",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=Fsr4yrSAIAQ&t=522",
+      "focus": "Do minuto 8:42 ao 10:44, observe como a estrutura pede uma ação a quem ouve. Separe no anúncio a informação principal, o benefício e a forma de agir."
+    }
+  ],
+  "materials": [
+    {
+      "id": "pedido-financiamento",
+      "title": "Pedido de financiamento para um arquivo comunitário",
+      "kind": "reading",
+      "paragraphs": [
+        "The archive's current opening hours suit visitors who can travel on a weekday morning. We propose reserving six evening sessions for people who want help locating records about their family or street. Staff would take bookings by phone as well as online, since in last year's survey some participants shared a connection and were reluctant to put personal details into an online form.",
+        "The first six evenings are designed as an exploratory pilot. We will monitor attendance, the number of enquiries staff can follow up and the number of people who could not get a suitable slot. Views expressed by people who already use the archive will be treated as a starting point for outreach, not as an estimate of wider demand."
+      ],
+      "glossary": [
+        {
+          "en": "locate records",
+          "pt": "encontrar registros"
+        },
+        {
+          "en": "enquiry",
+          "pt": "solicitação de informação"
+        },
+        {
+          "en": "outreach",
+          "pt": "contato ativo com a comunidade"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "radio-bairro",
+      "title": "Áudio de uma entrevista na rádio do bairro",
+      "kind": "listening",
+      "transcript": [
+        "What surprised me, when I rang the archive, was that I didn't need to know the reference number already. I had an address from an old letter, and someone talked me through what it might lead to. My neighbour has a name but no address, which sounds like a different starting point.",
+        "If you are putting out a call, say what counts as a starting point and make the phone option clear. A lot of listeners here will hear 'booking' and picture a website. When the six evenings are full, it would help to know whether people should call anyway to register interest or just wait for another announcement."
+      ],
+      "audio": "media/c2-transpor-generos-radio-bairro.wav",
+      "glossary": [
+        {
+          "en": "reference number",
+          "pt": "número de referência"
+        },
+        {
+          "en": "put out a call",
+          "pt": "divulgar um convite"
+        },
+        {
+          "en": "register interest",
+          "pt": "manifestar interesse"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The pilot will test access routes and record unmet demand alongside attendance.",
+      "pt": "O piloto testará as formas de acesso e registrará a demanda não atendida junto com o comparecimento.",
+      "context": "A justificativa escrita indica como o alcance será medido."
+    },
+    {
+      "en": "An old address or a family name is enough to begin.",
+      "pt": "Um endereço antigo ou um nome de família é suficiente para começar.",
+      "context": "Na fala, um exemplo concreto reduz uma barreira percebida."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "starting point",
+      "pt": "ponto de partida",
+      "category": "expression"
+    },
+    {
+      "en": "unmet demand",
+      "pt": "demanda não atendida",
+      "category": "noun"
+    },
+    {
+      "en": "exploratory",
+      "pt": "exploratório",
+      "category": "adjective"
+    }
+  ],
+  "activities": [
+    {
+      "id": "preservar-nuance",
+      "type": "choice",
+      "prompt": "Qual frase cabe na proposta escrita sem prometer um resultado que as fontes ainda não sustentam?",
+      "options": [
+        "The survey establishes how many residents will use the service once it is available.",
+        "Evening access will be sufficient for every household previously unable to visit.",
+        "The pilot will track completed enquiries and requests for slots that cannot be offered."
+      ],
+      "correctAnswer": "The pilot will track completed enquiries and requests for slots that cannot be offered.",
+      "feedback": "A frase compromete a equipe com medidas verificáveis. A procura geral e o atendimento universal não foram demonstrados.",
+      "materialIds": [
+        "pedido-financiamento"
+      ]
+    },
+    {
+      "id": "transpor-para-radio",
+      "type": "choice",
+      "prompt": "Qual abertura de rádio reduz as barreiras que a entrevista identifica?",
+      "options": [
+        "If you already know your record number, use the archive website to request an appointment.",
+        "Have an old address or a family name? Ring the archive or book online for one of six evening sessions.",
+        "The archive will develop a diversified access pathway targeting enquiry throughput."
+      ],
+      "correctAnswer": "Have an old address or a family name? Ring the archive or book online for one of six evening sessions.",
+      "feedback": "A frase usa exemplos de ponto de partida e preserva a possibilidade de agendamento por telefone.",
+      "materialIds": [
+        "pedido-financiamento",
+        "radio-bairro"
+      ],
+      "skillId": "indicar-demanda-nao-atendida"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Escreva de 110 a 140 palavras para quem decide sobre o financiamento. Explique o que o piloto aprenderá e por que registrar interesse quando não houver vagas muda a avaliação.",
+      "modelAnswer": "The archive requests funding for six evening sessions to test whether a different schedule and a choice of booking channels improve access. The two channels matter because some potential visitors share internet access or prefer not to enter personal details online. In addition to attendance and enquiries followed up, staff will record requests that cannot be accommodated. Listeners should be invited to register interest by phone even if all slots have been taken. That would help separate a fully booked pilot from one that actually met demand. The findings will inform subsequent outreach and scheduling. The archive's current survey provides a basis for designing the trial but cannot establish the scale of demand among residents who do not already visit.",
+      "criteria": [
+        "Justifica os dois canais e os horários noturnos.",
+        "Distingue lotação de atendimento à demanda.",
+        "Delimita o que a consulta anterior informa."
+      ],
+      "materialIds": [
+        "pedido-financiamento",
+        "radio-bairro"
+      ]
+    },
+    {
+      "id": "falar",
+      "type": "speaking",
+      "prompt": "Faça um anúncio de rádio de cerca de 40 segundos. Dê um ponto de partida concreto, informe como marcar e explique como manifestar interesse se as sessões estiverem lotadas.",
+      "modelAnswer": "Do you have a name on an old photograph or an address on a letter? Bring it to one of six evening sessions at the community archive. Staff can help you work out where to look, even if you've never used the archive before. To ask for a place, ring the archive or book online. If the sessions are full, you can still ring to register your interest. We're trying out evening opening, and your call will help us plan what comes next.",
+      "criteria": [
+        "Usa frases que funcionam quando ouvidas uma vez.",
+        "Conserva telefone e internet como opções.",
+        "Trata a abertura noturna como um teste."
+      ],
+      "materialIds": [
+        "pedido-financiamento",
+        "radio-bairro"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "indicar-demanda-nao-atendida",
+      "title": "Nomear demanda não atendida",
+      "hint": "Use unmet demand para os pedidos que não puderam ser atendidos.",
+      "feedback": "Unmet demand identifica procura sem atendimento e ajuda a interpretar uma atividade que esgotou as vagas.",
+      "example": {
+        "en": "The waiting list gives us some indication of unmet demand.",
+        "pt": "A lista de espera dá uma indicação da demanda não atendida."
+      },
+      "variants": [
+        {
+          "id": "oficinas-lotadas",
+          "sentence": "Signing up after places run out allows us to estimate ___.",
+          "prompt": "Complete com o termo em inglês para «demanda não atendida».",
+          "acceptedAnswers": [
+            "unmet demand",
+            "unmet demand."
+          ]
+        },
+        {
+          "id": "grupos-lotados",
+          "sentence": "People turned away by full groups provide evidence of ___.",
+          "prompt": "Complete com o termo em inglês para «demanda não atendida».",
+          "acceptedAnswers": [
+            "unmet demand",
+            "unmet demand."
+          ]
+        }
+      ]
+    }
+  ]
+}

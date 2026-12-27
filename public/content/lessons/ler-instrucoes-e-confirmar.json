@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "ler-instrucoes-e-confirmar",
+  "title": "Ler instruções e confirmar presença",
+  "level": "A2",
+  "objective": "Localize a hora, o local e o item pedido em um aviso e confirme que vai levar o necessário.",
+  "explanation": "1. Leia o aviso da oficina procurando o início, a entrada e os itens que a organização pede. Em Please arrive …, early indica antecedência. Subtraia a antecedência da hora de início para descobrir a hora de chegada.\n\n2. Procure o verbo no início da instrução. Use indica por onde entrar e bring indica o que levar. No recado da recepção, when you arrive marca o primeiro passo. Then liga esse passo ao próximo.\n\n3. Na confirmação, diga quando vai chegar com I'll be there at … e o que vai levar com I'll bring …. Use my para o seu documento ou celular. Confira sua resposta usando o aviso escrito.",
+  "infographic": {
+    "title": "Ler o aviso e responder à organização",
+    "description": "Separe instrução, horário e confirmação em um exemplo de outro evento.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Calcule sua chegada",
+        "labelLanguage": "pt-BR",
+        "rule": "Leia a hora de início e a instrução sobre antecedência.",
+        "examples": [
+          {
+            "en": "Class starts at nine. Please arrive five minutes early.",
+            "pt": "A aula começa às nove. Por favor, chegue cinco minutos antes."
+          }
+        ]
+      },
+      {
+        "label": "Identifique o que levar",
+        "labelLanguage": "pt-BR",
+        "rule": "Depois de bring, procure o item pedido.",
+        "examples": [
+          {
+            "en": "Please bring a notebook.",
+            "pt": "Por favor, leve um caderno."
+          }
+        ]
+      },
+      {
+        "label": "Confirme em uma mensagem",
+        "labelLanguage": "pt-BR",
+        "rule": "Use I'll be there para a chegada e I'll bring para o item.",
+        "examples": [
+          {
+            "en": "I'll be there at eight fifty-five. I'll bring a notebook.",
+            "pt": "Estarei lá às oito e cinquenta e cinco. Vou levar um caderno."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como confirmar que vai levar seu ingresso?",
+      "answer": "I'll bring my ticket."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "giving-instructions-british-council",
+      "title": "Acompanhar instruções em ordem",
+      "source": "British Council LearnEnglish",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a2/giving-instructions",
+      "focus": "Assista ao diálogo e localize a ação que vem depois de first, then e next."
+    }
+  ],
+  "vocabulary": [
+    { "en": "arrive", "pt": "chegar", "category": "verb" },
+    { "en": "bring", "pt": "trazer, levar", "category": "verb" },
+    { "en": "side entrance", "pt": "entrada lateral", "category": "noun" },
+    { "en": "ID", "pt": "documento de identificação", "category": "noun" }
+  ],
+  "examples": [
+    { "en": "Please arrive ten minutes early.", "pt": "Por favor, chegue dez minutos antes.", "context": "A organização pede tempo para fazer o cadastro." },
+    { "en": "I'll use the side entrance.", "pt": "Vou usar a entrada lateral.", "context": "Você confirma a instrução sobre como entrar." },
+    { "en": "I'll bring my ID.", "pt": "Vou levar meu documento de identificação.", "context": "Você confirma que vai levar o item pedido." }
+  ],
+  "materials": [
+    {
+      "id": "aviso-da-oficina",
+      "title": "Photo workshop instructions",
+      "kind": "reading",
+      "paragraphs": ["Our photo workshop is on Saturday. It starts at ten.", "Please arrive ten minutes early and use the side entrance. Bring your ID and a phone with a camera."],
+      "translation": ["Nossa oficina de fotografia é no sábado. Começa às dez.", "Por favor, chegue dez minutos antes e use a entrada lateral. Leve seu documento de identificação e um celular com câmera."]
+    },
+    {
+      "id": "lembrete-da-recepcao",
+      "title": "A reminder from the front desk",
+      "kind": "listening",
+      "transcript": ["Hi, it's Alex from the photo workshop. When you arrive, tell the person at the front desk your name.", "Then wait in room two. See you on Saturday!"],
+      "translation": ["Oi, é Alex, da oficina de fotografia. Quando chegar, diga seu nome à pessoa da recepção.", "Depois, espere na sala dois. Até sábado!"],
+      "audio": "media/ler-instrucoes-e-confirmar-lembrete-da-recepcao.wav"
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "confirmar-item-com-bring",
+      "title": "Confirmar o que você vai levar",
+      "hint": "O verbo da instrução Please bring reaparece na sua confirmação.",
+      "feedback": "Use I'll bring para dizer que você vai levar o item para o evento.",
+      "example": { "en": "I'll bring my ID.", "pt": "Vou levar meu documento de identificação." },
+      "variants": [
+        { "id": "levar-o-ingresso", "prompt": "Responda a «Please bring your ticket». Use o mesmo verbo do pedido.", "sentence": "I'll ___ my ticket.", "acceptedAnswers": ["bring"] },
+        { "id": "levar-um-caderno", "prompt": "Responda a «Please bring a notebook». Use o mesmo verbo do pedido.", "sentence": "I'll ___ a notebook.", "acceptedAnswers": ["bring"] }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-hora-de-chegada",
+      "type": "choice",
+      "prompt": "Leia o aviso. A que horas a organização pede que você chegue?",
+      "materialIds": ["aviso-da-oficina"],
+      "options": ["9:50", "10:00", "10:10"],
+      "correctAnswer": "9:50",
+      "feedback": "A oficina começa às dez. Ten minutes early pede chegada dez minutos antes, às nove e cinquenta."
+    },
+    {
+      "id": "ouvir-instrucao-de-chegada",
+      "type": "choice",
+      "prompt": "Ouça o lembrete. Onde você deve esperar depois de passar pela recepção?",
+      "materialIds": ["lembrete-da-recepcao"],
+      "options": ["At the side entrance", "In room two", "At the front desk"],
+      "correctAnswer": "In room two",
+      "feedback": "Alex diz Then wait in room two. A recepção é onde você informa seu nome."
+    },
+    {
+      "id": "confirmar-celular",
+      "type": "text",
+      "prompt": "Responda a «Please bring your phone». Use o mesmo verbo do pedido.",
+      "sentence": "I'll ___ my phone.",
+      "acceptedAnswers": ["bring"],
+      "skillId": "confirmar-item-com-bring",
+      "feedback": "I'll bring my phone confirma que você vai levar o celular."
+    },
+    {
+      "id": "responder-a-organizacao",
+      "type": "writing",
+      "prompt": "Responda ao aviso da oficina em inglês. Confirme sua presença, indique o horário em que vai chegar e diga quais itens vai levar.",
+      "materialIds": ["aviso-da-oficina"],
+      "modelAnswer": "Hi, thanks for the information. I'll be there at nine fifty on Saturday. I'll bring my ID and my phone.",
+      "criteria": ["Confirmei que vou à oficina.", "Indiquei a chegada às 9h50 de sábado.", "Confirmei que vou levar documento e celular."]
+    }
+  ]
+}

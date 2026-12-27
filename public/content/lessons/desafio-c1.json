@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "desafio-c1",
+  "title": "Desafio C1 · Resumir uma decisão de serviço",
+  "level": "C1",
+  "objective": "Sintetizar um relatório e um briefing e adaptar a comunicação para a direção e para usuários.",
+  "explanation": "Leia a avaliação e ouça o briefing antes de preparar sua resposta. Organize suas notas em três perguntas. Qual resultado foi observado, quem ficou fora da observação e qual escolha cabe no orçamento? Registre a fonte da resposta a cada pergunta.\n\nPara a direção, formule a recomendação primeiro. Indique como comparar os horários, quais dados coletar e em que momento a direção poderá reavaliar a decisão. Atribua à equipe o que ela relata e ao questionário o que resultou das respostas.\n\nPara quem vai marcar atendimento, reorganize a síntese em torno do que a pessoa precisa planejar. Use frases curtas para anunciar a frequência, orientar onde consultar as datas e explicar como enviar uma observação. Faça primeiro sua versão e depois confira o modelo.",
+  "infographic": {
+    "title": "Uma decisão para dois públicos",
+    "description": "Adapte a abertura da mensagem ao que cada público precisa fazer.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Direção",
+        "labelLanguage": "pt-BR",
+        "rule": "Apresente a decisão e a condição que a tornará revisável.",
+        "examples": [
+          {
+            "en": "Compare take-up across the two sessions and review the schedule after the trial.",
+            "pt": "Compare a adesão às duas sessões e revise o horário depois do teste."
+          }
+        ]
+      },
+      {
+        "label": "Quem precisa agendar",
+        "labelLanguage": "pt-BR",
+        "rule": "Mostre como se preparar para a mudança de horário.",
+        "examples": [
+          {
+            "en": "Check the dates before booking. Let us know if the time is difficult for you.",
+            "pt": "Confira as datas antes de agendar. Avise se o horário for difícil para você."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que informação dos dois textos merece atribuição explícita?",
+      "answer": "Uma observação ou um número cujo alcance depende da origem, como um relato de recepção ou uma proporção entre respondentes."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "ucdavis-executive-summary",
+      "title": "Writing an executive summary",
+      "source": "University of California, Davis · Tyler Scott",
+      "language": "Em inglês",
+      "url": "https://video.ucdavis.edu/media/ENV200C%2BWriting%2Ban%2Bexecutive%2Bsummary/1_14tjgchq",
+      "focus": "Observe como um resumo de política pública apresenta a recomendação e os dados necessários para a decisão. Use a orientação para revisar o texto destinado à direção."
+    },
+    {
+      "id": "stanford-speaking-framework",
+      "title": "How to Make Your Communication Memorable",
+      "source": "Stanford Graduate School of Business · Matt Abrahams",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=Fsr4yrSAIAQ&t=522",
+      "focus": "Do minuto 8:42 ao 10:44, observe a relação entre fato, relevância e próximo passo. Use essa sequência na atualização para quem precisa agendar."
+    }
+  ],
+  "materials": [
+    {
+      "id": "avaliacao-piloto",
+      "title": "Avaliação do balcão de atendimento estendido",
+      "kind": "reading",
+      "paragraphs": [
+        "The Northbank advice centre trialled late opening on Thursdays for six weeks. Forty-one appointments were completed after six in the evening. Of the people who returned a questionnaire, two thirds said they would have struggled to attend before five. Volunteers managed check-in while two advisers saw clients.",
+        "The trial coincided with a temporary suspension of Saturday appointments during building work. The report proposes restoring Saturdays and retaining late Thursdays at the same time. It notes that the existing budget covers one of those sessions every week, with enough flexibility to fund a six-week comparison if the sessions alternate."
+      ],
+      "glossary": [
+        {
+          "en": "trial",
+          "pt": "testar"
+        },
+        {
+          "en": "retain",
+          "pt": "manter"
+        },
+        {
+          "en": "alternate",
+          "pt": "alternar"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "briefing-equipe",
+      "title": "Briefing de quem coordena a equipe",
+      "kind": "listening",
+      "transcript": [
+        "The evening slot clearly worked for some people. I would pay attention to the cancellations, too. We saw several people who were offered a Thursday slot but couldn't get back across town after their shift. Some told us they'd usually book on a Saturday. Those people aren't represented in the questionnaires from completed appointments.",
+        "My suggestion is to alternate Thursdays and Saturdays for another six weeks. During that period, record completed appointments, declined offers and the reason when someone chooses to give it. We should publish the actual dates together so people can plan. I can confirm the staffing roster once the board agrees to the comparison."
+      ],
+      "audio": "media/desafio-c1-briefing-equipe.wav",
+      "glossary": [
+        {
+          "en": "declined offer",
+          "pt": "oferta recusada"
+        },
+        {
+          "en": "complete a questionnaire",
+          "pt": "responder a um questionário"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The trial coincided with a temporary suspension of Saturday appointments.",
+      "pt": "O teste coincidiu com a suspensão temporária dos agendamentos aos sábados."
+    },
+    {
+      "en": "The comparison should capture declined offers alongside completed appointments.",
+      "pt": "A comparação deve registrar as ofertas recusadas junto dos atendimentos realizados."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "retain",
+      "pt": "manter",
+      "category": "verb"
+    },
+    {
+      "en": "capture",
+      "pt": "registrar ou captar",
+      "category": "verb"
+    },
+    {
+      "en": "publish dates together",
+      "pt": "publicar as datas de uma vez",
+      "category": "expression"
+    }
+  ],
+  "activities": [
+    {
+      "id": "limite-amostra",
+      "type": "choice",
+      "prompt": "Que limite do relatório o briefing evidencia?",
+      "options": [
+        "As respostas retratam quem compareceu, enquanto parte das pessoas que recusaram o horário ficou de fora.",
+        "O relatório reúne apenas pessoas atendidas antes das cinco.",
+        "O briefing demonstra que metade dos formulários estava com erro de preenchimento."
+      ],
+      "correctAnswer": "As respostas retratam quem compareceu, enquanto parte das pessoas que recusaram o horário ficou de fora.",
+      "feedback": "O questionário veio de pessoas atendidas. Quem recusou uma quinta à noite por causa do deslocamento pode ter outra necessidade.",
+      "materialIds": [
+        "avaliacao-piloto",
+        "briefing-equipe"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "decisao-defensavel",
+      "type": "choice",
+      "prompt": "Qual recomendação aproveita as duas fontes e cabe no orçamento descrito?",
+      "options": [
+        "Manter duas sessões todas as semanas e acompanhar apenas atendimentos concluídos.",
+        "Alternar quintas à noite e sábados durante seis semanas e registrar também ofertas recusadas.",
+        "Restabelecer os sábados e cancelar definitivamente as quintas, pois o teste prova baixa procura à noite."
+      ],
+      "correctAnswer": "Alternar quintas à noite e sábados durante seis semanas e registrar também ofertas recusadas.",
+      "feedback": "O orçamento comporta a alternância, e registrar recusas ajuda a compreender por que parte da demanda ficou fora do teste inicial.",
+      "materialIds": [
+        "avaliacao-piloto",
+        "briefing-equipe"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Escreva um resumo de 120 a 160 palavras para a direção. Recomende uma decisão, combine dados e observações, e estabeleça o que medir e quando decidir.",
+      "modelAnswer": "I recommend alternating Thursday evenings and Saturdays for six weeks before fixing a permanent schedule. The trial delivered 41 evening appointments, and two thirds of questionnaire respondents said they would have struggled to attend before five. These results indicate a genuine benefit for some clients. Saturday appointments were suspended throughout the trial, however, and the team heard from several people who declined Thursdays because they could not get across town in time. Record completed appointments and offers declined for each slot, with reasons where clients choose to share them. The roster can be confirmed after approval, and all dates should be released together so clients can plan. At the end of the six weeks, review use and unmet demand before choosing a regular schedule.",
+      "criteria": [
+        "Distingue os dados de quem foi atendido dos relatos de quem recusou.",
+        "Vincula a recomendação ao orçamento e às incertezas.",
+        "Define medidas e momento de revisão."
+      ],
+      "materialIds": [
+        "avaliacao-piloto",
+        "briefing-equipe"
+      ]
+    },
+    {
+      "id": "falar",
+      "type": "speaking",
+      "prompt": "Imagine que a direção aprovou a alternância. Diga em voz alta uma atualização de até 45 segundos para quem tenta marcar um atendimento. Explique o que muda e ajude a pessoa a planejar.",
+      "modelAnswer": "For the next six weeks, we'll have an evening session one week and a Saturday session the next. We'll publish all the dates together, so you can check which time works for you before booking. If the slot we offer is hard to get to, please tell us. You can share a reason if you want to, and it will help us choose regular opening hours after the trial.",
+      "criteria": [
+        "Apresenta a alternância em termos simples.",
+        "Diz onde a pessoa terá os horários sem inventar datas.",
+        "Explica que informar o motivo é opcional."
+      ],
+      "materialIds": [
+        "avaliacao-piloto",
+        "briefing-equipe"
+      ]
+    }
+  ]
+}

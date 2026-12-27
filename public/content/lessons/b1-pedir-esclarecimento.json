@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-pedir-esclarecimento",
+  "title": "Pedir um esclarecimento por escrito",
+  "level": "B1",
+  "objective": "Identificar uma ambiguidade em uma mensagem de trabalho e fazer uma pergunta específica.",
+  "explanation": "Leia o pedido de Jamie procurando três itens definidos, a ação, a data e o formato de entrega. Depois, identifique a palavra que permite duas interpretações e verifique quais são os grupos mencionados no contexto.\n\nNa resposta, confirme o que entendeu em uma frase. Use Could you confirm whether … or … quando houver duas opções. Se faltar um dado como horário ou local, use Could you confirm seguido de when, where ou which.",
+  "vocabulary": [
+    {
+      "en": "make sure",
+      "pt": "ter certeza",
+      "category": "expression"
+    },
+    {
+      "en": "confirm",
+      "pt": "confirmar",
+      "category": "verb"
+    },
+    {
+      "en": "whole team",
+      "pt": "equipe inteira",
+      "category": "noun"
+    },
+    {
+      "en": "final version",
+      "pt": "versão final",
+      "category": "noun"
+    }
+  ],
+  "examples": [
+    {
+      "en": "Could you confirm which file I should send?",
+      "pt": "Você pode confirmar qual arquivo devo enviar?"
+    },
+    {
+      "en": "Just to make sure, do you mean this Thursday or next Thursday?",
+      "pt": "Só para ter certeza, você quer dizer esta quinta ou a próxima?"
+    }
+  ],
+  "materials": [
+    {
+      "id": "mensagem-jamie",
+      "title": "A message about the slides",
+      "kind": "reading",
+      "paragraphs": [
+        "Hi, could you send the revised slides to the group on Thursday? We’ve asked two new colleagues to join the project. They don’t have access to the project folder yet, so please attach the file to your reply. Thanks, Jamie.",
+        "Before sending the file, you notice that there are two groups involved: the core project team and a larger group that includes the client."
+      ],
+      "glossary": [
+        {
+          "en": "revised",
+          "pt": "revisados"
+        },
+        {
+          "en": "attach",
+          "pt": "anexar"
+        },
+        {
+          "en": "core team",
+          "pt": "equipe principal"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "encontrar-ambiguidade",
+      "type": "choice",
+      "prompt": "Que detalhe precisa ser confirmado para que os slides cheguem às pessoas certas?",
+      "options": [
+        "Se os dois colegas já têm acesso à pasta.",
+        "Se o arquivo deve ser anexado.",
+        "A qual dos dois grupos a mensagem se refere."
+      ],
+      "correctAnswer": "A qual dos dois grupos a mensagem se refere.",
+      "feedback": "O pedido define quinta-feira e pede um anexo. “The group” pode indicar a equipe principal ou o grupo com o cliente.",
+      "materialIds": [
+        "mensagem-jamie"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com o modal de pedido que começa com c e equivale a “você poderia”.",
+      "sentence": "___ you confirm the deadline?",
+      "acceptedAnswers": [
+        "could"
+      ],
+      "feedback": "Could you confirm introduz um pedido cortês de esclarecimento antes da informação que precisa ser confirmada.",
+      "skillId": "confirmar-com-could"
+    },
+    {
+      "id": "enviar-pergunta",
+      "type": "writing",
+      "prompt": "Escreva uma resposta curta para Jamie. Confirme o envio dos slides como anexo na quinta-feira e pergunte a qual grupo enviá-los.",
+      "modelAnswer": "Hi Jamie, I’ll send the revised slides as an attachment on Thursday. Could you confirm whether I should send them to the core project team or to the larger group that includes the client? Thanks!",
+      "criteria": [
+        "Confirmei entrega, formato e dia.",
+        "Explicitei as duas interpretações.",
+        "Usei tom de colaboração."
+      ],
+      "materialIds": [
+        "mensagem-jamie"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "confirmar-com-could",
+      "title": "Abrir um pedido com Could you confirm",
+      "hint": "Use o modal de pedido que começa com c.",
+      "feedback": "Could you confirm introduz um pedido cortês de esclarecimento antes da informação que precisa ser confirmada.",
+      "example": {
+        "en": "Could you confirm which file I should send?",
+        "pt": "Você pode confirmar qual arquivo devo enviar?"
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete a pergunta com Could ou Should para pedir confirmação à outra pessoa.",
+          "sentence": "___ you confirm which room we should book?",
+          "acceptedAnswers": [
+            "could"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Use o modal de could you check em um pedido de confirmação.",
+          "sentence": "___ you confirm who needs a copy?",
+          "acceptedAnswers": [
+            "could"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Como esclarecer um pedido",
+    "description": "Confirme o que já entendeu e faça uma pergunta que possa ser respondida diretamente.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Confirmação",
+        "rule": "Repita o compromisso que já está claro.",
+        "examples": [
+          {
+            "en": "I’ll share the attached file on Friday.",
+            "pt": "Vou compartilhar o arquivo em anexo na sexta-feira."
+          }
+        ]
+      },
+      {
+        "label": "Duas opções",
+        "rule": "Use whether … or … para apresentar as interpretações.",
+        "examples": [
+          {
+            "en": "Could you confirm whether I should copy the client or only our team?",
+            "pt": "Você pode confirmar se devo pôr o cliente em cópia ou só a nossa equipe?"
+          }
+        ]
+      },
+      {
+        "label": "Um dado ausente",
+        "rule": "Use when, where ou which para pedir o dado exato.",
+        "examples": [
+          {
+            "en": "Could you confirm which version you need?",
+            "pt": "Você pode confirmar de qual versão precisa?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que estrutura ajuda a contrastar duas interpretações na mesma pergunta?",
+      "answer": "Could you confirm whether … or …?"
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "write-emails",
+      "title": "How to Write Emails in English",
+      "source": "Oxford Online English",
+      "language": "Em inglês",
+      "url": "https://www.oxfordonlineenglish.com/write-emails-in-english",
+      "focus": "Veja a seção sobre o pedido ao destinatário e pratique como deixar explícita a resposta que você precisa receber."
+    },
+    {
+      "id": "business-meeting",
+      "title": "Attending a Business Meeting",
+      "source": "Oxford Online English",
+      "language": "Em inglês",
+      "url": "https://www.oxfordonlineenglish.com/attending-business-meeting",
+      "focus": "Na parte sobre esclarecimentos, ouça como as perguntas especificam a informação que falta."
+    }
+  ]
+}

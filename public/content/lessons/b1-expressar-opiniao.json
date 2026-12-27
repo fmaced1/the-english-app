@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "id": "b1-expressar-opiniao",
+  "title": "Dar uma opinião com motivo",
+  "level": "B1",
+  "objective": "Identificar dois pontos de vista e expressar uma opinião com uma justificativa.",
+  "explanation": "Leia os dois comentários sobre a biblioteca. Resuma cada posição em uma frase e sublinhe a razão de cada pessoa. Repare se o argumento envolve acesso, custo ou horário. Isso ajuda a responder ao ponto em discussão.\n\nApresente sua posição com I think ou In my view e ligue-a a um motivo concreto. Se quiser reconhecer uma razão da outra pessoa antes de discordar, use I see your point e explique o que ainda faria de outro jeito.",
+  "vocabulary": [
+    {
+      "en": "in my view",
+      "pt": "na minha opinião",
+      "category": "expression"
+    },
+    {
+      "en": "weekday",
+      "pt": "dia útil",
+      "category": "noun"
+    },
+    {
+      "en": "afford",
+      "pt": "poder pagar",
+      "category": "verb"
+    },
+    {
+      "en": "on the other hand",
+      "pt": "por outro lado",
+      "category": "expression"
+    }
+  ],
+  "examples": [
+    {
+      "en": "In my view, one late evening would make the library easier to use.",
+      "pt": "Na minha opinião, abrir até mais tarde uma vez por semana facilitaria o uso da biblioteca."
+    },
+    {
+      "en": "I see your point, but some people work on Saturdays.",
+      "pt": "Entendo seu ponto, mas algumas pessoas trabalham aos sábados."
+    }
+  ],
+  "materials": [
+    {
+      "id": "forum-biblioteca",
+      "title": "Should the library stay open later?",
+      "kind": "reading",
+      "paragraphs": [
+        "Rosa: I think the library should stay open until eight one evening a week. I work until six, so I can’t use it on weekdays. My children would also have somewhere quiet to study before dinner.",
+        "Lee: I understand why that would help, but the library can only afford two more hours a week. I’d add them on Saturday instead. The afternoon is usually busy, and younger children could stay for the whole reading session."
+      ],
+      "glossary": [
+        {
+          "en": "one evening a week",
+          "pt": "uma noite por semana"
+        },
+        {
+          "en": "stay open",
+          "pt": "continuar aberta"
+        },
+        {
+          "en": "reading session",
+          "pt": "sessão de leitura"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "entender-justificativa",
+      "type": "choice",
+      "prompt": "Por que Rosa quer um horário mais tarde em dia útil?",
+      "options": [
+        "A sessão de leitura de sábado foi cancelada.",
+        "A biblioteca recebe uma hora extra apenas aos sábados.",
+        "Ela sai do trabalho às 18h e não consegue ir nos dias úteis."
+      ],
+      "correctAnswer": "Ela sai do trabalho às 18h e não consegue ir nos dias úteis.",
+      "feedback": "Rosa relaciona a proposta ao seu horário de trabalho e à possibilidade de estudo das crianças.",
+      "materialIds": [
+        "forum-biblioteca"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com a expressão de três palavras, terminada em view.",
+      "sentence": "___, the library should open later on Thursdays.",
+      "acceptedAnswers": [
+        "in my view"
+      ],
+      "feedback": "In my view significa “na minha opinião”. Use a expressão antes de apresentar sua posição.",
+      "skillId": "opinar-com-in-my-view"
+    },
+    {
+      "id": "responder-ao-forum",
+      "type": "writing",
+      "prompt": "Escreva três ou quatro frases para o fórum. Escolha um horário, dê uma razão e responda a um ponto levantado por Rosa ou Lee.",
+      "modelAnswer": "In my view, the library should try one late evening first. It would help people like Rosa who can’t come after work. I see Lee’s point about the busy Saturdays, so I’d ask visitors which option they prefer after a month.",
+      "criteria": [
+        "Minha posição aparece claramente.",
+        "Dei uma razão concreta.",
+        "Respondi ao argumento de outra pessoa."
+      ],
+      "materialIds": [
+        "forum-biblioteca"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "opinar-com-in-my-view",
+      "title": "Introduzir uma opinião com In my view",
+      "hint": "A expressão começa com In e termina com view.",
+      "feedback": "In my view significa “na minha opinião”. Use a expressão antes de apresentar sua posição.",
+      "example": {
+        "en": "In my view, one late evening would make the library easier to use.",
+        "pt": "Na minha opinião, abrir até mais tarde uma vez por semana facilitaria o uso da biblioteca."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Complete com uma expressão de opinião iniciada por In.",
+          "sentence": "___, members should be able to book a room online.",
+          "acceptedAnswers": [
+            "in my view",
+            "in my opinion"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete com três palavras para expressar opinião. Use view.",
+          "sentence": "___, buses should run later on Fridays.",
+          "acceptedAnswers": [
+            "in my view"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Da opinião ao diálogo",
+    "description": "Expresse o que você defende, dê uma razão e responda a um ponto do interlocutor.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Posição",
+        "rule": "Abra com uma expressão de opinião e uma escolha.",
+        "examples": [
+          {
+            "en": "In my view, the centre should open on Sundays.",
+            "pt": "Na minha opinião, o centro deveria abrir aos domingos."
+          }
+        ]
+      },
+      {
+        "label": "Motivo",
+        "rule": "Explique quem se beneficia ou que problema seria resolvido.",
+        "examples": [
+          {
+            "en": "Many parents work on Saturdays.",
+            "pt": "Muitos pais trabalham aos sábados."
+          }
+        ]
+      },
+      {
+        "label": "Resposta",
+        "rule": "Mostre que entendeu um argumento antes de propor algo.",
+        "examples": [
+          {
+            "en": "I see your point about costs. We could try it for one month.",
+            "pt": "Entendo seu ponto sobre os custos. Poderíamos testar por um mês."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como você pode reconhecer a fala de alguém antes de sugerir outra opção?",
+      "answer": "Use I see your point e identifique o aspecto que você entendeu."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "agreeing-disagreeing",
+      "title": "Agreeing and disagreeing",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b1/agreeing-disagreeing",
+      "focus": "Observe como os participantes reconhecem a ideia do outro e expressam divergência com respeito."
+    }
+  ]
+}

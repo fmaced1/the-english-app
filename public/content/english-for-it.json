@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "groups": [
+    {
+      "title": "Atualizações na daily",
+      "phrases": [
+        {
+          "en": "I'm working on the login page.",
+          "pt": "Estou trabalhando na página de login.",
+          "context": "Diga em qual parte do projeto você está trabalhando."
+        },
+        {
+          "en": "I'm blocked by a permissions issue.",
+          "pt": "Estou sem conseguir avançar por causa de um problema de permissões.",
+          "context": "Avise ao time o que está impedindo seu trabalho de avançar."
+        },
+        {
+          "en": "I'll pick this up after the stand-up.",
+          "pt": "Vou pegar essa tarefa depois da daily.",
+          "context": "Diga quando pretende começar ou retomar uma tarefa."
+        },
+        {
+          "en": "Could you give me a quick update?",
+          "pt": "Você pode me dar uma atualização rápida?",
+          "context": "Peça um resumo do andamento pelo chat ou em uma reunião."
+        }
+      ]
+    },
+    {
+      "title": "Revisão de código e testes",
+      "phrases": [
+        {
+          "en": "Could you take a look at my pull request?",
+          "pt": "Você pode dar uma olhada no meu pull request?",
+          "context": "Peça para alguém revisar a alteração que você enviou."
+        },
+        {
+          "en": "I left a few comments on the pull request.",
+          "pt": "Deixei alguns comentários no pull request.",
+          "context": "Avise ao autor que você fez observações na revisão."
+        },
+        {
+          "en": "Could we add a test for this case?",
+          "pt": "Podemos adicionar um teste para esse caso?",
+          "context": "Sugira cobrir um cenário específico nos testes."
+        },
+        {
+          "en": "All the tests are passing.",
+          "pt": "Todos os testes estão passando.",
+          "context": "Informe que a execução atual dos testes teve sucesso."
+        }
+      ]
+    },
+    {
+      "title": "Bugs e suporte",
+      "phrases": [
+        {
+          "en": "Can you share the steps to reproduce the issue?",
+          "pt": "Você pode compartilhar os passos para reproduzir o problema?",
+          "context": "Peça a sequência de ações que levou ao erro reportado."
+        },
+        {
+          "en": "What behavior did you expect?",
+          "pt": "O que você esperava que acontecesse?",
+          "context": "Confirme qual era o comportamento esperado antes de investigar."
+        },
+        {
+          "en": "I can reproduce the issue in staging.",
+          "pt": "Consigo reproduzir o problema no ambiente de homologação.",
+          "context": "Informe que observou o mesmo problema no ambiente de pré-produção."
+        },
+        {
+          "en": "I'll check the logs and get back to you.",
+          "pt": "Vou verificar os logs e te dar um retorno.",
+          "context": "Combine um retorno depois de consultar os registros do sistema."
+        }
+      ]
+    },
+    {
+      "title": "Deploy e incidentes",
+      "phrases": [
+        {
+          "en": "Is this ready to deploy?",
+          "pt": "Isso está pronto para subir?",
+          "context": "Confirme se a alteração está pronta para ser publicada no ambiente de destino."
+        },
+        {
+          "en": "The fix is live in production.",
+          "pt": "A correção já está no ar em produção.",
+          "context": "Avise que a correção foi publicada e está disponível."
+        },
+        {
+          "en": "We're investigating the outage.",
+          "pt": "Estamos investigando a indisponibilidade.",
+          "context": "Dê uma primeira atualização quando o serviço estiver fora do ar."
+        },
+        {
+          "en": "We rolled back the release.",
+          "pt": "Voltamos à versão anterior.",
+          "context": "Informe que a equipe reverteu a publicação."
+        }
+      ]
+    },
+    {
+      "title": "Alinhamento e planejamento",
+      "phrases": [
+        {
+          "en": "What's the expected timeline?",
+          "pt": "Qual é o prazo previsto?",
+          "context": "Pergunte sobre o prazo antes de assumir um compromisso de entrega."
+        },
+        {
+          "en": "Can we clarify the requirements?",
+          "pt": "Podemos esclarecer os requisitos?",
+          "context": "Abra uma conversa sobre detalhes ainda indefinidos."
+        },
+        {
+          "en": "Let's document the decision.",
+          "pt": "Vamos registrar a decisão.",
+          "context": "Sugira anotar o que o time decidiu em um documento ou tarefa."
+        },
+        {
+          "en": "Does that work for you?",
+          "pt": "Isso funciona para você?",
+          "context": "Confirme se uma proposta, um prazo ou um horário atende à outra pessoa."
+        }
+      ]
+    }
+  ],
+  "practices": [
+    {
+      "id": "atualizacao-daily",
+      "level": "B1",
+      "title": "Atualização de daily",
+      "objective": "Registre o que fez, o que vai fazer e o que impede o avanço.",
+      "scenario": "Ontem você terminou os testes do login. Hoje está trabalhando na página de perfil e tem um bloqueio de permissão.",
+      "guided": {
+        "prompt": "Complete «Estou com um bloqueio por causa de um problema de permissões». Digite só a preposição.",
+        "sentence": "I'm blocked ___ a permissions issue.",
+        "acceptedAnswers": [
+          "by"
+        ],
+        "feedback": "Depois de blocked, use by para indicar a causa do bloqueio."
+      },
+      "writing": {
+        "prompt": "Escreva uma atualização de duas ou três frases em inglês para o time. Inclua o que fez ontem, a tarefa de hoje e o bloqueio.",
+        "model": "Yesterday, I finished the login tests.\nToday, I'm working on the profile page.\nI'm blocked by a permissions issue.",
+        "checklist": [
+          "A primeira frase situa uma tarefa concluída no passado.",
+          "A atualização informa a tarefa de hoje.",
+          "O bloqueio aparece com sua causa."
+        ]
+      }
+    },
+    {
+      "id": "mudanca-pull-request",
+      "level": "B2",
+      "title": "Pedido de mudança em um pull request",
+      "objective": "Peça uma alteração concreta e explique por que ela é necessária.",
+      "scenario": "Você está revisando uma mudança no formulário de e-mail. Peça um teste para confirmar que um e-mail vazio é rejeitado.",
+      "guided": {
+        "prompt": "Complete «Podemos adicionar um teste para esse caso?». Digite só o verbo.",
+        "sentence": "Could we ___ a test for this case?",
+        "acceptedAnswers": [
+          "add"
+        ],
+        "feedback": "Use a forma básica add depois de Could we para fazer um pedido em tom colaborativo."
+      },
+      "writing": {
+        "prompt": "Escreva um comentário curto em inglês. Peça um teste para o caso de e-mail vazio e explique o que o teste deve confirmar.",
+        "model": "Could we add a test for the empty email case?\nThis would show that the form rejects an empty field.",
+        "checklist": [
+          "O comentário faz um pedido educado e direto.",
+          "O caso de e-mail vazio está identificado.",
+          "A mensagem explica o comportamento que o teste deve verificar."
+        ]
+      }
+    },
+    {
+      "id": "relato-de-bug",
+      "level": "B1",
+      "title": "Relato de bug",
+      "objective": "Explique como observar um erro funcional e separe o resultado esperado do real.",
+      "scenario": "Em homologação, abra a lista de tarefas e aplique um filtro. Clique em Clear filters. A lista deveria mostrar todas as tarefas, mas continua filtrada.",
+      "guided": {
+        "prompt": "Complete «Consigo reproduzir o problema em homologação». Digite só o verbo.",
+        "sentence": "I can ___ the issue in staging.",
+        "acceptedAnswers": [
+          "reproduce",
+          "replicate"
+        ],
+        "feedback": "Reproduce significa conseguir observar o mesmo problema. Staging é o ambiente de homologação."
+      },
+      "writing": {
+        "prompt": "Escreva um relato curto em inglês com o ambiente, a ordem dos passos, o que você esperava e o que aconteceu.",
+        "model": "I can reproduce the issue in staging.\n1. Open the task list.\n2. Apply a filter.\n3. Click Clear filters.\nI expected the list to show all tasks.\nThe list stayed filtered.",
+        "checklist": [
+          "O relato cita o ambiente de homologação.",
+          "Cada passo indica uma ação e os passos estão em ordem.",
+          "O que era esperado e o que aconteceu aparecem separados."
+        ]
+      }
+    }
+  ]
+}

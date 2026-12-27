@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-comparar-propostas",
+  "title": "Comparar propostas com critérios",
+  "level": "B2",
+  "objective": "Comparar custos, benefícios e restrições de duas propostas antes de recomendar uma delas.",
+  "explanation": "Leia a situação do festival e defina o que pesa na decisão desta edição. Compare as duas propostas com os mesmos critérios, como prazo, custo inicial e trabalho manual. Depois, veja qual critério pode pesar mais na próxima edição.\n\nUse whereas seguido de sujeito e verbo para comparar duas características na mesma frase. Se a preferência depender do contexto atual, abra com for now ou for this year e diga quando valeria reavaliar a escolha.",
+  "vocabulary": [
+    {
+      "en": "upfront cost",
+      "pt": "custo inicial",
+      "category": "noun"
+    },
+    {
+      "en": "running cost",
+      "pt": "custo recorrente",
+      "category": "noun"
+    },
+    {
+      "en": "whereas",
+      "pt": "ao passo que",
+      "category": "conjunction"
+    },
+    {
+      "en": "trade-off",
+      "pt": "vantagem obtida em troca de outra",
+      "category": "noun"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The cheaper option requires more staff time, whereas the other includes support.",
+      "pt": "A opção mais barata exige mais tempo da equipe, ao passo que a outra inclui suporte."
+    },
+    {
+      "en": "For now, reliability matters more than scale.",
+      "pt": "Por enquanto, confiabilidade importa mais do que escala."
+    }
+  ],
+  "materials": [
+    {
+      "id": "propostas-inscricao",
+      "title": "Two proposals for the festival booking desk",
+      "kind": "reading",
+      "paragraphs": [
+        "Proposal A would keep in-person booking and add an online form. It costs £900 to set up and can launch in four weeks, but volunteers would still need to reconcile the two lists on busy days.",
+        "Proposal B would use a single booking platform for online and in-person bookings. It costs £1,600 up front, includes remote support and can send automatic reminders. Installation would take eight weeks.",
+        "The festival opens in six weeks. The committee has £1,700 available, and volunteers handled the booking lists successfully last year. The committee hopes to reduce their workload before next year’s larger event."
+      ],
+      "glossary": [
+        {
+          "en": "reconcile the lists",
+          "pt": "conferir e conciliar as listas"
+        },
+        {
+          "en": "remote support",
+          "pt": "suporte remoto"
+        },
+        {
+          "en": "workload",
+          "pt": "carga de trabalho"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "priorizar-criterios",
+      "type": "choice",
+      "prompt": "Qual é o principal motivo para adotar a proposta A nesta edição?",
+      "options": [
+        "A equipe não tem verba para B.",
+        "A proposta B não oferece suporte remoto.",
+        "A proposta A pode ser lançada antes do evento e o processo manual é administrável."
+      ],
+      "correctAnswer": "A proposta A pode ser lançada antes do evento e o processo manual é administrável.",
+      "feedback": "As duas propostas cabem no orçamento. A atende ao prazo de seis semanas e o texto indica que o trabalho manual é viável neste evento.",
+      "materialIds": [
+        "propostas-inscricao"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com a conjunção que começa com where e equivale a “ao passo que”.",
+      "sentence": "A can launch in four weeks, ___ B takes eight.",
+      "acceptedAnswers": [
+        "whereas"
+      ],
+      "feedback": "Whereas coloca duas características em contraste. Cada lado pode ter sujeito e verbo próprios.",
+      "skillId": "comparar-com-whereas"
+    },
+    {
+      "id": "recomendar-proposta",
+      "type": "writing",
+      "prompt": "Escreva quatro a seis frases para o comitê. Compare prazo, verba e carga de trabalho. Dê uma recomendação para este ano e indique quando valeria reconsiderar a outra proposta.",
+      "modelAnswer": "I recommend Proposal A for this year. It costs £900 and can launch two weeks before the festival, whereas B would not be ready in time. A still requires manual checks, but our volunteers managed that work last year. Both options fit the budget, so I’d reconsider B before the larger event, when a single list and automatic reminders would save more time.",
+      "criteria": [
+        "Comparei os dois planos pelos mesmos critérios.",
+        "Justifiquei a escolha com o prazo e a capacidade da equipe.",
+        "Dei uma condição concreta para reconsiderar B."
+      ],
+      "materialIds": [
+        "propostas-inscricao"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "comparar-com-whereas",
+      "title": "Contrastar duas opções com whereas",
+      "hint": "Use a conjunção de comparação equivalente a “ao passo que”.",
+      "feedback": "Whereas coloca duas características em contraste. Cada lado pode ter sujeito e verbo próprios.",
+      "example": {
+        "en": "The cheaper option requires more staff time, whereas the other includes support.",
+        "pt": "A opção mais barata exige mais tempo da equipe, ao passo que a outra inclui suporte."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Contraste as opções com a conjunção que começa com where.",
+          "sentence": "The basic plan covers email, ___ the premium plan includes phone support.",
+          "acceptedAnswers": [
+            "whereas"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete o contraste com “ao passo que”, usando o termo que começa com where.",
+          "sentence": "Lab A is close to the office, ___ Lab B stays open later.",
+          "acceptedAnswers": [
+            "whereas"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Uma comparação por critérios",
+    "description": "Compare as mesmas dimensões e declare em que cenário a escolha vale.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Critério",
+        "rule": "Nomeie um requisito que decide entre as opções.",
+        "examples": [
+          {
+            "en": "The new service needs to be ready by July.",
+            "pt": "O novo serviço precisa ficar pronto até julho."
+          }
+        ]
+      },
+      {
+        "label": "Contraste",
+        "rule": "Use whereas para ligar duas características comparáveis.",
+        "examples": [
+          {
+            "en": "The local supplier can deliver in a week, whereas the other needs a month.",
+            "pt": "O fornecedor local pode entregar em uma semana, ao passo que o outro precisa de um mês."
+          }
+        ]
+      },
+      {
+        "label": "Recomendação situada",
+        "rule": "Indique a escolha atual e o que faria você rever a decisão.",
+        "examples": [
+          {
+            "en": "For now, I’d choose the local supplier. We could revisit the contract in autumn.",
+            "pt": "Por enquanto, eu escolheria o fornecedor local. Poderíamos rever o contrato no outono."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como você compara o prazo de duas opções na mesma frase?",
+      "answer": "Dê o prazo da primeira, use whereas e escreva o prazo da segunda com sujeito e verbo."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "advantages-disadvantages",
+      "title": "Discussing advantages and disadvantages",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b2/discussing-advantages-disadvantages",
+      "focus": "Observe como as pessoas reconhecem uma vantagem e em seguida explicitam a desvantagem que pode mudar a decisão."
+    }
+  ]
+}

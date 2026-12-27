@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "id": "there-passado",
+  "title": "O que existia antes",
+  "level": "A1",
+  "objective": "Descreva o que havia antes e compare com o que existe agora.",
+  "explanation": "Para falar do passado, troque there is por there was e there are por there were. Use was com um item ou algo incontável, e were com itens no plural. Palavras como yesterday e last week ajudam a localizar o momento.\n\nNa negativa, use there wasn’t ou there weren’t. Em uma pergunta, inverta: Was there…? ou Were there…?",
+  "infographic": {
+    "title": "Do presente para o passado",
+    "description": "Mantenha a quantidade do item e troque o verbo. A mesma ideia pode descrever um momento diferente.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "There was",
+        "rule": "Um item ou algo incontável no passado.",
+        "examples": [
+          {
+            "en": "There was one file yesterday.",
+            "pt": "Havia um arquivo ontem."
+          }
+        ]
+      },
+      {
+        "label": "There were",
+        "rule": "Vários itens no passado.",
+        "examples": [
+          {
+            "en": "There were two files yesterday.",
+            "pt": "Havia dois arquivos ontem."
+          }
+        ]
+      },
+      {
+        "label": "There wasn't / weren't",
+        "rule": "Ausência em um momento passado.",
+        "examples": [
+          {
+            "en": "There weren't any chairs.",
+            "pt": "Não havia cadeiras."
+          }
+        ]
+      },
+      {
+        "label": "Was there? / Were there?",
+        "rule": "Pergunta sobre o que havia.",
+        "examples": [
+          {
+            "en": "Was there a problem?",
+            "pt": "Havia um problema?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Em «There are three files today», troque today por yesterday e ajuste o verbo.",
+      "answer": "There were three files yesterday. Use were com three files."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "report",
+      "pt": "relatório",
+      "category": "noun",
+      "example": "There was a mistake in the report."
+    },
+    {
+      "en": "folder",
+      "pt": "pasta",
+      "category": "noun",
+      "example": "There were two files in the folder."
+    },
+    {
+      "en": "yesterday",
+      "pt": "ontem",
+      "category": "adverb",
+      "example": "We were here yesterday."
+    },
+    {
+      "en": "last week",
+      "pt": "na semana passada",
+      "category": "expression",
+      "example": "There was a meeting last week."
+    },
+    {
+      "en": "error",
+      "pt": "erro",
+      "category": "noun",
+      "example": "Was there an error?"
+    },
+    {
+      "en": "shelf",
+      "pt": "prateleira",
+      "category": "noun",
+      "example": "There were books on the shelf."
+    }
+  ],
+  "examples": [
+    {
+      "en": "There was a book on the desk yesterday.",
+      "pt": "Havia um livro na mesa de trabalho ontem.",
+      "context": "Você descreve como a mesa estava no dia anterior.",
+      "audio": "media/there-passado-exemplo-1.wav"
+    },
+    {
+      "en": "There were two files in the folder. Now there is one.",
+      "pt": "Havia dois arquivos na pasta. Agora há um.",
+      "context": "Você compara o conteúdo da pasta antes e depois de uma mudança.",
+      "audio": "media/there-passado-exemplo-2.wav"
+    },
+    {
+      "en": "There weren't any chairs in the room last week.",
+      "pt": "Não havia cadeiras na sala na semana passada.",
+      "context": "Você compara a organização da sala em dias diferentes.",
+      "audio": "media/there-passado-exemplo-3.wav"
+    },
+    {
+      "en": "Was there an error in the report?",
+      "pt": "Havia um erro no relatório?",
+      "context": "Você pergunta sobre uma versão anterior do relatório.",
+      "audio": "media/there-passado-exemplo-4.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "there-passado-lugares",
+      "title": "Descreva lugares no presente e no passado",
+      "source": "Fluent English Daily",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=DhGqz2RmEm4",
+      "focus": "Procure o trecho que troca there is e there are por there was e there were."
+    },
+    {
+      "id": "was-were-jennifer",
+      "title": "Was e were no passado",
+      "source": "JenniferESL",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=s_S9-FM46N0",
+      "focus": "Observe as formas de passado de be. Aplique a diferença de singular e plural às frases com there."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "there-afirmativa-passado",
+      "title": "Existência no passado",
+      "hint": "Escolha a forma passada de be pela quantidade que vem depois.",
+      "feedback": "Use there was com um item e there were com vários. Marque o momento com expressões como yesterday.",
+      "example": {
+        "en": "There was a message yesterday.",
+        "pt": "Havia uma mensagem ontem."
+      },
+      "variants": [
+        {
+          "id": "mochila-ontem",
+          "prompt": "Complete «Havia uma mochila na sala ontem». Digite a expressão de existência.",
+          "sentence": "___ a bag in the room yesterday.",
+          "acceptedAnswers": [
+            "There was"
+          ]
+        },
+        {
+          "id": "relatorios-semana-passada",
+          "prompt": "Complete «Havia quatro relatórios na semana passada». Digite a expressão de existência.",
+          "sentence": "___ four reports last week.",
+          "acceptedAnswers": [
+            "There were"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "there-negativa-passado",
+      "title": "Ausência no passado",
+      "hint": "Na negativa no passado, observe se o item está no singular ou no plural.",
+      "feedback": "Use there wasn’t any para o singular ou um incontável. Use there weren’t any para itens no plural. Também é possível usar no.",
+      "example": {
+        "en": "There weren't any chairs.",
+        "pt": "Não havia cadeiras."
+      },
+      "variants": [
+        {
+          "id": "papel-ontem",
+          "prompt": "Escreva «Não havia papel ontem». Use there e paper.",
+          "acceptedAnswers": [
+            "There wasn't any paper yesterday.",
+            "There wasn’t any paper yesterday.",
+            "There wasn't any paper yesterday",
+            "There wasn’t any paper yesterday",
+            "There was not any paper yesterday.",
+            "There was not any paper yesterday",
+            "There was no paper yesterday.",
+            "There was no paper yesterday",
+            "Yesterday, there wasn't any paper.",
+            "Yesterday, there wasn’t any paper.",
+            "Yesterday, there wasn't any paper",
+            "Yesterday, there wasn’t any paper",
+            "Yesterday, there was no paper.",
+            "Yesterday, there was no paper"
+          ]
+        },
+        {
+          "id": "arquivos-semana-passada",
+          "prompt": "Escreva «Não havia arquivos na semana passada». Use there e files.",
+          "acceptedAnswers": [
+            "There weren't any files last week.",
+            "There weren’t any files last week.",
+            "There weren't any files last week",
+            "There weren’t any files last week",
+            "There were not any files last week.",
+            "There were not any files last week",
+            "There were no files last week.",
+            "There were no files last week",
+            "Last week, there weren't any files.",
+            "Last week, there weren’t any files.",
+            "Last week, there weren't any files",
+            "Last week, there weren’t any files",
+            "Last week, there were no files.",
+            "Last week, there were no files"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "there-pergunta-passado",
+      "title": "Perguntas sobre o que havia",
+      "hint": "A pergunta começa pela forma de be no passado, seguida de there.",
+      "feedback": "Use Was there em perguntas de singular e Were there em perguntas de plural.",
+      "example": {
+        "en": "Was there a meeting yesterday?",
+        "pt": "Havia uma reunião ontem?"
+      },
+      "variants": [
+        {
+          "id": "perguntar-chamado-ontem",
+          "prompt": "Pergunte «Havia um chamado ontem?». Use ticket e yesterday.",
+          "acceptedAnswers": [
+            "Was there a ticket yesterday?",
+            "Was there a ticket yesterday"
+          ]
+        },
+        {
+          "id": "perguntar-erros-ontem",
+          "prompt": "Pergunte «Havia dois erros ontem?». Use errors e yesterday.",
+          "acceptedAnswers": [
+            "Were there two errors yesterday?",
+            "Were there two errors yesterday",
+            "Were there 2 errors yesterday?",
+            "Were there 2 errors yesterday"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "singular-ontem",
+      "type": "choice",
+      "prompt": "Indique que havia uma reunião ontem.",
+      "sentence": "___ a meeting yesterday.",
+      "options": [
+        "There is",
+        "There was",
+        "There were"
+      ],
+      "correctAnswer": "There was",
+      "feedback": "Yesterday indica passado e a meeting está no singular. Use There was.",
+      "study": {
+        "title": "Um item no passado",
+        "explanation": "Troque there is por there was quando fala de uma coisa só em um momento passado.",
+        "example": {
+          "parts": [
+            {
+              "label": "Existência no passado",
+              "en": "There was"
+            },
+            {
+              "label": "Item",
+              "en": "a computer"
+            },
+            {
+              "label": "Lugar e tempo",
+              "en": "on the desk yesterday."
+            }
+          ],
+          "pt": "Havia um computador na mesa ontem."
+        },
+        "videoIds": [
+          "there-passado-lugares",
+          "was-were-jennifer"
+        ]
+      },
+      "skillId": "there-afirmativa-passado"
+    },
+    {
+      "id": "plural-ontem",
+      "type": "choice",
+      "prompt": "Indique que havia dois relatórios na pasta ontem.",
+      "sentence": "___ two reports in the folder yesterday.",
+      "options": [
+        "There were",
+        "There was",
+        "There are"
+      ],
+      "correctAnswer": "There were",
+      "feedback": "Two reports está no plural e yesterday indica passado. Use There were.",
+      "study": {
+        "title": "Vários itens no passado",
+        "explanation": "Troque there are por there were quando os itens estão no plural e a situação já passou.",
+        "example": {
+          "parts": [
+            {
+              "label": "Existência no passado",
+              "en": "There were"
+            },
+            {
+              "label": "Quantidade",
+              "en": "three chairs"
+            },
+            {
+              "label": "Lugar e tempo",
+              "en": "in the room yesterday."
+            }
+          ],
+          "pt": "Havia três cadeiras na sala ontem."
+        },
+        "videoIds": [
+          "there-passado-lugares",
+          "was-were-jennifer"
+        ]
+      },
+      "skillId": "there-afirmativa-passado"
+    },
+    {
+      "id": "situar-livro-ontem",
+      "type": "text",
+      "prompt": "Escreva «Havia um livro na mesa de trabalho ontem». Use desk.",
+      "acceptedAnswers": [
+        "There was a book on the desk yesterday.",
+        "There was a book on the desk yesterday",
+        "Yesterday, there was a book on the desk.",
+        "Yesterday, there was a book on the desk",
+        "Yesterday there was a book on the desk.",
+        "Yesterday there was a book on the desk"
+      ],
+      "feedback": "Use there was para a book. Yesterday pode aparecer no início ou no fim da frase.",
+      "study": {
+        "title": "Escolha o lugar e o momento",
+        "explanation": "Use a forma de existência, diga o lugar e acrescente yesterday para mostrar quando.",
+        "example": {
+          "parts": [
+            {
+              "label": "Existência",
+              "en": "There was"
+            },
+            {
+              "label": "Item",
+              "en": "a key"
+            },
+            {
+              "label": "Lugar e tempo",
+              "en": "on the shelf yesterday."
+            }
+          ],
+          "pt": "Havia uma chave na prateleira ontem."
+        },
+        "videoIds": [
+          "there-passado-lugares",
+          "was-were-jennifer"
+        ]
+      },
+      "skillId": "there-afirmativa-passado"
+    },
+    {
+      "id": "nega-livros-ontem",
+      "type": "text",
+      "prompt": "Escreva «Não havia livros na prateleira ontem». Use there e shelf.",
+      "acceptedAnswers": [
+        "There weren't any books on the shelf yesterday.",
+        "There weren’t any books on the shelf yesterday.",
+        "There weren't any books on the shelf yesterday",
+        "There weren’t any books on the shelf yesterday",
+        "There were not any books on the shelf yesterday.",
+        "There were not any books on the shelf yesterday",
+        "There were no books on the shelf yesterday.",
+        "There were no books on the shelf yesterday",
+        "Yesterday, there weren't any books on the shelf.",
+        "Yesterday, there weren’t any books on the shelf.",
+        "Yesterday, there weren't any books on the shelf",
+        "Yesterday, there weren’t any books on the shelf",
+        "Yesterday there weren't any books on the shelf.",
+        "Yesterday there weren’t any books on the shelf.",
+        "Yesterday there weren't any books on the shelf",
+        "Yesterday there weren’t any books on the shelf",
+        "Yesterday, there were no books on the shelf.",
+        "Yesterday, there were no books on the shelf",
+        "Yesterday there were no books on the shelf.",
+        "Yesterday there were no books on the shelf"
+      ],
+      "feedback": "Use weren’t any com o plural books. Você também pode usar there were no books.",
+      "study": {
+        "title": "Ausência em um grupo no passado",
+        "explanation": "Para negar no plural, use there weren’t any ou there were no. Depois indique o grupo e o lugar.",
+        "example": {
+          "parts": [
+            {
+              "label": "Ausência",
+              "en": "There weren't any"
+            },
+            {
+              "label": "Grupo",
+              "en": "chairs"
+            },
+            {
+              "label": "Lugar e tempo",
+              "en": "in the room yesterday."
+            }
+          ],
+          "pt": "Não havia cadeiras na sala ontem."
+        },
+        "videoIds": [
+          "there-passado-lugares",
+          "was-were-jennifer"
+        ]
+      },
+      "skillId": "there-negativa-passado"
+    },
+    {
+      "id": "perguntar-erro-passado",
+      "type": "text",
+      "prompt": "Pergunte «Havia um erro no relatório?». Use error e report.",
+      "acceptedAnswers": [
+        "Was there an error in the report?",
+        "Was there an error in the report"
+      ],
+      "feedback": "Em perguntas sobre um item no passado, use Was there. Como error começa com som de vogal, use an.",
+      "study": {
+        "title": "Inverta para perguntar",
+        "explanation": "Em uma pergunta de singular no passado, coloque was antes de there. Depois indique o item.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Was there"
+            },
+            {
+              "label": "Um item",
+              "en": "a problem"
+            },
+            {
+              "label": "Lugar",
+              "en": "in the room?"
+            }
+          ],
+          "pt": "Havia um problema na sala?"
+        },
+        "videoIds": [
+          "there-passado-lugares",
+          "was-were-jennifer"
+        ]
+      },
+      "skillId": "there-pergunta-passado"
+    },
+    {
+      "id": "comparar-pasta-agora",
+      "type": "text",
+      "prompt": "Complete a comparação com a expressão de existência do passado. Digite só o que falta.",
+      "sentence": "___ two files yesterday. There is one file today.",
+      "acceptedAnswers": [
+        "There were"
+      ],
+      "feedback": "Use There were com two files no passado. There is acompanha one file no presente.",
+      "study": {
+        "title": "Compare antes e agora",
+        "explanation": "Use dois marcadores de tempo, como last week e today, e ajuste was ou were para o primeiro momento.",
+        "example": {
+          "parts": [
+            {
+              "label": "Passado",
+              "en": "There was one key last week."
+            },
+            {
+              "label": "Presente",
+              "en": "There are two keys today."
+            }
+          ],
+          "pt": "Havia uma chave na semana passada. Hoje há duas chaves."
+        },
+        "videoIds": [
+          "there-passado-lugares",
+          "was-were-jennifer"
+        ]
+      },
+      "skillId": "there-afirmativa-passado"
+    },
+    {
+      "id": "dizer-tres-arquivos-ontem",
+      "type": "speaking",
+      "prompt": "Diga «Havia três arquivos na pasta ontem».",
+      "modelAnswer": "There were three files in the folder yesterday.",
+      "study": {
+        "title": "Descreva o estado anterior",
+        "explanation": "Use there were com o número no plural e feche com o lugar e o tempo.",
+        "example": {
+          "parts": [
+            {
+              "label": "Passado",
+              "en": "There were"
+            },
+            {
+              "label": "Grupo",
+              "en": "two keys"
+            },
+            {
+              "label": "Lugar e tempo",
+              "en": "in the bag yesterday."
+            }
+          ],
+          "pt": "Havia duas chaves na bolsa ontem."
+        },
+        "videoIds": [
+          "there-passado-lugares",
+          "was-were-jennifer"
+        ]
+      },
+      "audio": "media/there-passado-dizer-tres-arquivos-ontem.wav",
+      "skillId": "there-afirmativa-passado"
+    },
+    {
+      "id": "perguntar-reuniao-ontem",
+      "type": "speaking",
+      "prompt": "Pergunte «Havia uma reunião ontem?» usando there.",
+      "modelAnswer": "Was there a meeting yesterday?",
+      "study": {
+        "title": "Pergunte o que havia",
+        "explanation": "Comece com Was there para perguntar sobre um evento singular no passado.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Was there"
+            },
+            {
+              "label": "Evento",
+              "en": "a class"
+            },
+            {
+              "label": "Tempo",
+              "en": "yesterday?"
+            }
+          ],
+          "pt": "Havia uma aula ontem?"
+        },
+        "videoIds": [
+          "there-passado-lugares",
+          "was-were-jennifer"
+        ]
+      },
+      "audio": "media/there-passado-perguntar-reuniao-ontem.wav",
+      "skillId": "there-pergunta-passado"
+    }
+  ]
+}

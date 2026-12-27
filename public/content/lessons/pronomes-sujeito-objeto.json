@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "id": "pronomes-sujeito-objeto",
+  "title": "Pronomes de sujeito e de objeto",
+  "level": "A1",
+  "objective": "Escolha o pronome certo para dizer quem faz e quem recebe uma ação.",
+  "explanation": "O pronome de sujeito indica quem pratica a ação. Em «She knows me», she (ela) é o sujeito de knows. Os pronomes de sujeito são I, you, he, she, it, we e they. Escreva I sempre com letra maiúscula.\n\nO pronome de objeto pode vir depois de um verbo ou de uma preposição. Na mesma frase, me (me) é o objeto de knows. As formas de objeto são me, you, him, her, it, us e them. You e it mantêm a mesma forma nas duas posições.",
+  "vocabulary": [
+    {
+      "en": "know",
+      "pt": "conhecer",
+      "category": "verb"
+    },
+    {
+      "en": "help",
+      "pt": "ajudar",
+      "category": "verb"
+    },
+    {
+      "en": "see",
+      "pt": "ver",
+      "category": "verb"
+    },
+    {
+      "en": "call",
+      "pt": "ligar para, chamar",
+      "category": "verb"
+    },
+    {
+      "en": "with",
+      "pt": "com",
+      "category": "preposition"
+    }
+  ],
+  "examples": [
+    {
+      "en": "She knows me.",
+      "pt": "Ela me conhece.",
+      "context": "Ao explicar, durante uma apresentação, que uma colega já conhece você.",
+      "audio": "media/pronomes-sujeito-objeto-exemplo-1.wav"
+    },
+    {
+      "en": "We help them.",
+      "pt": "Nós os ajudamos.",
+      "context": "Ao explicar quem presta suporte a outro time.",
+      "audio": "media/pronomes-sujeito-objeto-exemplo-2.wav"
+    },
+    {
+      "en": "I work with him.",
+      "pt": "Eu trabalho com ele.",
+      "context": "Ao apresentar um colega da sua equipe.",
+      "audio": "media/pronomes-sujeito-objeto-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "presente-simples",
+      "title": "Presente simples com he, she e it",
+      "source": "Learn English with Cambridge",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=-h0owEpgVeI&t=59s",
+      "focus": "Observe quando o verbo ganha s depois de he, she e it. O link começa na explicação da forma."
+    },
+    {
+      "id": "sujeito-elllo",
+      "title": "Pronomes de sujeito em frases curtas",
+      "source": "ELLLO",
+      "language": "Em inglês",
+      "url": "https://www.elllo.org/english/course/L1-09-SubjectPronoun.htm",
+      "focus": "Observe como nomes são substituídos por I, you, he, she, it, we e they."
+    },
+    {
+      "id": "pronomes-ingles-engvid",
+      "title": "Como escolher entre I e me, she e her, they e them",
+      "source": "engVid · Rebecca",
+      "language": "Em inglês",
+      "url": "https://www.engvid.com/english-grammar-pronoun-challenge/",
+      "focus": "Separe sujeito, verbo e objeto. Faça o quiz da página para conferir suas escolhas."
+    },
+    {
+      "id": "pronomes-em-contexto",
+      "title": "Pronomes em uma conversa sobre uma bicicleta",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/personal-pronouns-possessives",
+      "focus": "Use a transcrição para localizar os pronomes depois de verbos e preposições."
+    },
+    {
+      "id": "presente-simples-ellii",
+      "title": "O verbo muda com he, she e it",
+      "source": "Ellii",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=nvVdIJ0las0&t=81s",
+      "focus": "Compare as formas do verbo com os diferentes pronomes e tente o exercício no final."
+    },
+    {
+      "id": "pronomes",
+      "title": "Pronomes em inglês",
+      "source": "Teacher Izzy Nobre",
+      "language": "Em português",
+      "url": "https://www.youtube.com/watch?v=wbDdge6pK3c",
+      "focus": "Compare as formas de sujeito e de objeto com uma explicação em português."
+    }
+  ],
+  "infographic": {
+    "title": "Sujeito, verbo e objeto",
+    "description": "Em frases afirmativas como «She calls me», o verbo liga quem faz a ação a quem a recebe. Leia os exemplos na ordem dos cartões.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Sujeito",
+        "rule": "Indica quem faz a ação. Vem antes do verbo nessas frases.",
+        "examples": [
+          {
+            "en": "She",
+            "pt": "ela"
+          },
+          {
+            "en": "They",
+            "pt": "eles ou elas"
+          }
+        ]
+      },
+      {
+        "label": "Verbo",
+        "rule": "É a ação da frase. No presente, call vira calls com she.",
+        "examples": [
+          {
+            "en": "calls",
+            "pt": "liga para"
+          },
+          {
+            "en": "help",
+            "pt": "ajudam"
+          }
+        ]
+      },
+      {
+        "label": "Objeto",
+        "rule": "Indica quem recebe a ação. A forma de objeto também vem depois de preposições como with.",
+        "examples": [
+          {
+            "en": "me.",
+            "pt": "mim"
+          },
+          {
+            "en": "us.",
+            "pt": "a gente"
+          }
+        ]
+      }
+    ],
+    "reminder": {
+      "title": "Formas de sujeito e de objeto",
+      "text": "I → me, he → him, she → her, we → us e they → them. You e it têm a mesma forma nas duas posições."
+    },
+    "recall": {
+      "question": "Escreva «Eles me ajudam» em inglês de memória. Que forma de I vem depois de help?",
+      "answer": "They help me. They é o sujeito antes de help. Me é a forma de objeto de I."
+    }
+  },
+  "reviewSkills": [
+    {
+      "id": "pronome-sujeito",
+      "title": "Pronome de sujeito",
+      "hint": "Pergunte quem faz a ação e olhe para a posição antes do verbo.",
+      "feedback": "O pronome de sujeito indica quem age. Use he, she, we ou they antes do verbo.",
+      "example": {
+        "en": "She calls us.",
+        "pt": "Ela nos liga."
+      },
+      "variants": [
+        {
+          "id": "ela-le-arquivo",
+          "prompt": "Complete «Ela lê o arquivo». Digite só o pronome.",
+          "sentence": "___ reads the file.",
+          "acceptedAnswers": [
+            "she"
+          ]
+        },
+        {
+          "id": "eles-abrem-arquivo",
+          "prompt": "Complete «Eles abrem o arquivo». Digite só o pronome.",
+          "sentence": "___ open the file.",
+          "acceptedAnswers": [
+            "they"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronome-objeto",
+      "title": "Pronome de objeto",
+      "hint": "A pessoa recebe a ação ou vem depois de uma preposição?",
+      "feedback": "Depois de um verbo ou de uma preposição, use a forma de objeto, como me, him, her, us ou them.",
+      "example": {
+        "en": "I work with them.",
+        "pt": "Trabalho com eles."
+      },
+      "variants": [
+        {
+          "id": "jo-viu-ela",
+          "prompt": "Complete «Jo a viu». Digite só o pronome de objeto.",
+          "sentence": "Jo saw ___.",
+          "acceptedAnswers": [
+            "her"
+          ]
+        },
+        {
+          "id": "lia-ligou-para-eles",
+          "prompt": "Complete «Lia ligou para eles». Digite só o pronome de objeto.",
+          "sentence": "Lia called ___.",
+          "acceptedAnswers": [
+            "them"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "sujeito-ela",
+      "type": "choice",
+      "prompt": "Complete «Ela me conhece» com o pronome que indica quem conhece.",
+      "sentence": "___ knows me.",
+      "options": [
+        "She",
+        "Her",
+        "Him"
+      ],
+      "correctAnswer": "She",
+      "feedback": "She é o pronome de sujeito de knows. A forma her é usada como objeto, como em I know her.",
+      "study": {
+        "title": "Quem faz a ação?",
+        "explanation": "Comece pelo verbo. Pergunte quem faz a ação e escolha a forma de sujeito, como I, she ou they. Em uma afirmação simples em inglês, esse pronome vem antes do verbo.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quem faz",
+              "en": "They"
+            },
+            {
+              "label": "Ação",
+              "en": "help"
+            },
+            {
+              "label": "Quem recebe",
+              "en": "us."
+            }
+          ],
+          "pt": "Eles nos ajudam."
+        },
+        "videoIds": [
+          "sujeito-elllo",
+          "pronomes-ingles-engvid",
+          "pronomes"
+        ]
+      },
+      "skillId": "pronome-sujeito"
+    },
+    {
+      "id": "escolher-pronome-objeto",
+      "type": "text",
+      "prompt": "Complete «Eu a conheço» com o pronome de objeto.",
+      "sentence": "I know ___.",
+      "acceptedAnswers": [
+        "her"
+      ],
+      "feedback": "Her é a forma de objeto de she. Nessa frase, aparece depois de know.",
+      "study": {
+        "title": "Quem recebe a ação?",
+        "explanation": "Depois de um verbo como know ou call, use a forma de objeto para indicar quem recebe a ação. He muda para him. She muda para her.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quem faz",
+              "en": "I"
+            },
+            {
+              "label": "Ação",
+              "en": "call"
+            },
+            {
+              "label": "Quem recebe",
+              "en": "him."
+            }
+          ],
+          "pt": "Eu ligo para ele."
+        },
+        "videoIds": [
+          "pronomes-ingles-engvid",
+          "pronomes-em-contexto",
+          "pronomes"
+        ]
+      },
+      "skillId": "pronome-objeto"
+    },
+    {
+      "id": "objeto-eles",
+      "type": "choice",
+      "prompt": "Escolha o pronome para dizer «Nós os ajudamos».",
+      "sentence": "We help ___.",
+      "options": [
+        "they",
+        "them",
+        "us"
+      ],
+      "correctAnswer": "them",
+      "feedback": "Them é a forma de objeto de they. O sujeito da frase é we, que indica quem ajuda.",
+      "study": {
+        "title": "They e them têm funções diferentes",
+        "explanation": "Use they para indicar quem faz a ação. Use them para dizer de quem a ação trata, como quando você vê ou ajuda outras pessoas.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quem faz",
+              "en": "She"
+            },
+            {
+              "label": "Ação",
+              "en": "sees"
+            },
+            {
+              "label": "Quem é visto",
+              "en": "them."
+            }
+          ],
+          "pt": "Ela os vê."
+        },
+        "videoIds": [
+          "pronomes-ingles-engvid",
+          "pronomes-em-contexto",
+          "pronomes"
+        ]
+      },
+      "skillId": "pronome-objeto"
+    },
+    {
+      "id": "traduzir-ela-nos-ve",
+      "type": "text",
+      "prompt": "Escreva em inglês «Ela nos vê».",
+      "acceptedAnswers": [
+        "She sees us.",
+        "She sees us"
+      ],
+      "feedback": "She indica quem vê e us indica quem é visto. No presente, use sees com she.",
+      "study": {
+        "title": "Monte a frase em três partes",
+        "explanation": "Escreva quem faz a ação, o verbo e quem recebe a ação. No presente, com he ou she, see vira sees e help vira helps. Depois do verbo, use a forma de objeto.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "He"
+            },
+            {
+              "label": "Verbo no presente",
+              "en": "helps"
+            },
+            {
+              "label": "Objeto",
+              "en": "me."
+            }
+          ],
+          "pt": "Ele me ajuda."
+        },
+        "videoIds": [
+          "presente-simples-ellii",
+          "presente-simples",
+          "pronomes-ingles-engvid"
+        ]
+      },
+      "skillId": "pronome-objeto"
+    },
+    {
+      "id": "traduzir-ele-nos-ajuda",
+      "type": "text",
+      "prompt": "Escreva em inglês «Ele nos ajuda». Use o verbo help.",
+      "acceptedAnswers": [
+        "He helps us.",
+        "He helps us"
+      ],
+      "feedback": "He indica quem ajuda. No presente, help vira helps com he. Us é quem recebe a ajuda.",
+      "study": {
+        "title": "Escolha a forma do verbo e do pronome",
+        "explanation": "Em uma afirmação no presente, acrescente s a verbos como call e help depois de he ou she. Quando outras pessoas fazem algo por nós, use us depois do verbo.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "She"
+            },
+            {
+              "label": "Verbo com s",
+              "en": "calls"
+            },
+            {
+              "label": "Objeto",
+              "en": "them."
+            }
+          ],
+          "pt": "Ela liga para eles."
+        },
+        "videoIds": [
+          "presente-simples-ellii",
+          "presente-simples",
+          "pronomes-ingles-engvid"
+        ]
+      },
+      "skillId": "pronome-sujeito"
+    },
+    {
+      "id": "traduzir-trabalhamos-com-ela",
+      "type": "text",
+      "prompt": "Escreva em inglês «Nós trabalhamos com ela». Use work with.",
+      "acceptedAnswers": [
+        "We work with her.",
+        "We work with her"
+      ],
+      "feedback": "We é o sujeito de work. Depois de with, use her para dizer «com ela».",
+      "study": {
+        "title": "Use a forma de objeto depois de with",
+        "explanation": "With quer dizer «com». Depois de with, use formas como me, him, her, us ou them. Para dizer quem trabalha, use um pronome de sujeito antes de work.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "They"
+            },
+            {
+              "label": "Ação e preposição",
+              "en": "work with"
+            },
+            {
+              "label": "Objeto",
+              "en": "us."
+            }
+          ],
+          "pt": "Eles trabalham com a gente."
+        },
+        "videoIds": [
+          "pronomes-em-contexto",
+          "pronomes-ingles-engvid",
+          "pronomes"
+        ]
+      },
+      "skillId": "pronome-objeto"
+    },
+    {
+      "id": "dizer-frase",
+      "type": "speaking",
+      "prompt": "Diga em voz alta «Ele me conhece» em inglês.",
+      "modelAnswer": "He knows me.",
+      "audio": "media/pronomes-sujeito-objeto-dizer-frase.wav",
+      "study": {
+        "title": "Leia a ordem antes de falar",
+        "explanation": "Pense nos três pedaços da frase. Comece pela pessoa que faz a ação, use o verbo com s para he ou she e termine com a forma de objeto.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pessoa",
+              "en": "She"
+            },
+            {
+              "label": "Ação",
+              "en": "sees"
+            },
+            {
+              "label": "Objeto",
+              "en": "him."
+            }
+          ],
+          "pt": "Ela o vê."
+        },
+        "videoIds": [
+          "pronomes-ingles-engvid",
+          "presente-simples-ellii",
+          "pronomes"
+        ]
+      },
+      "skillId": "pronome-sujeito"
+    },
+    {
+      "id": "dizer-com-preposicao",
+      "type": "speaking",
+      "prompt": "Diga em voz alta «Eu trabalho com eles» em inglês.",
+      "modelAnswer": "I work with them.",
+      "audio": "media/pronomes-sujeito-objeto-dizer-com-preposicao.wav",
+      "study": {
+        "title": "Diga com quem você trabalha",
+        "explanation": "Monte primeiro a parte que diz quem trabalha. Em seguida, use with e a forma de objeto para indicar a companhia. Você pode pensar na frase por escrito antes de falar.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quem trabalha",
+              "en": "We"
+            },
+            {
+              "label": "Trabalhar com",
+              "en": "work with"
+            },
+            {
+              "label": "Companhia",
+              "en": "her."
+            }
+          ],
+          "pt": "Nós trabalhamos com ela."
+        },
+        "videoIds": [
+          "pronomes-em-contexto",
+          "pronomes-ingles-engvid",
+          "pronomes"
+        ]
+      },
+      "skillId": "pronome-objeto"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-distinguir-evidencia",
+  "title": "Distinguir evidência de opinião",
+  "level": "B2",
+  "objective": "Avaliar se um dado sustenta uma afirmação e apontar uma limitação da evidência.",
+  "explanation": "Leia o relatório da biblioteca separando tese, dados e alcance. Localize de quem são os 180 registros, em qual horário a pesquisa aconteceu e quais moradores ficam pouco representados. Compare esse grupo com o público ao qual o gestor estende sua conclusão.\n\nAo avaliar o resultado, escreva primeiro o que foi medido. Use the survey suggests para uma interpretação apoiada pelo dado. Em seguida, indique a limitação e uma forma de consultar quem ficou fora da amostra.",
+  "vocabulary": [
+    {
+      "en": "claim",
+      "pt": "afirmação",
+      "category": "noun"
+    },
+    {
+      "en": "survey",
+      "pt": "pesquisa de opinião",
+      "category": "noun"
+    },
+    {
+      "en": "respondent",
+      "pt": "pessoa que respondeu",
+      "category": "noun"
+    },
+    {
+      "en": "suggest",
+      "pt": "indicar ou sugerir",
+      "category": "verb"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The survey suggests that evening visitors value the longer opening hours.",
+      "pt": "A pesquisa sugere que visitantes do período noturno valorizam o horário estendido."
+    },
+    {
+      "en": "The finding tells us little about people who never use the library.",
+      "pt": "O resultado diz pouco sobre quem nunca usa a biblioteca."
+    }
+  ],
+  "materials": [
+    {
+      "id": "monitoramento",
+      "title": "What the library trial actually showed",
+      "kind": "reading",
+      "paragraphs": [
+        "After a four-week trial, the library reported that 72% of survey respondents wanted Thursday opening hours to remain in place. The branch manager described the result as evidence that local residents wanted longer hours.",
+        "The survey had 180 responses, all collected at the branch after six in the evening. Over the same period, weekday afternoon visits fell slightly, while total Thursday visits rose. The team did not survey residents who rarely visit or compare results with another branch.",
+        "The committee wants to know whether residents across the district would use the late opening before extending it to three sites."
+      ],
+      "glossary": [
+        {
+          "en": "survey respondents",
+          "pt": "pessoas que responderam à pesquisa"
+        },
+        {
+          "en": "branch",
+          "pt": "unidade"
+        },
+        {
+          "en": "fell slightly",
+          "pt": "caíram ligeiramente"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "avaliar-amostra",
+      "type": "choice",
+      "prompt": "Qual conclusão os dados sustentam com mais força?",
+      "options": [
+        "A maioria das pessoas do distrito prefere horários mais longos.",
+        "A maioria das pessoas consultadas à noite apoia manter aquele horário.",
+        "O horário noturno provocou a queda das visitas à tarde."
+      ],
+      "correctAnswer": "A maioria das pessoas consultadas à noite apoia manter aquele horário.",
+      "feedback": "A pesquisa cobriu quem estava na unidade depois das 18h. Ela descreve esse grupo e oferece evidência limitada sobre o distrito inteiro.",
+      "materialIds": [
+        "monitoramento"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com suggest no presente para indicar uma interpretação plausível.",
+      "sentence": "The survey ___ that many evening visitors value the change.",
+      "acceptedAnswers": [
+        "suggests"
+      ],
+      "feedback": "Suggests é usado para uma interpretação apoiada por algum indício. Com sujeito no singular, use a terminação -s.",
+      "skillId": "usar-suggests"
+    },
+    {
+      "id": "avaliar-conclusao",
+      "type": "writing",
+      "prompt": "Escreva para o comitê. Informe o que os 72% de fato representam, explique a limitação da amostra e indique uma informação a coletar antes de decidir.",
+      "modelAnswer": "The result suggests that evening visitors support keeping Thursday’s late opening. It covers 180 people surveyed at one branch after six, so it tells us less about residents who seldom visit. Before extending the policy, I’d ask residents near the other branches when they could realistically attend.",
+      "criteria": [
+        "Identifiquei o grupo consultado.",
+        "Qualifiquei o alcance da evidência.",
+        "Sugeri como preencher uma lacuna concreta."
+      ],
+      "materialIds": [
+        "monitoramento"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "usar-suggests",
+      "title": "Qualificar uma interpretação com suggests",
+      "hint": "Use a forma de terceira pessoa do verbo suggest.",
+      "feedback": "Suggests é usado para uma interpretação apoiada por algum indício. Com sujeito no singular, use a terminação -s.",
+      "example": {
+        "en": "The survey suggests that evening visitors value the longer opening hours.",
+        "pt": "A pesquisa sugere que visitantes do período noturno valorizam o horário estendido."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Use suggest no presente para evitar uma conclusão categórica.",
+          "sentence": "The uptake ___ that the new service meets a real need.",
+          "acceptedAnswers": [
+            "suggests"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Complete com o verbo suggest concordando com the pilot.",
+          "sentence": "The pilot ___ that customers prefer a shorter form.",
+          "acceptedAnswers": [
+            "suggests"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Afirmação, evidência e alcance",
+    "description": "Verifique até onde o resultado permite ir antes de escrever a conclusão.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "Afirmação",
+        "rule": "Identifique o que a pessoa defende com base nos números.",
+        "examples": [
+          {
+            "en": "The manager believes demand is rising across the city.",
+            "pt": "A gerente acredita que a demanda está crescendo na cidade toda."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      },
+      {
+        "label": "Evidência",
+        "rule": "Registre quem entrou na amostra e o que foi observado.",
+        "examples": [
+          {
+            "en": "The trial recorded 80 visitors at one site on Friday evenings.",
+            "pt": "O teste registrou 80 visitantes em uma unidade nas noites de sexta-feira."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      },
+      {
+        "label": "Alcance",
+        "rule": "Use suggests para uma interpretação com limites claros.",
+        "examples": [
+          {
+            "en": "The trial suggests there is some demand for late opening at that site.",
+            "pt": "O teste sugere que há alguma demanda por horário estendido naquela unidade."
+          }
+        ],
+        "labelLanguage": "pt-BR"
+      }
+    ],
+    "recall": {
+      "question": "Que pergunta ajuda a avaliar se o resultado representa um público maior?",
+      "answer": "Quem participou da coleta e quem não teve oportunidade de participar?"
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "misleading-statistics",
+      "title": "How statistics can be misleading",
+      "source": "TED-Ed",
+      "language": "Em inglês",
+      "url": "https://www.ted.com/talks/mark_liddell_how_statistics_can_be_misleading",
+      "focus": "Observe como reunir grupos diferentes em um único número pode alterar a interpretação dos dados."
+    }
+  ]
+}

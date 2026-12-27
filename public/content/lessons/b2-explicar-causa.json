@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "b2-explicar-causa",
+  "title": "Explicar um problema técnico com precisão",
+  "level": "B2",
+  "objective": "Distinguir observação, hipótese e evidência ao comunicar um problema técnico.",
+  "explanation": "No relato da equipe de suporte, destaque em linhas separadas o comportamento observado, as condições compartilhadas e o caso que ainda precisa de informação. Repare em quais testes repetiram o resultado e em quais a equipe só tem o relato inicial.\n\nUse appears to ou may be linked to para formular uma hipótese com alcance claro. Escolha um próximo teste que varie uma condição por vez e diga qual informação você precisa pedir para documentar o resultado.",
+  "vocabulary": [
+    {
+      "en": "intermittent",
+      "pt": "intermitente",
+      "category": "adjective"
+    },
+    {
+      "en": "trigger",
+      "pt": "desencadear",
+      "category": "verb"
+    },
+    {
+      "en": "rule out",
+      "pt": "descartar após verificação",
+      "category": "verb"
+    },
+    {
+      "en": "appears to",
+      "pt": "parece",
+      "category": "expression"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The error appears to affect files with accented characters in the filename.",
+      "pt": "O erro parece afetar arquivos com caracteres acentuados no nome."
+    },
+    {
+      "en": "Renaming the file resolved the issue in two tests.",
+      "pt": "Renomear o arquivo resolveu o problema em dois testes."
+    }
+  ],
+  "materials": [
+    {
+      "id": "relato-tecnico",
+      "title": "A note from the support queue",
+      "kind": "reading",
+      "paragraphs": [
+        "The upload page showed an error for three employees who tried to submit a PDF named “Pré-approval.pdf”. The files were under the size limit, and the same files uploaded after the employees changed their names to “Pre-approval.pdf”.",
+        "One employee also reported an upload failure for a filename without accents. That person was on a guest network and has not yet sent us the file or the time of the failure. So far, the team has not tested different browsers or reproduced the guest-network failure."
+      ],
+      "glossary": [
+        {
+          "en": "size limit",
+          "pt": "limite de tamanho"
+        },
+        {
+          "en": "guest network",
+          "pt": "rede para visitantes"
+        },
+        {
+          "en": "reproduced",
+          "pt": "observado novamente em condições de teste"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "isolar-evidencia",
+      "type": "choice",
+      "prompt": "Qual resumo reflete a evidência disponível?",
+      "options": [
+        "A rede de visitantes é a causa confirmada de todos os erros.",
+        "Remover o acento funcionou nos três casos, mas ainda há um relato que a hipótese não explica.",
+        "Os arquivos ultrapassavam o limite de tamanho."
+      ],
+      "correctAnswer": "Remover o acento funcionou nos três casos, mas ainda há um relato que a hipótese não explica.",
+      "feedback": "Três envios funcionaram após renomear o arquivo. O outro relato pode ter uma causa distinta e ainda carece de informações.",
+      "materialIds": [
+        "relato-tecnico"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "usar-expressao",
+      "type": "text",
+      "prompt": "Complete com appear no presente para qualificar a hipótese.",
+      "sentence": "The failure ___ to be linked to accented filenames.",
+      "acceptedAnswers": [
+        "appears"
+      ],
+      "feedback": "Appears to diz que uma relação é plausível com base no que foi observado. Use appears quando o sujeito está no singular.",
+      "skillId": "qualificar-com-appears"
+    },
+    {
+      "id": "resumir-investigacao",
+      "type": "writing",
+      "prompt": "Escreva uma atualização técnica curta. Separe o comportamento observado, a hipótese inicial e um teste para esclarecer o caso da rede de visitantes.",
+      "modelAnswer": "Three uploads failed with an accented filename and succeeded when the same files were renamed. The error appears to be linked to accented filenames in those cases. We also have one report involving an unaccented filename on the guest network. I’d request the file and the time of the failure, then try the same upload on the guest and office networks.",
+      "criteria": [
+        "Separei fato, hipótese e relato ainda em aberto.",
+        "Mantive o alcance dos dados.",
+        "Propus um teste que varia uma condição relevante."
+      ],
+      "materialIds": [
+        "relato-tecnico"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "qualificar-com-appears",
+      "title": "Apresentar uma hipótese com appears to",
+      "hint": "Use o verbo appear na terceira pessoa do singular.",
+      "feedback": "Appears to diz que uma relação é plausível com base no que foi observado. Use appears quando o sujeito está no singular.",
+      "example": {
+        "en": "The error appears to affect files with accented characters in the filename.",
+        "pt": "O erro parece afetar arquivos com caracteres acentuados no nome."
+      },
+      "variants": [
+        {
+          "id": "contexto-1",
+          "prompt": "Use appear no presente com The issue.",
+          "sentence": "The issue ___ to affect the oldest devices.",
+          "acceptedAnswers": [
+            "appears"
+          ]
+        },
+        {
+          "id": "contexto-2",
+          "prompt": "Use appear no presente para indicar uma causa ainda em investigação.",
+          "sentence": "The delay ___ to start after peak hours.",
+          "acceptedAnswers": [
+            "appears"
+          ]
+        }
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Observação, hipótese e teste",
+    "description": "Comunique um erro com o grau de certeza adequado para cada frase.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Observação",
+        "rule": "Diga o que ocorreu, quantas vezes e em que circunstância.",
+        "examples": [
+          {
+            "en": "Three uploads failed on the test device.",
+            "pt": "Três envios de arquivo falharam no dispositivo de teste."
+          }
+        ]
+      },
+      {
+        "label": "Hipótese",
+        "rule": "Marque uma relação provável com appears to.",
+        "examples": [
+          {
+            "en": "The failure appears to be linked to the connection.",
+            "pt": "A falha parece estar relacionada à conexão."
+          }
+        ]
+      },
+      {
+        "label": "Teste",
+        "rule": "Mude uma condição e mantenha as demais.",
+        "examples": [
+          {
+            "en": "We’ll try the same upload on a different network.",
+            "pt": "Vamos tentar enviar o mesmo arquivo em outra rede."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que expressão ajuda a comunicar uma causa ainda em investigação?",
+      "answer": "Appears to be linked to ou may be linked to."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "dealing-with-mistakes",
+      "title": "Dealing with mistakes: Office English episode 5",
+      "source": "BBC Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=o295dPuPNGo",
+      "focus": "Observe a passagem de dizer o que aconteceu a explicar o que será feito para corrigir ou investigar o problema."
+    }
+  ]
+}

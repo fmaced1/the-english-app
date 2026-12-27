@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "id": "c2-conciliar-fontes",
+  "title": "Conciliar perspectivas divergentes",
+  "level": "C2",
+  "objective": "Explicar por que duas fontes divergem e construir uma síntese que conserve as duas perspectivas.",
+  "explanation": "Leia a carta dos feirantes e escute o depoimento dos moradores. Escreva a posição de cada grupo em termos que o próprio grupo aceitaria. Em seguida, separe o objetivo compartilhado de prazos, trajetos e usos específicos que geram tensão.\n\nPergunte que condição tornaria cada pedido aceitável. Ao usar in principle, delimite o ponto em que já existe apoio. Use provided that ou on the understanding that para tornar explícitas as condições de um acordo.\n\nNa nota, mostre como uma mesma mudança pode afetar pessoas em horários e pontos diferentes da praça. Proponha uma solução provisória e dê a cada grupo um critério para avaliar o teste. Na fala de abertura, converta condições ainda incertas em perguntas concretas.",
+  "infographic": {
+    "title": "Transforme a divergência em condições",
+    "description": "Represente cada parte e encontre o que um teste teria de satisfazer.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Ponto comum",
+        "labelLanguage": "pt-BR",
+        "rule": "Explicite qual objetivo já recebe apoio dos grupos.",
+        "examples": [
+          {
+            "en": "Both groups support a traffic-free square during the market.",
+            "pt": "Os dois grupos apoiam uma praça sem tráfego durante a feira."
+          }
+        ]
+      },
+      {
+        "label": "Necessidades distintas",
+        "labelLanguage": "pt-BR",
+        "rule": "Mantenha cada pedido ligado ao horário e ao tipo de acesso.",
+        "examples": [
+          {
+            "en": "Traders need an early unloading slot, and minibus passengers need a clear route later.",
+            "pt": "Os feirantes precisam descarregar cedo, e os passageiros do micro-ônibus precisam de um trajeto livre mais tarde."
+          }
+        ]
+      },
+      {
+        "label": "Condição verificável",
+        "labelLanguage": "pt-BR",
+        "rule": "Defina um modo de testar as duas condições do acordo.",
+        "examples": [
+          {
+            "en": "Trial separate access times and record when either group cannot use the bay.",
+            "pt": "Teste horários de acesso separados e registre quando um dos grupos não puder usar a área."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Quais informações impedem que um pedido de desembarque seja confundido com um pedido de reabertura ao trânsito?",
+      "answer": "O tipo de veículo, o trajeto, o horário e a finalidade."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "ted-julia-dhar",
+      "title": "How to disagree productively and find common ground",
+      "source": "TED · Julia Dhar",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=phgjouv0BUA",
+      "focus": "Observe como o ponto de partida comum permite explorar divergências específicas. Transforme essa técnica em uma abertura de reunião para a praça."
+    },
+    {
+      "id": "usu-research-synthesis",
+      "title": "Research Synthesis",
+      "source": "Utah State University Libraries",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=ObK6J7vGnw8",
+      "focus": "Use uma linha da matriz para acesso pela manhã e outra para o desembarque. Veja onde as fontes concordam e de que condições depende a solução."
+    }
+  ],
+  "materials": [
+    {
+      "id": "relato-feirantes",
+      "title": "Carta da associação de feirantes",
+      "kind": "reading",
+      "paragraphs": [
+        "Closing the square to through traffic has made the Saturday market feel like a place to spend time. Three stallholders who nearly stopped trading have renewed their permits. People linger by the bakery, and families who used to hurry across the junction now come in for a second look. We support keeping the closure from eight until two.",
+        "Deliveries have admittedly become harder. We asked for a short unloading window before eight, which was initially refused because the steward arrives at half past eight. We could coordinate one early van between several stalls if there were a lawful place for it to stop."
+      ],
+      "glossary": [
+        {
+          "en": "through traffic",
+          "pt": "tráfego de passagem"
+        },
+        {
+          "en": "stallholder",
+          "pt": "feirante"
+        },
+        {
+          "en": "linger",
+          "pt": "ficar por mais tempo"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "depoimento-moradores",
+      "title": "Depoimento da associação de moradores",
+      "kind": "listening",
+      "transcript": [
+        "We are glad the square is busier, though it is busier for different people at different times. On Saturdays we now see cars stopping in the narrow lane behind the market. That lane is the drop-off point used by the community minibus. If a car is parked there, the driver has to lower the wheelchair ramp in the road.",
+        "When we asked for partial access, we weren't asking to restore through traffic to the square. We wanted a place where the minibus can let people off during the closure. The loading bay proposed for traders could work for us after nine if the route to the square stayed clear. We would need a written agreement about how those hours are divided."
+      ],
+      "audio": "media/c2-conciliar-fontes-depoimento-moradores.wav",
+      "glossary": [
+        {
+          "en": "drop-off point",
+          "pt": "ponto de desembarque"
+        },
+        {
+          "en": "loading bay",
+          "pt": "área de carga e descarga"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "Both groups support the closure in principle, but they judge its success from different points in the journey.",
+      "pt": "Os dois grupos apoiam o fechamento em princípio, mas avaliam seu sucesso a partir de pontos diferentes do percurso."
+    },
+    {
+      "en": "A shared loading bay could reconcile the requests, provided its hours are enforceable.",
+      "pt": "Uma área compartilhada poderia conciliar os pedidos, desde que seus horários possam ser aplicados."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "reconcile",
+      "pt": "conciliar",
+      "category": "verb"
+    },
+    {
+      "en": "point of contention",
+      "pt": "ponto de discordância",
+      "category": "expression"
+    },
+    {
+      "en": "enforceable",
+      "pt": "com possibilidade de aplicação ou fiscalização",
+      "category": "adjective"
+    }
+  ],
+  "activities": [
+    {
+      "id": "localizar-divergencia",
+      "type": "choice",
+      "prompt": "Qual formulação representa a divergência central com fidelidade?",
+      "options": [
+        "Os feirantes defendem fechar a praça. Os moradores defendem restaurar o tráfego de passagem.",
+        "Os dois grupos querem que o desembarque de passageiros seja proibido até as duas.",
+        "Os dois valorizam a praça sem tráfego, mas precisam de acesso em horários distintos e com condições diferentes."
+      ],
+      "correctAnswer": "Os dois valorizam a praça sem tráfego, mas precisam de acesso em horários distintos e com condições diferentes.",
+      "feedback": "Os moradores pedem desembarque durante o fechamento e rejeitam a leitura de que querem restaurar o tráfego. Os feirantes pedem carga e descarga antes das oito.",
+      "materialIds": [
+        "relato-feirantes",
+        "depoimento-moradores"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "avaliar-ressalva",
+      "type": "choice",
+      "prompt": "Que condição destravaria a proposta de compartilhar uma mesma área?",
+      "options": [
+        "Um acordo por escrito sobre os horários, com o caminho entre a área e a praça livre.",
+        "A substituição dos veículos de todos os feirantes por um micro-ônibus.",
+        "A abertura do cruzamento a carros de passagem depois das nove."
+      ],
+      "correctAnswer": "Um acordo por escrito sobre os horários, com o caminho entre a área e a praça livre.",
+      "feedback": "O depoimento pede horários por escrito e rota livre. O pedido de carga antes das oito é compatível em princípio com o desembarque depois das nove.",
+      "materialIds": [
+        "relato-feirantes",
+        "depoimento-moradores"
+      ],
+      "skillId": "explicitar-condicao",
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Escreva uma nota de mediação de 130 a 170 palavras. Explique o acordo de fundo, represente os dois pedidos e proponha medidas para testar se a solução funciona.",
+      "modelAnswer": "Both groups want to keep the square free of through traffic while the market is open. Traders see people spending longer in the square and want to preserve the eight-to-two closure. Their practical request is a brief place to unload before eight. Residents report a different access problem: when cars block the narrow lane, the minibus has to deploy its ramp in the road. Their request is a usable drop-off point after nine, rather than a return to through traffic. A shared bay could meet both requests if its hours are agreed in writing and the route from the bay to the square remains clear. Trial the arrangement for four Saturdays, with a steward assigned to the early delivery and a log of occasions when the minibus cannot use the bay or passengers cannot reach the square.",
+      "criteria": [
+        "Preserva a finalidade da praça sem atribuir ao grupo de moradores uma posição que ele rejeita.",
+        "Nomeia os dois pontos de acesso com horários e restrições.",
+        "Define como verificar a proposta em funcionamento."
+      ],
+      "materialIds": [
+        "relato-feirantes",
+        "depoimento-moradores"
+      ]
+    },
+    {
+      "id": "falar",
+      "type": "speaking",
+      "prompt": "Abra uma reunião de 45 a 60 segundos com os dois grupos. Reformule o ponto comum e faça perguntas precisas para confirmar se a área compartilhada é viável.",
+      "modelAnswer": "I hear agreement on keeping the square free of through traffic on market mornings. What remains is whether one bay could safely serve two purposes. For stallholders, how much time is needed to unload the shared van, and who could steward it before eight? For minibus users, could we walk the route from the bay to the square and mark any points that need to stay clear? If those details can be agreed, we can write down the hours and try the arrangement for four Saturdays.",
+      "criteria": [
+        "Representa ambos os interesses em termos respeitosos.",
+        "Formula uma pergunta concreta para cada grupo.",
+        "Mantém a implementação condicionada à confirmação dos detalhes."
+      ],
+      "materialIds": [
+        "relato-feirantes",
+        "depoimento-moradores"
+      ]
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "explicitar-condicao",
+      "title": "Delimitar o alcance de uma condição",
+      "hint": "Combine on the understanding com a conjunção que introduz a condição.",
+      "feedback": "On the understanding that comunica a base em que as partes aceitam uma ação.",
+      "example": {
+        "en": "The traders agreed on the understanding that the hours would be published.",
+        "pt": "Os feirantes concordaram com o entendimento de que os horários seriam publicados."
+      },
+      "variants": [
+        {
+          "id": "condicao-rotas",
+          "sentence": "Residents backed the trial on the understanding ___ the route would stay clear.",
+          "prompt": "Complete a expressão que introduz a condição do acordo.",
+          "acceptedAnswers": [
+            "that"
+          ]
+        },
+        {
+          "id": "condicao-medicao",
+          "sentence": "The delegates agreed on the understanding ___ delays would be recorded.",
+          "prompt": "Complete a expressão que introduz a condição do acordo.",
+          "acceptedAnswers": [
+            "that"
+          ]
+        }
+      ]
+    }
+  ]
+}

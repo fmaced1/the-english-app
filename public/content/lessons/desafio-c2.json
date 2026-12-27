@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "desafio-c2",
+  "title": "Desafio C2 · Integrar fontes e adaptar a síntese",
+  "level": "C2",
+  "objective": "Conciliar critérios de sucesso concorrentes e comunicar uma recomendação a públicos diferentes.",
+  "explanation": "Leia a avaliação, escute a comerciante e consulte a nota do conselho. Faça uma ficha curta para cada fonte, com a alegação, o que ela sustenta e o que deixa em aberto. Na entrevista, contraste a formulação aparentemente elogiosa com a cena descrita em seguida.\n\nNo parecer, agrupe as evidências por tema, como circulação, travessias e recebimento das entregas. Compare o que as autorizações registram com o que a entrevista permite inferir. Recomende o que o conselho pode testar dentro dos recursos descritos e indique que resultados definiriam uma decisão permanente.\n\nNa versão oral, transforme a recomendação em uma atualização para quem circula ou trabalha no local. Use um exemplo concreto para explicar cada mudança e preserve a diferença entre o que foi observado e o que ainda precisa ser medido.",
+  "infographic": {
+    "title": "Da divergência à decisão provisória",
+    "description": "Integre perspectivas e mantenha visível a origem de cada evidência.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Dado",
+        "labelLanguage": "pt-BR",
+        "rule": "Nomeie a unidade e o local que o número cobre.",
+        "examples": [
+          {
+            "en": "Permit use fell on the main loading lane during the pilot.",
+            "pt": "O uso de autorizações caiu na via principal de carga durante o piloto."
+          }
+        ]
+      },
+      {
+        "label": "Alcance",
+        "labelLanguage": "pt-BR",
+        "rule": "Identifique hipóteses concorrentes que os dados ainda permitem.",
+        "examples": [
+          {
+            "en": "Fewer permits could reflect shared deliveries, diverted vans or both.",
+            "pt": "Menos autorizações podem refletir entregas compartilhadas, vans desviadas ou ambos."
+          }
+        ]
+      },
+      {
+        "label": "Teste",
+        "labelLanguage": "pt-BR",
+        "rule": "Vincule a decisão a medidas que permitam distinguir as hipóteses.",
+        "examples": [
+          {
+            "en": "Count movements on adjoining streets before extending the rule.",
+            "pt": "Conte os deslocamentos nas ruas adjacentes antes de estender a regra."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como manter a nuance ao falar ao público em linguagem direta?",
+      "answer": "Preserve um resultado observado, uma incerteza relevante e a ação que permitirá verificar essa incerteza."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "usu-research-synthesis",
+      "title": "Research Synthesis",
+      "source": "Utah State University Libraries",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=ObK6J7vGnw8",
+      "focus": "Adapte a matriz do vídeo para comparar o dado técnico, a experiência relatada e a margem de ação do conselho."
+    },
+    {
+      "id": "ted-ed-verbal-irony",
+      "title": "What is verbal irony?",
+      "source": "TED-Ed · Christopher Warner",
+      "language": "Em inglês",
+      "url": "https://ed.ted.com/lessons/what-is-verbal-irony-christopher-warner",
+      "focus": "Use o teste entre sentido literal e contexto para explicar a fala da comerciante no seu parecer."
+    }
+  ],
+  "materials": [
+    {
+      "id": "avaliacao-entregas",
+      "title": "Avaliação técnica de novas regras de entrega",
+      "kind": "reading",
+      "paragraphs": [
+        "Following complaints about vans idling outside shops, West Quay introduced a delivery permit for the hour before businesses open. The pilot summary reports that advance permits fell from 180 in its first week to 126 in its sixth. It calls the reduction evidence of consolidation and suggests making the early window mandatory throughout the retail district.",
+        "A permit covers one vehicle entering the loading lane on one morning. The total does not reflect the number of shops visited or parcels carried. Deliveries made from side streets were outside the pilot's measuring area. The later weeks also coincided with road works on the main approach, which some drivers reportedly avoided."
+      ],
+      "glossary": [
+        {
+          "en": "idling",
+          "pt": "com o motor ligado enquanto parado"
+        },
+        {
+          "en": "loading lane",
+          "pt": "via de carga e descarga"
+        },
+        {
+          "en": "consolidation",
+          "pt": "agrupamento de entregas"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "entrevista-lojista",
+      "title": "Entrevista com uma comerciante",
+      "kind": "listening",
+      "transcript": [
+        "Three shops on our stretch did share a van, and that made the morning calmer for us. Of course, the new rules have worked wonders for the side street: it used to be possible to cross it without weaving between delivery trolleys. If the only figure is permits on the main lane, all the walking from side streets disappears.",
+        "The hour is awkward for businesses that open later. I can ask my supplier to come at seven because somebody is here baking by then. The tailor's is closed until nine and lost two deliveries in the first month. Before you make the hour compulsory, could you see who can actually receive a delivery at that time?"
+      ],
+      "audio": "media/desafio-c2-entrevista-lojista.wav",
+      "glossary": [
+        {
+          "en": "on our stretch",
+          "pt": "no nosso trecho"
+        },
+        {
+          "en": "weave between",
+          "pt": "desviar passando entre"
+        },
+        {
+          "en": "worked wonders",
+          "pt": "fez maravilhas"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    },
+    {
+      "id": "nota-conselho",
+      "title": "Nota do conselho distrital",
+      "kind": "reading",
+      "paragraphs": [
+        "The district can keep one early loading window in place while it gathers better figures. Its stewards can record van movements on two adjoining streets and offer a second slot twice a week. They cannot undertake a permanent change without reviewing both obstruction near crossings and the effect on local businesses."
+      ],
+      "glossary": [
+        {
+          "en": "adjoining",
+          "pt": "adjacente"
+        },
+        {
+          "en": "obstruction",
+          "pt": "obstrução"
+        },
+        {
+          "en": "undertake",
+          "pt": "realizar"
+        }
+      ],
+      "titleLanguage": "pt-BR"
+    }
+  ],
+  "examples": [
+    {
+      "en": "Permit use fell. The pilot has yet to establish whether total van movements fell.",
+      "pt": "O uso de autorizações caiu. O piloto ainda não determinou se o total de deslocamentos de vans caiu."
+    },
+    {
+      "en": "“Worked wonders” invites an ironic reading once the speaker describes weaving between trolleys.",
+      "pt": "“Fez maravilhas” admite leitura irônica quando a pessoa descreve a necessidade de desviar dos carrinhos."
+    }
+  ],
+  "vocabulary": [
+    {
+      "en": "displacement",
+      "pt": "deslocamento de um efeito para outro lugar",
+      "category": "noun"
+    },
+    {
+      "en": "adjoining street",
+      "pt": "rua adjacente",
+      "category": "noun"
+    },
+    {
+      "en": "mandatory",
+      "pt": "obrigatório",
+      "category": "adjective"
+    }
+  ],
+  "activities": [
+    {
+      "id": "interpretar-fala",
+      "type": "choice",
+      "prompt": "Que leitura de “worked wonders for the side street” é sustentada pelo que a comerciante diz em seguida?",
+      "options": [
+        "O programa tornou mais fácil atravessar a rua lateral.",
+        "O declínio nas autorizações veio inteiramente da jornada compartilhada.",
+        "A frase é irônica: o problema pode ter sido deslocado para um lugar que a contagem não cobre."
+      ],
+      "correctAnswer": "A frase é irônica: o problema pode ter sido deslocado para um lugar que a contagem não cobre.",
+      "feedback": "Passar desviando dos carrinhos contradiz um elogio literal. A fala sugere um possível deslocamento do problema, sem demonstrar sua extensão.",
+      "materialIds": [
+        "entrevista-lojista"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "conciliar-conclusoes",
+      "type": "choice",
+      "prompt": "Qual conclusão dá a cada fonte o peso que ela sustenta?",
+      "options": [
+        "A redução nas autorizações e o exemplo de transporte compartilhado são compatíveis com algum agrupamento, mas não estabelecem o efeito total no distrito.",
+        "O relato de uma rua lateral invalida todos os dados do piloto e comprova que houve mais vans.",
+        "A queda para 126 autorizações mostra que 54 lojas deixaram de receber entregas."
+      ],
+      "correctAnswer": "A redução nas autorizações e o exemplo de transporte compartilhado são compatíveis com algum agrupamento, mas não estabelecem o efeito total no distrito.",
+      "feedback": "As autorizações contam entradas em uma via, e um caso ilustra agrupamento. Ainda faltam dados sobre deslocamento, entregas perdidas e tráfego total.",
+      "materialIds": [
+        "avaliacao-entregas",
+        "entrevista-lojista",
+        "nota-conselho"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever",
+      "type": "writing",
+      "prompt": "Em 150 a 190 palavras, envie um parecer ao conselho. Integre as três fontes, indique onde divergem, recomende uma decisão provisória e defina os dados que devem orientar a decisão permanente.",
+      "modelAnswer": "Keep the early loading window during an extended assessment and defer a district-wide mandate. Permits on the main lane fell from 180 to 126, and one retailer reports that several shops shared a van. These are consistent with some consolidation, but permits count vehicle entries in a single lane during weeks also affected by road works. The same retailer describes trolleys obstructing a side street and a later-opening business missing deliveries. These accounts identify risks the permit measure excludes without establishing their prevalence. Use the available stewards to record van movements and obstruction at crossings on the main lane and adjoining streets. Use the second slot twice a week to test whether shops that open later can receive deliveries reliably. Compare these observations with permit data and ask affected businesses to report missed deliveries. Consider a permanent rule only after checking that any reduction in main-lane traffic has not shifted access problems elsewhere.",
+      "criteria": [
+        "Reconcilia as evidências sem igualar autorizações a entregas perdidas ou a tráfego total.",
+        "Apresenta a experiência de acesso e a possível transferência do problema.",
+        "Condiciona uma decisão permanente a medidas factíveis para o conselho."
+      ],
+      "materialIds": [
+        "avaliacao-entregas",
+        "entrevista-lojista",
+        "nota-conselho"
+      ]
+    },
+    {
+      "id": "falar",
+      "type": "speaking",
+      "prompt": "Faça uma atualização de até um minuto para comerciantes e pessoas que atravessam as ruas do mercado. Preserve as nuances essenciais e explique o que o teste medirá em linguagem direta.",
+      "modelAnswer": "For now, the early delivery hour will stay in place as part of the trial. Fewer vans used permits on the main lane, and some shops were able to share a van. People have also told us about blocked crossings on side streets and deliveries that shops could not receive so early. We don't yet know how widespread those problems are. We'll count vans and check crossings on nearby streets, while testing a second delivery slot twice a week for shops that open later. If a delivery is missed or a crossing is blocked, tell the steward where and when it happened. That will help the district decide whether the arrangement works across the area.",
+      "criteria": [
+        "Oferece uma ação prática e indica quem pode receber a informação.",
+        "Apresenta resultados e limites sem linguagem técnica excessiva.",
+        "Mantém a decisão permanente em aberto."
+      ],
+      "materialIds": [
+        "avaliacao-entregas",
+        "entrevista-lojista",
+        "nota-conselho"
+      ]
+    }
+  ]
+}

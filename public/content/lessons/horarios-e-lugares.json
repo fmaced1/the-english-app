@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "id": "horarios-e-lugares",
+  "title": "Perguntar onde e combinar um horário",
+  "level": "A1",
+  "objective": "Pergunte onde fica um lugar e combine uma hora para se encontrar.",
+  "explanation": "1. Para perguntar onde fica um lugar, comece com Where is e acrescente o nome do local. Na resposta, next to significa ao lado de e across from indica o outro lado da rua ou do corredor.\n\n2. No recado de Jo, ouça primeiro a descrição de onde fica a biblioteca. Depois, preste atenção ao ponto preciso indicado para o encontro. Um lugar mencionado como referência serve para ajudar você a encontrar o local combinado.\n\n3. Use Let's meet para sugerir o encontro. Informe o local e ponha at antes da hora. No formato digital, diga a hora e depois os minutos, como eleven thirty.",
+  "infographic": {
+    "title": "Um lugar e uma hora",
+    "description": "Encontre o lugar, confirme um ponto de referência e diga o horário.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Pergunte onde fica",
+        "rule": "Comece com Where is e diga o lugar que está procurando.",
+        "examples": [
+          {
+            "en": "Where is the café?",
+            "pt": "Onde fica o café?"
+          }
+        ]
+      },
+      {
+        "label": "Use uma referência",
+        "rule": "Use next to ou across from seguido de um local conhecido.",
+        "examples": [
+          {
+            "en": "It's across from the station.",
+            "pt": "Fica em frente à estação."
+          }
+        ]
+      },
+      {
+        "label": "Combine o encontro",
+        "rule": "Acrescente o ponto de encontro e at antes da hora.",
+        "examples": [
+          {
+            "en": "Let's meet outside the café at nine thirty.",
+            "pt": "Vamos nos encontrar do lado de fora do café às nove e meia."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como propor um encontro na estação às oito?",
+      "answer": "Let's meet at the station at eight."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "where-is-the-gym-voa",
+      "title": "Perguntar onde fica um lugar",
+      "source": "VOA Learning English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=rSW3D0sO5AQ",
+      "focus": "Escute a pergunta de Anna e identifique os lugares acompanhados de next to e across from."
+    },
+    {
+      "id": "how-to-tell-the-time-british-council",
+      "title": "Entender as horas no relógio",
+      "source": "British Council LearnEnglish Kids",
+      "language": "Em inglês",
+      "url": "https://learnenglishkids.britishcouncil.org/how-tell-time",
+      "focus": "Compare o horário mostrado no relógio com as expressões o'clock e half past."
+    }
+  ],
+  "vocabulary": [
+    { "en": "entrance", "pt": "entrada", "category": "noun" },
+    { "en": "across from", "pt": "em frente, do outro lado", "category": "expression" },
+    { "en": "next to", "pt": "ao lado de", "category": "expression" },
+    { "en": "meet", "pt": "encontrar-se", "category": "verb" }
+  ],
+  "examples": [
+    { "en": "Where is the library?", "pt": "Onde fica a biblioteca?", "context": "Você pede informação na rua." },
+    { "en": "It's next to the park.", "pt": "Fica ao lado do parque.", "context": "Você indica uma referência próxima." },
+    { "en": "Let's meet at ten thirty.", "pt": "Vamos nos encontrar às dez e meia.", "context": "Você sugere um horário por mensagem." }
+  ],
+  "materials": [
+    {
+      "id": "mensagem-da-jo",
+      "title": "Jo's voice message",
+      "kind": "listening",
+      "transcript": ["Hi, it's Jo. The library is next to the park.", "Let's meet at the library entrance at ten thirty. See you there!"],
+      "translation": ["Oi, é a Jo. A biblioteca fica ao lado do parque.", "Vamos nos encontrar na entrada da biblioteca às dez e meia. Até lá!"],
+      "audio": "media/horarios-e-lugares-mensagem-da-jo.wav"
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "horario-com-at",
+      "title": "Dizer a hora de um encontro",
+      "hint": "Em inglês, a mesma palavra vem antes de nine e ten thirty ao indicar a hora.",
+      "feedback": "Use at antes de uma hora marcada.",
+      "example": { "en": "Let's meet at nine.", "pt": "Vamos nos encontrar às nove." },
+      "variants": [
+        { "id": "encontro-as-oito", "prompt": "Complete «Vamos nos encontrar às oito». Digite a palavra que falta.", "sentence": "Let's meet ___ eight.", "acceptedAnswers": ["at"] },
+        { "id": "aula-as-tres", "prompt": "Complete «A aula começa às três e meia». Digite a palavra que falta.", "sentence": "Class starts ___ three thirty.", "acceptedAnswers": ["at"] }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-local-do-encontro",
+      "type": "choice",
+      "prompt": "Ouça o recado. Onde exatamente Jo quer se encontrar?",
+      "materialIds": ["mensagem-da-jo"],
+      "options": ["Inside the park", "At the library entrance", "At the café entrance"],
+      "correctAnswer": "At the library entrance",
+      "feedback": "Jo diz at the library entrance. O parque aparece como ponto de referência para achar a biblioteca."
+    },
+    {
+      "id": "completar-hora-sugerida",
+      "type": "text",
+      "prompt": "Complete «Vamos nos encontrar às dez e meia». Digite a palavra que falta.",
+      "sentence": "Let's meet ___ ten thirty.",
+      "acceptedAnswers": ["at"],
+      "skillId": "horario-com-at",
+      "feedback": "At indica o horário específico do encontro."
+    },
+    {
+      "id": "combinar-encontro-na-biblioteca",
+      "type": "writing",
+      "prompt": "Você não sabe onde fica a biblioteca. Escreva uma mensagem para Jo perguntando onde fica e proponha um encontro lá às onze.",
+      "modelAnswer": "Hi, Jo! Where is the library? Let's meet there at eleven.",
+      "criteria": ["Perguntei onde fica a biblioteca.", "Sugeri um encontro lá às onze.", "Usei at antes do horário."]
+    }
+  ]
+}

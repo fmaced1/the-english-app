@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "desafio-b1",
+  "title": "Desafio B1 — Reorganizar uma viagem",
+  "level": "B1",
+  "objective": "Integrar um aviso e uma atualização falada para propor uma solução de viagem com justificativa.",
+  "explanation": "Faça uma leitura do aviso para marcar as saídas, o tempo de cada trecho e o uso do bilhete. Ouça o recado em seguida e registre o horário de apresentação, o acesso ao local e a orientação para atrasos.\n\nSome o tempo de cada conexão e compare a chegada com o horário-limite. Ao escrever a mensagem, indique a sequência de trechos, justifique a escolha e acrescente uma ação para imprevistos com if.",
+  "vocabulary": [
+    {
+      "en": "service suspended",
+      "pt": "serviço suspenso",
+      "category": "expression"
+    },
+    {
+      "en": "shuttle",
+      "pt": "transporte circular",
+      "category": "noun"
+    },
+    {
+      "en": "side entrance",
+      "pt": "entrada lateral",
+      "category": "noun"
+    },
+    {
+      "en": "check in",
+      "pt": "registrar a chegada",
+      "category": "verb"
+    }
+  ],
+  "examples": [
+    {
+      "en": "The service has changed, so we’ll need to leave earlier.",
+      "pt": "O serviço mudou, então precisaremos sair mais cedo."
+    },
+    {
+      "en": "If we miss the shuttle, we should call the organiser.",
+      "pt": "Se perdermos o transporte circular, devemos ligar para a organização."
+    }
+  ],
+  "materials": [
+    {
+      "id": "aviso-linha",
+      "title": "Saturday route update",
+      "kind": "reading",
+      "paragraphs": [
+        "On Saturday, Line 6 will not run between River Road and Fair Hill before noon while workers repair the tracks. The replacement bus leaves River Road at 8:50 and 9:20. It takes about 30 minutes to reach Fair Hill.",
+        "From Fair Hill, a free shuttle leaves for the community centre at 9:25 and 9:55. The shuttle takes 10 minutes. Your Line 6 ticket can be used on the replacement bus."
+      ],
+      "glossary": [
+        {
+          "en": "tracks",
+          "pt": "trilhos"
+        },
+        {
+          "en": "replacement bus",
+          "pt": "ônibus substituto"
+        },
+        {
+          "en": "community centre",
+          "pt": "centro comunitário"
+        }
+      ]
+    },
+    {
+      "id": "recado-avaliacao",
+      "title": "A message from the organiser",
+      "kind": "listening",
+      "transcript": [
+        "Hi, this is Hana from the community centre. The volunteer briefing is still at ten, but please check in by nine forty-five. The main entrance is closed today, so use the side entrance next to the garden.",
+        "If you think you’ll be late, please call this number before nine forty-five. You’ll need the briefing before you can start work."
+      ],
+      "glossary": [
+        {
+          "en": "briefing",
+          "pt": "instruções antes da atividade"
+        },
+        {
+          "en": "next to",
+          "pt": "ao lado de"
+        }
+      ],
+      "audio": "media/desafio-b1-recado-avaliacao.wav"
+    }
+  ],
+  "activities": [
+    {
+      "id": "identificar-conexao",
+      "type": "choice",
+      "prompt": "Qual combinação permite chegar antes do horário-limite?",
+      "options": [
+        "Ônibus das 9h20 e transporte circular das 9h55.",
+        "Ônibus das 8h50 e transporte circular das 9h25.",
+        "Qualquer combinação, porque o encontro começa às 10h."
+      ],
+      "correctAnswer": "Ônibus das 8h50 e transporte circular das 9h25.",
+      "feedback": "A primeira combinação cronológica chega às 9h35. O segundo ônibus só permite pegar o transporte das 9h55, chegando por volta das 10h05.",
+      "materialIds": [
+        "aviso-linha",
+        "recado-avaliacao"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "identificar-instrucao",
+      "type": "choice",
+      "prompt": "Se achar que vai se atrasar, o que a pessoa deve fazer?",
+      "options": [
+        "Ir à entrada principal às 10h.",
+        "Avisar por escrito após a reunião.",
+        "Ligar para a organização antes das 9h45."
+      ],
+      "correctAnswer": "Ligar para a organização antes das 9h45.",
+      "feedback": "O áudio pede uma ligação antes das 9h45 e avisa que a entrada disponível é a lateral.",
+      "materialIds": [
+        "recado-avaliacao"
+      ],
+      "optionsLanguage": "pt-BR"
+    },
+    {
+      "id": "escrever-plano",
+      "type": "writing",
+      "prompt": "Escreva uma mensagem em inglês a outro voluntário propondo um roteiro. Explique a interrupção, mostre os dois horários que funcionam e explique o que fazer na chegada ou se houver atraso.",
+      "modelAnswer": "Line 6 isn’t running before noon, so let’s take the 8:50 replacement bus and the 9:25 shuttle. We should get there around 9:35, before check-in closes at 9:45. Use the side entrance by the garden. If we’re running late, we need to call Hana before 9:45.",
+      "criteria": [
+        "Usei as duas fontes.",
+        "Indiquei a conexão que chega a tempo.",
+        "Expliquei a entrada e a ação em caso de atraso."
+      ],
+      "materialIds": [
+        "aviso-linha",
+        "recado-avaliacao"
+      ]
+    },
+    {
+      "id": "explicar-decisao",
+      "type": "speaking",
+      "prompt": "Diga em voz alta por que pegar o ônibus mais tarde é arriscado e o que você faria se perdesse o primeiro ônibus.",
+      "modelAnswer": "If we take the 9:20 bus, we won’t get to Fair Hill until about 9:50. The next shuttle gets to the centre after check-in, so I’d call Hana before 9:45 and ask what to do.",
+      "criteria": [
+        "Comparei os horários de chegada e do atendimento.",
+        "Apresentei um plano de contingência claro."
+      ],
+      "materialIds": [
+        "aviso-linha",
+        "recado-avaliacao"
+      ]
+    }
+  ],
+  "infographic": {
+    "title": "Dois avisos, um itinerário",
+    "description": "Cruze a informação de transporte com a exigência do destino.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Horários",
+        "rule": "Some o tempo em trânsito e o tempo da conexão.",
+        "examples": [
+          {
+            "en": "The bus arrives at 8:50, and the next shuttle leaves at 9:05.",
+            "pt": "O ônibus chega às 8h50, e o próximo transporte sai às 9h05."
+          }
+        ]
+      },
+      {
+        "label": "Requisito",
+        "rule": "Compare a chegada com o horário exigido.",
+        "examples": [
+          {
+            "en": "We should get there by 9:20. Check-in closes at 9:30.",
+            "pt": "Devemos chegar até as 9h20. O credenciamento encerra às 9h30."
+          }
+        ]
+      },
+      {
+        "label": "Contingência",
+        "rule": "Diga o que farão caso a conexão falhe.",
+        "examples": [
+          {
+            "en": "If we miss the shuttle, we’ll call the organiser.",
+            "pt": "Se perdermos o transporte, vamos ligar para a organização."
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Que dois horários devem ser comparados para saber se a viagem funciona?",
+      "answer": "O horário de chegada ao local e o horário-limite para se apresentar."
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "train-connections",
+      "title": "What to Say on Trains, Buses & Metro",
+      "source": "Cambridge English Walking Podcast",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=2Xt0oW_Bf_s&t=948s",
+      "focus": "A partir de 15:48, ouça o trecho sobre cancelamentos e ônibus substitutos. Anote como se confirma de onde sai a alternativa."
+    }
+  ]
+}

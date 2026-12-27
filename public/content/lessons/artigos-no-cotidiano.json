@@ -1,0 +1,553 @@
+{
+  "schemaVersion": 1,
+  "id": "artigos-no-cotidiano",
+  "title": "Artigos no cotidiano",
+  "level": "A1",
+  "objective": "Use a, an, the e some para falar de pessoas, objetos e quantidades.",
+  "explanation": "Use a ou an para falar de uma unidade contável sem especificar qual. Escolha a antes de um som de consoante, como em a book e a university, e an antes de um som de vogal, como em an apple e an hour. Repare no som inicial da palavra seguinte.\n\nUse the quando o contexto já indica de quem ou de que você está falando. Em «I see a book. The book is red», a book apresenta o livro e the book retoma esse mesmo livro.\n\nSome indica uma quantidade indefinida em expressões como some apples (algumas maçãs) ou some water (um pouco de água). Também funciona em ofertas, como «Would you like some water?».",
+  "vocabulary": [
+    {
+      "en": "book",
+      "pt": "livro",
+      "category": "noun"
+    },
+    {
+      "en": "apple",
+      "pt": "maçã",
+      "category": "noun"
+    },
+    {
+      "en": "umbrella",
+      "pt": "guarda-chuva",
+      "category": "noun"
+    },
+    {
+      "en": "water",
+      "pt": "água",
+      "category": "noun"
+    },
+    {
+      "en": "need",
+      "pt": "precisar de",
+      "category": "verb"
+    },
+    {
+      "en": "see",
+      "pt": "ver",
+      "category": "verb"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I see a book. The book is red.",
+      "pt": "Eu vejo um livro. O livro é vermelho.",
+      "context": "Ao descrever um livro que acabou de mencionar.",
+      "audio": "media/artigos-no-cotidiano-exemplo-1.wav"
+    },
+    {
+      "en": "I need an umbrella.",
+      "pt": "Eu preciso de um guarda-chuva.",
+      "context": "Ao procurar um guarda-chuva emprestado.",
+      "audio": "media/artigos-no-cotidiano-exemplo-2.wav"
+    },
+    {
+      "en": "Would you like some water?",
+      "pt": "Você gostaria de um pouco de água?",
+      "context": "Ao oferecer água a uma visita.",
+      "audio": "media/artigos-no-cotidiano-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "artigos-ingles-ellii",
+      "title": "A, an e the em frases do dia a dia",
+      "source": "Ellii",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=RDkx4J__-QY",
+      "focus": "Compare os exemplos de uma coisa qualquer e de uma coisa que o ouvinte já consegue identificar."
+    },
+    {
+      "id": "som-a-an-british-council",
+      "title": "Como o primeiro som decide entre a e an",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://www.britishcouncil.vn/en/adults/tips/article-a-an",
+      "focus": "Preste atenção à diferença entre o som inicial de hour e o de euro."
+    },
+    {
+      "id": "artigos-elllo",
+      "title": "Da primeira menção à retomada com the",
+      "source": "ELLLO",
+      "language": "Em inglês",
+      "url": "https://www.elllo.org/english/course/L2-04-Quantifier.htm",
+      "focus": "Observe como a e an dão lugar a the quando o objeto aparece novamente."
+    },
+    {
+      "id": "some-contaveis-british-council",
+      "title": "Some em uma competição de culinária",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/countable-uncountable-nouns",
+      "focus": "Identifique some antes de ingredientes no plural e também de palavras como butter."
+    },
+    {
+      "id": "some-pedidos-british-council",
+      "title": "Como pedir algo com some em um café",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/some-any-every-no",
+      "focus": "Acompanhe a cena do café e observe como os personagens pedem uma quantidade sem especificá-la."
+    },
+    {
+      "id": "artigos",
+      "title": "Quando usar a, an e the",
+      "source": "Teacher Elza",
+      "language": "Em português",
+      "url": "https://www.youtube.com/watch?v=viL0pUYQnmM",
+      "focus": "Retome a diferença entre identificar algo e mencionar uma coisa qualquer com apoio em português."
+    },
+    {
+      "id": "some",
+      "title": "Como usar some",
+      "source": "Inglês Minuto",
+      "language": "Em português",
+      "url": "https://www.youtube.com/watch?v=qc-C_tx82To",
+      "focus": "Revise o uso de some para falar de uma quantidade indefinida."
+    }
+  ],
+  "infographic": {
+    "title": "Quando usar a, an, the e some",
+    "description": "Decida se a coisa já está identificada e se você fala de uma unidade ou de uma quantidade indefinida. Para escolher entre a e an, escute o som seguinte.",
+    "layout": "choices",
+    "steps": [
+      {
+        "label": "a",
+        "rule": "Um item contável no singular, antes de som de consoante.",
+        "examples": [
+          {
+            "en": "a file",
+            "pt": "um arquivo"
+          },
+          {
+            "en": "a university",
+            "pt": "uma universidade"
+          }
+        ]
+      },
+      {
+        "label": "an",
+        "rule": "Um item contável no singular, antes de som de vogal.",
+        "examples": [
+          {
+            "en": "an email",
+            "pt": "um e-mail"
+          },
+          {
+            "en": "an hour",
+            "pt": "uma hora"
+          }
+        ]
+      },
+      {
+        "label": "the",
+        "rule": "A outra pessoa consegue identificar de qual coisa você está falando.",
+        "examples": [
+          {
+            "en": "I opened a file.",
+            "pt": "Abri um arquivo."
+          },
+          {
+            "en": "The file was empty.",
+            "pt": "O arquivo estava vazio."
+          }
+        ]
+      },
+      {
+        "label": "some",
+        "rule": "Uma quantidade indefinida antes de um substantivo incontável ou de itens no plural.",
+        "examples": [
+          {
+            "en": "some water",
+            "pt": "um pouco de água"
+          },
+          {
+            "en": "some files",
+            "pt": "alguns arquivos"
+          }
+        ]
+      }
+    ],
+    "reminder": {
+      "title": "O som inicial decide entre a e an",
+      "text": "University começa com o som de y em yes. Hour começa com som de vogal porque o h é mudo."
+    },
+    "recall": {
+      "question": "Escreva «um usuário» e «uma hora» em inglês de memória. Em qual expressão você usa an?",
+      "answer": "A user e an hour. User começa com o som de y em yes. Em hour, o h é mudo."
+    }
+  },
+  "reviewSkills": [
+    {
+      "id": "artigo-a-an",
+      "title": "A e an pelo som",
+      "hint": "Diga mentalmente a primeira parte da próxima palavra. Qual é o som inicial?",
+      "feedback": "Use a antes de som de consoante e an antes de som de vogal.",
+      "example": {
+        "en": "We need an umbrella.",
+        "pt": "Precisamos de um guarda-chuva."
+      },
+      "variants": [
+        {
+          "id": "email-qualquer",
+          "prompt": "Complete com a ou an para dizer «um e-mail».",
+          "sentence": "I sent ___ email.",
+          "acceptedAnswers": [
+            "an"
+          ]
+        },
+        {
+          "id": "usuario-qualquer",
+          "prompt": "Complete com a ou an para dizer «um usuário».",
+          "sentence": "I helped ___ user.",
+          "acceptedAnswers": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "artigo-definido",
+      "title": "Referência com the",
+      "hint": "A segunda frase retorna ao mesmo objeto ou apresenta outro?",
+      "feedback": "Use the quando a outra pessoa já consegue identificar o item. A primeira menção pode usar a ou an.",
+      "example": {
+        "en": "I saw a file. The file was open.",
+        "pt": "Vi um arquivo. O arquivo estava aberto."
+      },
+      "variants": [
+        {
+          "id": "retomar-pasta",
+          "prompt": "Complete a segunda frase para retomar a mesma pasta. Digite só o artigo.",
+          "sentence": "I opened a folder. ___ folder was empty.",
+          "acceptedAnswers": [
+            "the"
+          ]
+        },
+        {
+          "id": "retomar-mensagem",
+          "prompt": "Complete a segunda frase para retomar a mesma mensagem. Digite só o artigo.",
+          "sentence": "She sent a message. ___ message was short.",
+          "acceptedAnswers": [
+            "the"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantidade-com-some",
+      "title": "Quantidade com some",
+      "hint": "É uma quantidade sem número exato? Pense no que vem antes do substantivo.",
+      "feedback": "Some indica uma quantidade indefinida com um substantivo incontável ou um plural.",
+      "example": {
+        "en": "We need some paper.",
+        "pt": "Precisamos de um pouco de papel."
+      },
+      "variants": [
+        {
+          "id": "um-pouco-de-leite",
+          "prompt": "Complete «Preciso de um pouco de leite». Digite só a palavra que indica quantidade indefinida.",
+          "sentence": "I need ___ milk.",
+          "acceptedAnswers": [
+            "some"
+          ]
+        },
+        {
+          "id": "algumas-canetas",
+          "prompt": "Complete «Precisamos de algumas canetas». Digite só a palavra que indica quantidade indefinida.",
+          "sentence": "We need ___ pens.",
+          "acceptedAnswers": [
+            "some"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "artigo-apple",
+      "type": "choice",
+      "prompt": "Você quer uma maçã qualquer. Qual artigo completa a frase?",
+      "sentence": "I would like ___ apple.",
+      "options": [
+        "a",
+        "an",
+        "the"
+      ],
+      "correctAnswer": "an",
+      "feedback": "Apple começa com som de vogal. Use an para falar de uma maçã qualquer.",
+      "study": {
+        "title": "A ou an depende do som",
+        "explanation": "A e an servem para falar de uma unidade qualquer, como um livro ou uma laranja. Ouça o começo da palavra seguinte. Use a antes de som de consoante e an antes de som de vogal.",
+        "example": {
+          "parts": [
+            {
+              "label": "Antes de som de consoante",
+              "en": "a banana"
+            },
+            {
+              "label": "Antes de som de vogal",
+              "en": "an orange"
+            }
+          ],
+          "pt": "Uma banana e uma laranja."
+        },
+        "videoIds": [
+          "artigos-ingles-ellii",
+          "som-a-an-british-council",
+          "artigos"
+        ]
+      },
+      "skillId": "artigo-a-an"
+    },
+    {
+      "id": "retomar-livro",
+      "type": "text",
+      "prompt": "Você já mencionou o livro. Complete a segunda frase para falar desse mesmo livro.",
+      "sentence": "I see a book. ___ book is red.",
+      "acceptedAnswers": [
+        "the"
+      ],
+      "feedback": "Use the porque book retoma o livro que você acabou de mencionar.",
+      "study": {
+        "title": "Apresente com a ou an, retome com the",
+        "explanation": "Para mencionar algo pela primeira vez, você pode usar a ou an. Quando a pessoa já sabe de qual coisa você está falando, use the.",
+        "example": {
+          "parts": [
+            {
+              "label": "Primeira menção",
+              "en": "I have an umbrella."
+            },
+            {
+              "label": "Mesmo objeto",
+              "en": "The umbrella is blue."
+            }
+          ],
+          "pt": "Eu tenho um guarda-chuva. O guarda-chuva é azul."
+        },
+        "videoIds": [
+          "artigos-elllo",
+          "artigos-ingles-ellii",
+          "artigos"
+        ]
+      },
+      "skillId": "artigo-definido"
+    },
+    {
+      "id": "som-university",
+      "type": "choice",
+      "prompt": "Escolha o artigo para falar de uma universidade sem especificar qual.",
+      "sentence": "She studies at ___ university.",
+      "options": [
+        "an",
+        "a",
+        "the"
+      ],
+      "correctAnswer": "a",
+      "feedback": "University começa com o som de consoante de you. Por isso, use a university.",
+      "study": {
+        "title": "A letra inicial pode enganar",
+        "explanation": "Escolha pelo som, mesmo quando a primeira letra parece indicar outra coisa. Em uniform, o começo soa como you. Em hour, o h é mudo e a palavra começa com som de vogal.",
+        "example": {
+          "parts": [
+            {
+              "label": "Som inicial como em you",
+              "en": "a uniform"
+            },
+            {
+              "label": "H mudo",
+              "en": "an hour"
+            }
+          ],
+          "pt": "Um uniforme e uma hora."
+        },
+        "videoIds": [
+          "som-a-an-british-council",
+          "artigos-ingles-ellii",
+          "artigos"
+        ]
+      },
+      "skillId": "artigo-a-an"
+    },
+    {
+      "id": "quantidade-indefinida",
+      "type": "text",
+      "prompt": "Escreva «Eu gostaria de um pouco de água» em inglês. Use some.",
+      "acceptedAnswers": [
+        "I would like some water.",
+        "I would like some water",
+        "I'd like some water.",
+        "I'd like some water",
+        "I’d like some water.",
+        "I’d like some water"
+      ],
+      "feedback": "Some indica uma quantidade indefinida de água. I'd é a forma contraída de I would.",
+      "study": {
+        "title": "Use some para uma quantidade sem número",
+        "explanation": "Some pode vir antes de palavras como milk ou water. Use I would like para pedir algo com educação. A forma curta é I’d like.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pedido educado",
+              "en": "I’d like"
+            },
+            {
+              "label": "Quantidade indefinida",
+              "en": "some milk."
+            }
+          ],
+          "pt": "Eu gostaria de um pouco de leite."
+        },
+        "videoIds": [
+          "some-pedidos-british-council",
+          "some-contaveis-british-council",
+          "some"
+        ]
+      },
+      "skillId": "quantidade-com-some"
+    },
+    {
+      "id": "traduzir-ela-precisa-de-uma-hora",
+      "type": "text",
+      "prompt": "Escreva em inglês «Ela precisa de uma hora». Use need e hour.",
+      "acceptedAnswers": [
+        "She needs an hour.",
+        "She needs an hour"
+      ],
+      "feedback": "Use needs com she. O h de hour é mudo, então o artigo é an.",
+      "study": {
+        "title": "Escolha o artigo pelo som da palavra seguinte",
+        "explanation": "Em uma afirmação com she, use needs para «precisa». Depois, use a ou an antes da unidade. Quando o h inicial é mudo, como em honest e hour, vale o som de vogal.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quem e o que precisa",
+              "en": "He needs"
+            },
+            {
+              "label": "Antes de som de vogal",
+              "en": "an answer."
+            }
+          ],
+          "pt": "Ele precisa de uma resposta."
+        },
+        "videoIds": [
+          "som-a-an-british-council",
+          "artigos-ingles-ellii",
+          "artigos"
+        ]
+      },
+      "skillId": "artigo-a-an"
+    },
+    {
+      "id": "traduzir-precisamos-de-livros",
+      "type": "text",
+      "prompt": "Escreva em inglês «Nós precisamos de alguns livros». Use some.",
+      "acceptedAnswers": [
+        "We need some books.",
+        "We need some books"
+      ],
+      "feedback": "We need significa «nós precisamos de». Use some antes de books porque a quantidade é indefinida.",
+      "study": {
+        "title": "Use some com um substantivo no plural",
+        "explanation": "Quando há várias unidades sem dizer quantas, use some antes da palavra no plural. Para dizer «nós precisamos de», comece com We need.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quem precisa",
+              "en": "We"
+            },
+            {
+              "label": "Verbo",
+              "en": "need"
+            },
+            {
+              "label": "Quantidade sem número",
+              "en": "some apples."
+            }
+          ],
+          "pt": "Nós precisamos de algumas maçãs."
+        },
+        "videoIds": [
+          "some-contaveis-british-council",
+          "some-pedidos-british-council",
+          "some"
+        ]
+      },
+      "skillId": "quantidade-com-some"
+    },
+    {
+      "id": "dizer-guarda-chuva",
+      "type": "speaking",
+      "prompt": "Diga em voz alta «Eu preciso de um guarda-chuva» em inglês.",
+      "modelAnswer": "I need an umbrella.",
+      "audio": "media/artigos-no-cotidiano-dizer-guarda-chuva.wav",
+      "study": {
+        "title": "Fale de uma coisa de que você precisa",
+        "explanation": "Comece com I need. Para mencionar uma unidade qualquer, escolha a ou an pelo som inicial da próxima palavra. Em umbrella, o primeiro som é de vogal.",
+        "example": {
+          "parts": [
+            {
+              "label": "O que você precisa",
+              "en": "I need"
+            },
+            {
+              "label": "Uma unidade",
+              "en": "an eraser."
+            }
+          ],
+          "pt": "Eu preciso de uma borracha."
+        },
+        "videoIds": [
+          "artigos-ingles-ellii",
+          "artigos-elllo",
+          "artigos"
+        ]
+      },
+      "skillId": "artigo-a-an"
+    },
+    {
+      "id": "dizer-com-livros",
+      "type": "speaking",
+      "prompt": "Diga em voz alta «Eu vejo alguns livros» em inglês.",
+      "modelAnswer": "I see some books.",
+      "audio": "media/artigos-no-cotidiano-dizer-com-livros.wav",
+      "study": {
+        "title": "Fale de várias coisas sem contar",
+        "explanation": "Quando você vê várias coisas e o número exato não importa, use some e coloque o substantivo no plural. Comece a frase falando quem vê.",
+        "example": {
+          "parts": [
+            {
+              "label": "Quem vê",
+              "en": "I"
+            },
+            {
+              "label": "Ação",
+              "en": "see"
+            },
+            {
+              "label": "Algumas coisas",
+              "en": "some chairs."
+            }
+          ],
+          "pt": "Eu vejo algumas cadeiras."
+        },
+        "videoIds": [
+          "some-contaveis-british-council",
+          "some-pedidos-british-council",
+          "some"
+        ]
+      },
+      "skillId": "quantidade-com-some"
+    }
+  ]
+}

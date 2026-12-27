@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": "pedir-no-cafe",
+  "title": "Ler o cardápio e pedir no café",
+  "level": "A1",
+  "objective": "Encontre um item e seu preço no cardápio e faça um pedido curto.",
+  "explanation": "1. No cardápio, leia o nome do item e o valor na mesma linha. Se houver um limite de seis dólares, some o preço da bebida ao do acompanhamento antes de pedir.\n\n2. Faça o pedido com Can I have …, please? ou I'll have …, please. Use a ou an para uma unidade e um número com o plural para mais de uma, como two coffees. Ligue dois itens do mesmo pedido com and.\n\n3. No diálogo do balcão, What can I get you? abre o pedido. Depois de ouvir sua escolha, a pessoa pode dizer That's … para informar o total.",
+  "infographic": {
+    "title": "Do cardápio ao balcão",
+    "description": "Passe do preço de cada item à frase completa do pedido.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Localize o preço",
+        "rule": "Leia o item e o valor na mesma linha.",
+        "examples": [
+          {
+            "en": "A cheese sandwich is five dollars.",
+            "pt": "Um sanduíche de queijo custa cinco dólares."
+          }
+        ]
+      },
+      {
+        "label": "Escolha a quantidade",
+        "rule": "Para uma porção, use a ou an. Para duas, use two e o plural.",
+        "examples": [
+          {
+            "en": "One coffee or two coffees?",
+            "pt": "Um café ou dois cafés?"
+          }
+        ]
+      },
+      {
+        "label": "Faça o pedido",
+        "rule": "Use and para pedir dois itens e please para fechar a frase.",
+        "examples": [
+          {
+            "en": "Can I have an orange juice and a slice of banana bread, please?",
+            "pt": "Posso pedir um suco de laranja e uma fatia de bolo de banana, por favor?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Como pedir dois chás de forma educada?",
+      "answer": "Can I have two teas, please?"
+    }
+  },
+  "studyVideos": [
+    {
+      "id": "ordering-a-cafe-simple-daily-english",
+      "title": "Pedir comida e bebida no café",
+      "source": "Simple Daily English",
+      "language": "Em inglês",
+      "url": "https://www.youtube.com/watch?v=hycQfflSS4c",
+      "focus": "Observe a ordem do pedido e repita as frases com Can I have ou I would like."
+    }
+  ],
+  "vocabulary": [
+    { "en": "menu", "pt": "cardápio", "category": "noun" },
+    { "en": "cheese sandwich", "pt": "sanduíche de queijo", "category": "noun" },
+    { "en": "juice", "pt": "suco", "category": "noun" },
+    { "en": "Can I have …, please?", "pt": "Posso pedir …, por favor?", "category": "expression" }
+  ],
+  "examples": [
+    { "en": "Can I have a tea, please?", "pt": "Posso pedir um chá, por favor?", "context": "Você faz o pedido no balcão." },
+    { "en": "I'll have two coffees, please.", "pt": "Vou querer dois cafés, por favor.", "context": "Você pede para duas pessoas." },
+    { "en": "How much is the juice?", "pt": "Quanto custa o suco?", "context": "Você confere o preço antes de pedir." }
+  ],
+  "materials": [
+    {
+      "id": "cardapio",
+      "title": "Café menu",
+      "kind": "reading",
+      "paragraphs": ["Coffee $3\nTea $2\nOrange juice $4", "Cheese sandwich $5\nBanana bread $3"],
+      "translation": ["Café $3\nChá $2\nSuco de laranja $4", "Sanduíche de queijo $5\nBolo de banana $3"]
+    },
+    {
+      "id": "pedido-no-balcao",
+      "title": "At the café counter",
+      "kind": "listening",
+      "transcript": ["Hi! What can I get you?", "Can I have a coffee and a cheese sandwich, please?", "Sure. That's eight dollars."],
+      "translation": ["Oi! O que você vai querer?", "Posso pedir um café e um sanduíche de queijo, por favor?", "Claro. São oito dólares."],
+      "audio": "media/pedir-no-cafe-pedido-no-balcao.wav"
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "pedido-com-can-i-have",
+      "title": "Pedir um item no balcão",
+      "hint": "Use o verbo de Can I have …, please?",
+      "feedback": "Na expressão Can I have …, please?, have vem depois de Can I.",
+      "example": { "en": "Can I have a coffee, please?", "pt": "Posso pedir um café, por favor?" },
+      "variants": [
+        { "id": "pedir-suco", "prompt": "Peça um suco de laranja usando a expressão Can I have. Digite a palavra que falta.", "sentence": "Can I ___ an orange juice, please?", "acceptedAnswers": ["have"] },
+        { "id": "pedir-cha", "prompt": "Complete o pedido usando a expressão Can I have. Digite a palavra que falta.", "sentence": "Can I ___ a tea, please?", "acceptedAnswers": ["have"] }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "localizar-preco-do-cha",
+      "type": "choice",
+      "prompt": "Leia o cardápio. Quanto custa um chá?",
+      "materialIds": ["cardapio"],
+      "options": ["$2", "$3", "$4"],
+      "correctAnswer": "$2",
+      "feedback": "A linha Tea $2 informa que um chá custa dois dólares."
+    },
+    {
+      "id": "ouvir-a-forma-do-pedido",
+      "type": "text",
+      "prompt": "Ouça o pedido. Digite o verbo usado logo depois de Can I.",
+      "sentence": "Can I ___ a coffee and a cheese sandwich, please?",
+      "materialIds": ["pedido-no-balcao"],
+      "acceptedAnswers": ["have"],
+      "skillId": "pedido-com-can-i-have",
+      "feedback": "A pessoa diz Can I have. Essa é uma forma educada de pedir algo no balcão."
+    },
+    {
+      "id": "fazer-um-pedido",
+      "type": "speaking",
+      "prompt": "Você tem seis dólares. Escolha uma bebida e algo para comer no cardápio. Faça seu pedido em inglês.",
+      "materialIds": ["cardapio"],
+      "modelAnswer": "Can I have a tea and a slice of banana bread, please?",
+      "criteria": ["Pedi uma bebida e algo para comer.", "Escolhi dois itens que somam até seis dólares.", "Usei uma expressão de pedido e a palavra please."]
+    }
+  ]
+}

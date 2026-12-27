@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "id": "frases-no-passado",
+  "title": "Frases no passado",
+  "level": "A2",
+  "objective": "Relate uma ação que terminou e transforme a frase em negativa e pergunta com did.",
+  "explanation": "Use o passado simples para ações que terminaram em um momento passado. Na afirmativa, verbos regulares recebem -ed, como check → checked. Verbos irregulares mudam de forma, como go → went e see → saw.\n\nPara negar, use did not ou didn’t e o verbo básico. Para perguntar, coloque Did antes do sujeito e use o verbo básico. Escreva Did you check…? e Did she go…?, pois did já marca o passado.",
+  "infographic": {
+    "title": "O passado da mesma ação",
+    "description": "Compare a posição de did e veja o que acontece com o verbo principal.",
+    "layout": "sequence",
+    "steps": [
+      {
+        "label": "Afirmação",
+        "rule": "Use o verbo no passado.",
+        "examples": [
+          {
+            "en": "They saw the error.",
+            "pt": "Eles viram o erro."
+          }
+        ]
+      },
+      {
+        "label": "Negativa",
+        "rule": "Use didn’t e o verbo básico.",
+        "examples": [
+          {
+            "en": "They didn't see the error.",
+            "pt": "Eles não viram o erro."
+          }
+        ]
+      },
+      {
+        "label": "Pergunta",
+        "rule": "Comece com Did e use o verbo básico.",
+        "examples": [
+          {
+            "en": "Did they see the error?",
+            "pt": "Eles viram o erro?"
+          }
+        ]
+      }
+    ],
+    "recall": {
+      "question": "Transforme «She went to the office yesterday.» em uma pergunta.",
+      "answer": "Did she go to the office yesterday? Depois de Did, use go."
+    }
+  },
+  "vocabulary": [
+    {
+      "en": "check",
+      "pt": "conferir",
+      "category": "verb",
+      "example": "We checked the report yesterday."
+    },
+    {
+      "en": "error",
+      "pt": "erro",
+      "category": "noun",
+      "example": "She saw an error in the report."
+    },
+    {
+      "en": "go",
+      "pt": "ir",
+      "category": "verb",
+      "example": "He went to the office on Monday."
+    },
+    {
+      "en": "open",
+      "pt": "abrir",
+      "category": "verb",
+      "example": "Did you open the file?"
+    },
+    {
+      "en": "office",
+      "pt": "escritório",
+      "category": "noun",
+      "example": "I work at the office on Mondays."
+    },
+    {
+      "en": "on Monday",
+      "pt": "na segunda-feira",
+      "category": "expression",
+      "example": "We tested the app on Monday."
+    },
+    {
+      "en": "last year",
+      "pt": "no ano passado",
+      "category": "expression",
+      "example": "We went there last year."
+    }
+  ],
+  "examples": [
+    {
+      "en": "We checked the report yesterday.",
+      "pt": "Conferimos o relatório ontem.",
+      "context": "Você relata uma tarefa que a equipe concluiu.",
+      "audio": "media/frases-no-passado-exemplo-1.wav"
+    },
+    {
+      "en": "I didn't see the error on Monday.",
+      "pt": "Eu não vi o erro na segunda-feira.",
+      "context": "Você explica quando um erro ainda não havia aparecido para você.",
+      "audio": "media/frases-no-passado-exemplo-2.wav"
+    },
+    {
+      "en": "Did you open the file this morning?",
+      "pt": "Você abriu o arquivo hoje de manhã?",
+      "context": "No fim do dia, você confirma uma ação da manhã.",
+      "audio": "media/frases-no-passado-exemplo-3.wav"
+    }
+  ],
+  "studyVideos": [
+    {
+      "id": "passado-estrutura",
+      "title": "Estrutura do passado simples",
+      "source": "TEFL Course",
+      "language": "Em inglês",
+      "url": "https://commons.wikimedia.org/wiki/File:English_Grammar_%E2%80%94_Past_Simple_%E2%80%94_Structure.webm",
+      "focus": "Compare a afirmativa com as frases que usam did. O vídeo tem cerca de dois minutos e meio."
+    },
+    {
+      "id": "passado-irregular",
+      "title": "Passado simples com verbos irregulares",
+      "source": "British Council",
+      "language": "Em inglês",
+      "url": "https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/past-simple-irregular-verbs?page=0",
+      "focus": "Procure formas irregulares nas falas e compare com a forma básica. A página traz a transcrição."
+    }
+  ],
+  "reviewSkills": [
+    {
+      "id": "passado-afirmativa",
+      "title": "Afirmações no passado",
+      "hint": "Use a forma de passado do verbo, observando se ele é regular ou irregular.",
+      "feedback": "Na afirmativa do passado, verbos regulares levam -ed, como checked. Irregulares podem mudar de forma, como see → saw.",
+      "example": {
+        "en": "We went to the office on Monday.",
+        "pt": "Fomos ao escritório na segunda-feira."
+      },
+      "variants": [
+        {
+          "id": "fechou-chamado-ontem",
+          "prompt": "Complete «Ela fechou o chamado ontem». Digite o passado de close.",
+          "sentence": "She ___ the ticket yesterday.",
+          "acceptedAnswers": [
+            "closed"
+          ]
+        },
+        {
+          "id": "viram-a-mensagem",
+          "prompt": "Complete «Eles viram a mensagem ontem». Digite o passado de see.",
+          "sentence": "They ___ the message yesterday.",
+          "acceptedAnswers": [
+            "saw"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passado-negativa",
+      "title": "Negativas no passado",
+      "hint": "Deixe a marca de passado no auxiliar. Mantenha o verbo principal na forma básica.",
+      "feedback": "Use did not ou didn’t antes do verbo básico para formar a negativa do passado.",
+      "example": {
+        "en": "They didn't go to the office.",
+        "pt": "Eles não foram ao escritório."
+      },
+      "variants": [
+        {
+          "id": "negativa-fechar-chamado",
+          "prompt": "Passe «He closed the ticket yesterday.» para a forma negativa.",
+          "acceptedAnswers": [
+            "He didn't close the ticket yesterday.",
+            "He didn’t close the ticket yesterday.",
+            "He didn't close the ticket yesterday",
+            "He didn’t close the ticket yesterday",
+            "He did not close the ticket yesterday.",
+            "He did not close the ticket yesterday"
+          ]
+        },
+        {
+          "id": "negativa-ver-mensagem",
+          "prompt": "Passe «We saw the message on Monday.» para a forma negativa.",
+          "acceptedAnswers": [
+            "We didn't see the message on Monday.",
+            "We didn’t see the message on Monday.",
+            "We didn't see the message on Monday",
+            "We didn’t see the message on Monday",
+            "We did not see the message on Monday.",
+            "We did not see the message on Monday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passado-pergunta",
+      "title": "Perguntas no passado",
+      "hint": "A pergunta começa com o auxiliar de passado. Em seguida vêm o sujeito e a forma básica.",
+      "feedback": "Em perguntas no passado, use Did antes do sujeito e o verbo principal na forma básica.",
+      "example": {
+        "en": "Did you open the ticket?",
+        "pt": "Você abriu o chamado?"
+      },
+      "variants": [
+        {
+          "id": "pergunta-ir-a-reuniao",
+          "prompt": "Transforme «She went to the meeting yesterday.» em uma pergunta de sim ou não.",
+          "acceptedAnswers": [
+            "Did she go to the meeting yesterday?",
+            "Did she go to the meeting yesterday"
+          ]
+        },
+        {
+          "id": "pergunta-ler-relatorio",
+          "prompt": "Transforme «He read the report on Monday.» em uma pergunta de sim ou não.",
+          "acceptedAnswers": [
+            "Did he read the report on Monday?",
+            "Did he read the report on Monday"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "afirmativa-com-ed",
+      "type": "choice",
+      "prompt": "Complete com o passado do verbo check.",
+      "sentence": "We ___ the report yesterday.",
+      "options": [
+        "check",
+        "checked",
+        "checking"
+      ],
+      "correctAnswer": "checked",
+      "feedback": "Check é regular. Na afirmação do passado, use checked.",
+      "study": {
+        "title": "Passado de um verbo regular",
+        "explanation": "Muitos verbos regulares recebem -ed na afirmativa sobre o passado. Se já terminam em e, acrescente só -d.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "She"
+            },
+            {
+              "label": "Passado",
+              "en": "opened"
+            },
+            {
+              "label": "Objeto e tempo",
+              "en": "the file yesterday."
+            }
+          ],
+          "pt": "Ela abriu o arquivo ontem."
+        },
+        "videoIds": [
+          "passado-estrutura",
+          "passado-irregular"
+        ]
+      },
+      "skillId": "passado-afirmativa"
+    },
+    {
+      "id": "pergunta-com-did-go",
+      "type": "choice",
+      "prompt": "Qual verbo vem depois de Did she?",
+      "sentence": "Did she ___ to the office yesterday?",
+      "options": [
+        "went",
+        "goes",
+        "go"
+      ],
+      "correctAnswer": "go",
+      "feedback": "Did marca o passado. Depois dele, use a forma básica go.",
+      "study": {
+        "title": "Did indica o passado da pergunta",
+        "explanation": "Comece com Did, depois diga quem fez a ação e volte o verbo para a forma básica.",
+        "example": {
+          "parts": [
+            {
+              "label": "Auxiliar e sujeito",
+              "en": "Did they"
+            },
+            {
+              "label": "Verbo básico",
+              "en": "read"
+            },
+            {
+              "label": "Objeto",
+              "en": "the report?"
+            }
+          ],
+          "pt": "Eles leram o relatório?"
+        },
+        "videoIds": [
+          "passado-estrutura",
+          "passado-irregular"
+        ]
+      },
+      "skillId": "passado-pergunta"
+    },
+    {
+      "id": "irregular-went",
+      "type": "text",
+      "prompt": "Complete com o passado de go. Digite só o verbo.",
+      "sentence": "He ___ to the office on Monday.",
+      "acceptedAnswers": [
+        "went"
+      ],
+      "feedback": "Go é irregular. Sua forma de passado na afirmativa é went.",
+      "study": {
+        "title": "Reconheça uma forma irregular",
+        "explanation": "Alguns verbos mudam de palavra no passado. Aprenda em pares como see/saw e go/went.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito",
+              "en": "They"
+            },
+            {
+              "label": "Passado de go",
+              "en": "went"
+            },
+            {
+              "label": "Destino",
+              "en": "to the meeting."
+            }
+          ],
+          "pt": "Eles foram à reunião."
+        },
+        "videoIds": [
+          "passado-estrutura",
+          "passado-irregular"
+        ]
+      },
+      "skillId": "passado-afirmativa"
+    },
+    {
+      "id": "transformar-passado-negativa",
+      "type": "text",
+      "prompt": "Passe «She opened the file yesterday.» para a negativa.",
+      "acceptedAnswers": [
+        "She didn't open the file yesterday.",
+        "She didn’t open the file yesterday.",
+        "She didn't open the file yesterday",
+        "She didn’t open the file yesterday",
+        "She did not open the file yesterday.",
+        "She did not open the file yesterday"
+      ],
+      "feedback": "Depois de didn’t, escreva open na forma básica. O auxiliar já marca o passado.",
+      "study": {
+        "title": "Troque a marca de passado de lugar",
+        "explanation": "Na negativa, combine didn’t com o verbo básico. Se a afirmativa usa closed, a negativa usa didn’t close.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e negativa",
+              "en": "He didn't"
+            },
+            {
+              "label": "Verbo básico",
+              "en": "close"
+            },
+            {
+              "label": "Objeto e tempo",
+              "en": "the ticket yesterday."
+            }
+          ],
+          "pt": "Ele não fechou o chamado ontem."
+        },
+        "videoIds": [
+          "passado-estrutura",
+          "passado-irregular"
+        ]
+      },
+      "skillId": "passado-negativa"
+    },
+    {
+      "id": "transformar-passado-pergunta",
+      "type": "text",
+      "prompt": "Transforme «They saw the error on Monday.» em uma pergunta de sim ou não.",
+      "acceptedAnswers": [
+        "Did they see the error on Monday?",
+        "Did they see the error on Monday"
+      ],
+      "feedback": "Abra com Did. Saw volta a see, que é a forma básica.",
+      "study": {
+        "title": "Use a forma básica até com irregulares",
+        "explanation": "A pergunta começa com Did + sujeito. Um verbo irregular como went volta a go depois do auxiliar.",
+        "example": {
+          "parts": [
+            {
+              "label": "Auxiliar e sujeito",
+              "en": "Did they"
+            },
+            {
+              "label": "Verbo básico",
+              "en": "go"
+            },
+            {
+              "label": "Lugar e tempo",
+              "en": "to the office on Monday?"
+            }
+          ],
+          "pt": "Eles foram ao escritório na segunda-feira?"
+        },
+        "videoIds": [
+          "passado-estrutura",
+          "passado-irregular"
+        ]
+      },
+      "skillId": "passado-pergunta"
+    },
+    {
+      "id": "mensagem-acao-concluida",
+      "type": "text",
+      "prompt": "Avise ao colega «Eu conferi o relatório ontem». Use check, report e yesterday.",
+      "acceptedAnswers": [
+        "I checked the report yesterday.",
+        "I checked the report yesterday",
+        "Yesterday, I checked the report.",
+        "Yesterday, I checked the report",
+        "Yesterday I checked the report.",
+        "Yesterday I checked the report"
+      ],
+      "feedback": "Checked indica que a tarefa terminou. Yesterday localiza a ação no passado.",
+      "study": {
+        "title": "Relate uma tarefa concluída",
+        "explanation": "Comece com quem fez a tarefa, use o verbo no passado e diga quando ela terminou.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e ação",
+              "en": "I opened"
+            },
+            {
+              "label": "Objeto",
+              "en": "the ticket"
+            },
+            {
+              "label": "Tempo",
+              "en": "yesterday."
+            }
+          ],
+          "pt": "Eu abri o chamado ontem."
+        },
+        "videoIds": [
+          "passado-estrutura",
+          "passado-irregular"
+        ]
+      },
+      "skillId": "passado-afirmativa"
+    },
+    {
+      "id": "dizer-past-abriu",
+      "type": "speaking",
+      "prompt": "Diga «Nós abrimos o arquivo na segunda-feira».",
+      "modelAnswer": "We opened the file on Monday.",
+      "study": {
+        "title": "Conte o que a equipe fez",
+        "explanation": "Use We com o verbo no passado. Em um verbo regular como open, diga opened.",
+        "example": {
+          "parts": [
+            {
+              "label": "Sujeito e ação",
+              "en": "We checked"
+            },
+            {
+              "label": "Objeto",
+              "en": "the report"
+            },
+            {
+              "label": "Tempo",
+              "en": "yesterday."
+            }
+          ],
+          "pt": "Nós conferimos o relatório ontem."
+        },
+        "videoIds": [
+          "passado-estrutura",
+          "passado-irregular"
+        ]
+      },
+      "audio": "media/frases-no-passado-dizer-past-abriu.wav",
+      "skillId": "passado-afirmativa"
+    },
+    {
+      "id": "perguntar-passado-arquivo",
+      "type": "speaking",
+      "prompt": "Pergunte «Você abriu o arquivo ontem?».",
+      "modelAnswer": "Did you open the file yesterday?",
+      "study": {
+        "title": "Confirme se a tarefa foi feita",
+        "explanation": "Use Did you, depois o verbo básico, o objeto e o momento.",
+        "example": {
+          "parts": [
+            {
+              "label": "Pergunta",
+              "en": "Did you"
+            },
+            {
+              "label": "Ação e objeto",
+              "en": "close the ticket"
+            },
+            {
+              "label": "Tempo",
+              "en": "yesterday?"
+            }
+          ],
+          "pt": "Você fechou o chamado ontem?"
+        },
+        "videoIds": [
+          "passado-estrutura",
+          "passado-irregular"
+        ]
+      },
+      "audio": "media/frases-no-passado-perguntar-passado-arquivo.wav",
+      "skillId": "passado-pergunta"
+    }
+  ]
+}
